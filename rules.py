@@ -1,7 +1,7 @@
 """Decides, from a posting's own text, which tab a job goes in and who can apply."""
 import html, re
 
-RULES_VERSION = 5
+RULES_VERSION = 6
 GRAD_YEAR = 2030          # you graduate May 2030
 
 I = re.I
@@ -39,7 +39,7 @@ FIELDS = [  # order here does not matter: position in the posting does
     ("Business", r"\bbusiness\b(?= admin| manage|,)|\baccounting\b|\bfinance\b|\bmarketing\b|\beconomics\b"),
 ]
 FIELDS = [(n, re.compile(p, I)) for n, p in FIELDS]
-DEGREE = re.compile(r"\bdegree|\bmajor|\bpursuing|bachelor|\bB\.?S\.?\b|undergraduate|\benrolled|field of study|disciplines?\b|\bstud(?:y|ying|ent)\b|coursework in|program in|standing in|4-year", I)
+DEGREE = re.compile(r"\bdegree|\bmajor|\bpursuing|bachelor|\bB\.?S\.?\b|undergraduate|\benrolled|field of study|disciplines?\b|\bstud(?:y|ying|ent)\b|coursework in|program in|standing in|4-year|roles for", I)
 ANY_ENG = re.compile(r"engineering|\bSTEM\b|technical (?:field|discipline|degree)", I)
 
 MATERIALS_WORK = re.compile(r"material|metallurg|composite|polymer|ceramic|coating|corrosion|alloy|resin|weld|failure analysis", I)
@@ -79,9 +79,10 @@ def majors(text):
     return found, quote[:220], generic
 
 
-def choose_tab(title, found, generic):
+def choose_tab(title, found, generic, text=""):
     """Returns (tab, reason) or (None, reason) when the job isn't for these majors."""
     f = set(found)
+    if not f and not generic and re.search(r"engineer", title, I): generic = True
     mat, mech, ac = "Materials" in f, "Mechanical" in f, f & {"Aerospace", "Chemical"}
     t_mat, t_mech, t_oth = (bool(r.search(title)) for r in (MATERIALS_WORK, MECH_WORK, OTHER_WORK))
     if not f:
@@ -92,6 +93,7 @@ def choose_tab(title, found, generic):
         return None, "no engineering major found"
     if not (mat or mech or ac):
         if t_mat and f & {"Chemistry", "Physics"}: return "materials", "Materials work; asks for " + ", ".join(found)
+        if re.search(r"(?:BS|B\.S\.|MS|degree|major\w*|pursuing|studying)[^.\n]{0,30}\b(?:in|any) (?:an? )?engineering\b", text): return "other", "Open to engineering majors in general"
         return None, "asks for other majors"
     if t_oth: return "other", "Aerospace, chemical or systems role"
     if mat and t_mat and not t_mech: return "materials", "Materials work, and lists materials"
@@ -105,7 +107,7 @@ def choose_tab(title, found, generic):
 
 
 FRESH = re.compile(r"\bfreshm[ae]n\b|\bfirst[- ]year (?:student|undergrad|college)|all (?:class|grade) (?:years|levels)|(?:rising|incoming) sophomores?|"
-                   r"completed (?:at least )?(?:one|1|their first|your first|first) (?:\(1\) )?(?:year|academic year|semester)|sophomore (?:standing |status )?(?:by|in) (?:the )?fall", I)
+                   r"completed (?:at least )?(?:one|1|their first|your first|first) (?:\(1\) )?(?:year|academic year|semester)|sophomore (?:standing |status |student )?(?:by|in) (?:the )?fall", I)
 NOT_FRESH = re.compile(r"(?:\bno|\bnot|excluding|except) (?:open to )?freshm[ae]n|completed (?:your |their )?freshman and sophomore|beyond freshman|completion of (?:your |their )?(?:sophomore|junior)", I)
 _Y = r"(?:sophomore|junior|senior)"
 UPPER = re.compile(
@@ -154,7 +156,8 @@ def is_summer27(title, text, posted):
     if re.search(r"july?\s*-\s*dec|aug\w*\s*-\s*dec|jan\w*\s*-\s*(?:may|june?)", t, I): return False
     both = t + "\n" + text
     if re.search(r"summer[^.\n]{0,25}2027|2027[^.\n]{0,25}summer|(?:may|june)[^.\n]{0,12}2027", both, I): return True
-    if re.search(r"(fall|spring|winter)[^.\n]{0,12}(2026|2027)", both, I): return False
+    for x in segments(both):         # "sophomore by Fall 2027" is about class year, not when the job happens
+        if re.search(r"(fall|spring|winter)[^.\n]{0,12}(2026|2027)", x, I) and not re.search(r"sophomore|junior|senior|student|graduat|enroll|summer", x, I): return False
     if re.search(r"summer[^.\n]{0,12}2026", both, I): return False
     recent = bool(posted) and posted >= "2026-07-15"
     return recent and ("2027" in t or bool(re.search(r"\bsummer\b", both, I)))

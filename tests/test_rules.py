@@ -3,7 +3,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import rules as r
 
 def tab(title, text):
-    f, _, g = r.majors(text); return r.choose_tab(title, f, g)[0]
+    f, _, g = r.majors(text); return r.choose_tab(title, f, g, text)[0]
 
 class T(unittest.TestCase):
     def test_tabs(self):
@@ -32,6 +32,12 @@ class T(unittest.TestCase):
             ("Junior or Senior student studying for a Bachelor of Science", "upper"), ("Completed at least two years of undergraduate coursework.", "upper"), ("Sophomore or Junior level status", "upper"),
             ("You're currently a senior or graduate student in mechanical", "upper"), ("Pursuing a bachelor's or master's degree.", "any")]:
             with self.subTest(text=text): self.assertEqual(r.level("Intern", text)[0], want)
+    def test_real_postings_once_missed(self):
+        t = "Engineering Summer Intern\nCurrently pursuing a Bachelor of Science (BS) degree from an accredited four-year university\nCandidate shall be a college Sophomore student by Fall 2027."
+        n = "Trident General Engineering Intern"
+        self.assertTrue(r.is_summer27(n, t, "2026-12-10")); self.assertEqual(r.level(n, t)[0], "fresh"); self.assertEqual(tab(n, t), "other")
+        t = "Working toward a BS or MS in engineering, life or physical science field such as Chemistry, Biology. We offer a wide range of roles for Chemical, Mechanical and Biomedical Engineering."
+        self.assertEqual(tab("R&D Scientist/Engineer Intern", t), "other")
     def test_season(self):
         self.assertTrue(r.is_summer27("Engineer Intern (Summer 2027)", "", ""))
         self.assertTrue(r.is_summer27("Engineer Intern", "This summer you will", "2026-10-01"))

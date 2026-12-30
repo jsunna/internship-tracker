@@ -42,14 +42,15 @@ def find_boards():
                 else: print("companies.txt: can't use", line.strip())
     own = {"|".join([b["sys"], *b["key"]]).lower() for b in mine}
     k = lambda b: "|".join([b["sys"], *b["key"]]).lower()
+    for b in known.values(): b["own"] = k(b) in own
     # Workday only allows so many requests, so skip its boards that have never listed an engineering internship.
     use = [b for b in known.values() if b["sys"] != "workday" or k(b) in own or b.get("eng", 1)]
     # Your companies first, then boards that have gone unread the longest, then the ones with the most engineering internships.
     return known, sorted(use, key=lambda b: (k(b) not in own, b.get("read", ""), -b.get("eng", 0)))
 
-def each(fn, items, minutes):
+def each(fn, items, minutes, cap=None):
     """Run fn over items: Workday slowly and with a time limit, everything else quickly."""
-    boards.WORKDAY.deadline = time.monotonic() + minutes * 60
+    boards.WORKDAY.deadline, boards.WORKDAY.cap, boards.WORKDAY.streak = time.monotonic() + minutes * 60, cap, 0
     with ThreadPoolExecutor(3) as slow, ThreadPoolExecutor(24) as fast:
         fs = [(slow if x["sys"] == "workday" else fast).submit(safe, fn(x), x) for x in items]
         return [f.result() for f in fs]
@@ -60,10 +61,11 @@ def judge(j):
     if not rules.title_ok(title): return "title"
     if not rules.in_us(j["country"], j["location"]): return "not in the US"
     if not rules.is_summer27(title, text, j["posted"]): return "not summer 2027"
+    if "law school" in text: return "law internship"
     lv, lv_why = rules.level(title, text)
     if lv == "grad": return "graduate students only"
     found, quote, generic = rules.majors(text)
-    tab, why = rules.choose_tab(title, found, generic)
+    tab, why = rules.choose_tab(title, found, generic, text)
     if not tab: return why
     locs = list(dict.fromkeys(rules.clean_loc(x) for x in j["location"].split(";") if x.strip()))
     return dict(id=j["id"], sys=j["sys"], key=j["key"], ref=j["ref"], company=j["company"], title=title, url=j["url"], location=locs, posted=j["posted"],
@@ -78,7 +80,7 @@ def main():
     old = {j["id"]: j for j in load(JOBS, {}).get("jobs", [])}
     skip = load(SKIP, {}); skipped = skip.get("ids", {}) if skip.get("rules") == rules.RULES_VERSION else {}
     known, bs = find_boards(); print(len(bs), "company boards")
-    lists = each(lambda b: boards.LIST[b["sys"]], bs, 60)
+    lists = each(lambda b: boards.LIST[b["sys"]], bs, 45, cap=150)
     for b, l in zip(bs, lists):
         if isinstance(l, list): b["read"] = TODAY
     save(BOARDS, known)

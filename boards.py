@@ -14,18 +14,20 @@ class Unreachable(Exception): "Could not tell: network problem or refusal."
 
 class Pace:
     """Workday limits how fast one visitor may ask. Stay slow, and pause for everyone when told to."""
-    def __init__(self, gap): self.gap, self.next, self.lock = gap, 0.0, threading.Lock(); self.deadline = None; self.asked = self.refused = 0
+    def __init__(self, gap): self.gap, self.next, self.lock = gap, 0.0, threading.Lock(); self.deadline = None; self.asked = self.refused = self.streak = 0; self.cap = None
     def wait(self):
         with self.lock:
             t = max(time.monotonic(), self.next)
             if self.deadline and t > self.deadline: raise Unreachable("ran out of time tonight")
+            # Once it starts refusing, take the hint: stop for the night rather than keep knocking.
+            if self.streak >= 6 or (self.cap and self.refused and self.asked >= self.cap): raise Unreachable("left for another night")
             self.next = t + self.gap; self.asked += 1
         time.sleep(max(0, t - time.monotonic()))
     def slow_down(self, r):
         try: secs = min(int(r.headers.get("Retry-After", 60)), 180)
         except ValueError: secs = 60
         with self.lock:
-            now = time.monotonic(); self.refused += 1
+            now = time.monotonic(); self.refused += 1; self.streak += 1
             if self.next < now + secs / 2: self.gap = min(self.gap * 1.3, 4.0)
             self.next = max(self.next, now + secs)
 
@@ -43,6 +45,7 @@ def get(url, body=None):
             r = s.post(url, json=body, timeout=25) if body is not None else s.get(url, timeout=25)
             if r.status_code in (404, 410): raise Gone(url)
             if wd and r.status_code == 429: err = "HTTP 429"; WORKDAY.slow_down(r); continue
+            if wd: WORKDAY.streak = 0
             if r.status_code == 429 or r.status_code >= 500:
                 err = f"HTTP {r.status_code}"; time.sleep(2 * (n + 1)); continue
             if r.status_code != 200: raise Unreachable(f"HTTP {r.status_code} {r.text[:80]!r}")
@@ -88,8 +91,8 @@ def ashby(b):
 # ---- systems that need one request per posting for the description
 def workday(b):
     t, wd, site = b["key"]; base = f"https://{t}.{wd}.myworkdayjobs.com"; seen = {}
-    for q in ("engineering intern summer 2027", "mechanical engineering intern", "materials engineering intern"):
-        for off in (0, 20, 40):
+    for q in ("engineering intern summer 2027", "materials mechanical intern")[:2 if b.get("own") else 1]:
+        for off in (0, 20, 40)[:3 if b.get("own") else 2]:
             ps = get(f"{base}/wday/cxs/{t}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}).get("jobPostings") or []
             for p in ps:
                 if p.get("title") and p.get("externalPath"):
