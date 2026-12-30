@@ -1,6 +1,6 @@
 {
-"answered": 1325,
-"boards": 2421,
+"answered": 1267,
+"boards": 1793,
 "jobs": [
 {
 "checked": "2026-12-30",
@@ -13,7 +13,7 @@
 "CX"
 ],
 "level": "any",
-"level_why": "Connect with emerging professionals and senior leaders across the organization.",
+"level_why": "",
 "location": [
 "Washington, DC"
 ],
@@ -30,6 +30,7 @@
 "tab": "other",
 "title": "810600-052:Summer Intern, Wastewater Research",
 "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2410",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -43,7 +44,7 @@
 "CX"
 ],
 "level": "upper",
-"level_why": "Essential Position: No Reports To: Senior Manager, Capital Delivery",
+"level_why": "Junior-level standing or higher in Civil, Environmental, Mechanical, Electrical, Chemical Engineering, Construction Management, or a related discipline.",
 "location": [
 "Washington, DC"
 ],
@@ -61,6 +62,7 @@
 "tab": "mechanical",
 "title": "803000-098:Summer Intern, Wastewater Engineering",
 "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2377",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -74,7 +76,7 @@
 "CX"
 ],
 "level": "any",
-"level_why": "Connect with emerging professionals and senior leaders across the organization.",
+"level_why": "",
 "location": [
 "Washington, DC"
 ],
@@ -90,6 +92,7 @@
 "tab": "mechanical",
 "title": "815009-027:Summer Intern, SCADA and Process Control",
 "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2374",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -103,7 +106,7 @@
 "CX"
 ],
 "level": "any",
-"level_why": "Connect with emerging professionals and senior leaders across the organization.",
+"level_why": "",
 "location": [
 "Washington, DC"
 ],
@@ -119,7 +122,38 @@
 "tab": "other",
 "title": "813012-116:Summer Intern, Research",
 "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2373",
+"v": 5,
 "why": "Lists aerospace or chemical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Rocket Lab USA",
+"found": "2026-12-30",
+"id": "greenhouse|rocketlab|8246878003",
+"key": [
+"rocketlab"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Littleton, CO"
+],
+"majors": [
+"Aerospace",
+"Mechanical",
+"Computer science"
+],
+"posted": "2026-12-30",
+"quote": "Must be enrolled in a bachelor's, master's or doctorate degree program in Aerospace Engineering, Aeronautical Engineering, Mechanical Engineering, or Software Engineering, or related field and have at least one semester ",
+"ref": "8246878003",
+"status": "open",
+"sys": "greenhouse",
+"tab": "other",
+"title": "Spacecraft Operations Intern Summer 2027",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003",
+"v": 5,
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-30",
@@ -148,6 +182,7 @@
 "tab": "mechanical",
 "title": "Intern- Layout Engineering",
 "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Layout-Engineering_R8861",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -176,6 +211,7 @@
 "tab": "other",
 "title": "Process Engineering Intern",
 "url": "https://jobs.smartrecruiters.com/Veolia/744000169184939",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -188,7 +224,7 @@
 "syskahennessy"
 ],
 "level": "any",
-"level_why": "Pursing a bachelor's Degree from accredited university in Mechanical engineering, interested in Plumbing.",
+"level_why": "",
 "location": [
 "San Diego, CA"
 ],
@@ -203,6 +239,7 @@
 "tab": "mechanical",
 "title": "Plumbing Engineering Summer Intern",
 "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8189745",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -216,7 +253,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "The role of a Co-op/Summer/Intern Student is to perform a variety of assignments within the mechanical engineering discipline under the direct supervision of a Senior Designer or Engineer.",
+"level_why": "Must have completed at least second year of Bachelors' program in Mechanical Engineering by start date of Internship",
 "location": [
 "Boise, ID"
 ],
@@ -231,6 +268,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009492",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -244,7 +282,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "The role of a Co-op/Summer/Intern Student is to perform a variety of assignments within the mechanical engineering discipline under the direct supervision of a Senior Designer or Engineer.",
+"level_why": "Must have completed at least second year of Bachelors' program in Mechanical Engineering by start date of Internship",
 "location": [
 "Phoenix, AZ"
 ],
@@ -259,6 +297,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009491",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -272,7 +311,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "The role of a Co-op/Summer/Intern Student is to perform a variety of assignments within the mechanical engineering discipline under the direct supervision of a Senior Designer or Engineer.",
+"level_why": "Must have completed at least second year of Bachelors' program in Mechanical Engineering by start date of Internship",
 "location": [
 "Denver, CO"
 ],
@@ -287,6 +326,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009490",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -300,7 +340,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited Mechanical Engineering, or related, Masters or PhD program with an anticipated graduation date of August 2027 or later.",
 "location": [
 "Boston, MA"
 ],
@@ -315,6 +355,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -328,7 +369,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited Mechanical Engineering or related Undergraduate program with an anticipated graduation date of August 2027 or later.",
 "location": [
 "San Diego, CA"
 ],
@@ -343,6 +384,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -356,7 +398,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Summer Intern: Students must be enrolled full-time at an accredited U.S. college or university, actively pursuing a degree (Bachelor's, Master's, PhD, MBA, or JD), with a minimum GPA of 2.5. Candidate",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -369,6 +411,7 @@
 "tab": "other",
 "title": "Manufacturing Summer Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444507",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -382,7 +425,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Must be a full-time enrolled student pursuing an undergraduate or graduate degree at an accredited U.S. college/university",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -395,6 +438,7 @@
 "tab": "other",
 "title": "Product Systems Validation – Summer Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444439",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -408,7 +452,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Summer Intern: Students must be enrolled full-time at an accredited U.S. college or university, actively pursuing a degree (Bachelor's, Master's, PhD, MBA, or JD), with a minimum GPA of 2.5. Candidate",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -421,6 +465,7 @@
 "tab": "mechanical",
 "title": "Structural, Dynamic and Acoustic Systems - Summer Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444434",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -434,7 +479,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Must be a full-time enrolled student pursuing an undergraduate or graduate degree at an accredited U.S. college/university",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -447,6 +492,7 @@
 "tab": "other",
 "title": "Product Systems Design - Summer Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444425",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -460,7 +506,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Must be a full-time enrolled student pursuing an undergraduate or graduate degree at an accredited U.S. college/university",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -473,6 +519,7 @@
 "tab": "other",
 "title": "Product Functional Test - Summer Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444423",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -485,8 +532,8 @@
 "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX_1"
 ],
-"level": "upper",
-"level_why": "May support more experienced team members in obtaining input and their negotiating with cross-functional and cross-discipline technical experts and senior-level designers to communicate the component ",
+"level": "any",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -499,6 +546,7 @@
 "tab": "other",
 "title": "Product Engineering – Summer Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444421",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -512,7 +560,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Must be a full-time enrolled student pursuing an undergraduate or graduate degree at an accredited U.S. college/University",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -525,6 +573,7 @@
 "tab": "materials",
 "title": "Materials Science - Summer Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444417",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -538,7 +587,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Must be a full-time enrolled student pursuing an undergraduate or graduate degree at an accredited U.S. college/university",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -551,6 +600,7 @@
 "tab": "mechanical",
 "title": "Thermal and Fluid Sciences Engineering - Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -578,6 +628,7 @@
 "tab": "other",
 "title": "Intern - Process Quality Engineer (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Process-Quality-Engineer--Summer-2027-_R040377-1",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -603,6 +654,7 @@
 "tab": "other",
 "title": "Fire Protection Engineering Intern",
 "url": "https://jobs.smartrecruiters.com/AECOM2/744000168771364",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -616,7 +668,7 @@
 "CX_2001"
 ],
 "level": "upper",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Our WSP Data Center CoE team is seeking a full-time Mechanical Engineering Intern - Summer 2027 to work out of our Milwaukee, WI office.   This temporary position is seeking individuals currently enrolled in an Undergrad",
 "location": [
 "Milwaukee, WI"
 ],
@@ -631,6 +683,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101862",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -659,6 +712,7 @@
 "tab": "other",
 "title": "Space Systems Intern",
 "url": "https://jobs.ashbyhq.com/overviewenergy/a2bac66b-8d74-4f76-963c-2d193c1b4263",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -688,6 +742,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern",
 "url": "https://jobs.ashbyhq.com/overviewenergy/15c4733e-c3ac-43c1-8cf6-d2442b67b0aa",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -702,7 +757,7 @@
 "CTCExternal"
 ],
 "level": "upper",
-"level_why": "Currently enrolled in a bachelor's degree program and will be a rising junior or rising senior in summer 2027, majoring in Environmental Engineering, Environmental Sciences, Occupational Environmental",
+"level_why": "Currently enrolled in a bachelor's degree program and will be a rising junior or rising senior in summer 2027, majoring in Environmental Engineering, Environmental Sciences, Occupational Environmental Health Sciences (OE",
 "location": [
 "Tanner, AL"
 ],
@@ -715,6 +770,7 @@
 "tab": "other",
 "title": "EH&S Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/EH-S-Engineering-Intern_27137",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -738,10 +794,11 @@
 "ref": "1009441",
 "status": "open",
 "sys": "oracle",
-"tab": "mechanical",
+"tab": "other",
 "title": "Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441",
-"why": "No majors listed; sorted by title"
+"v": 5,
+"why": "Open to engineering majors in general"
 },
 {
 "checked": "2026-12-30",
@@ -766,6 +823,7 @@
 "tab": "other",
 "title": "Facilities Engineering Intern - Summer 2027",
 "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241719003",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -778,7 +836,7 @@
 "hadrian-automation"
 ],
 "level": "upper",
-"level_why": "This is a hands-on internship for rising seniors and first-year MBA students.",
+"level_why": "Currently enrolled in a full-time undergraduate or MBA program, with an expected graduation date in 2028",
 "location": [
 "Los Angeles, CA"
 ],
@@ -791,6 +849,7 @@
 "tab": "other",
 "title": "Strategy & Operations Intern",
 "url": "https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -824,6 +883,7 @@
 "tab": "other",
 "title": "Internship 2027",
 "url": "https://jobs.ashbyhq.com/cowboyspace/785956e4-2d57-4b5a-9621-c2e54e99ccc0",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -836,7 +896,7 @@
 "cobot"
 ],
 "level": "any",
-"level_why": "You will build skills alongside senior engineers: Learn directly through structured onboarding, technical reviews, and hands-on, cross-functional troubleshooting and implementing creative solutions to",
+"level_why": "",
 "location": [
 "Santa Clara"
 ],
@@ -852,6 +912,7 @@
 "tab": "mechanical",
 "title": "Robotics Integration Engineering Intern",
 "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -866,7 +927,7 @@
 "entegriscareers"
 ],
 "level": "upper",
-"level_why": "Assignments will be completed with guidance from experienced engineers and technical team members.",
+"level_why": "Currently pursuing a bachelor's degree in (Graduating 2027 or 2028):Mechanical EngineeringIndustrial EngineeringManufacturing EngineeringEngineering TechnologyPlastics or Polymer Engineeringor a related technical discipl",
 "location": [
 "Rockrimmon, Colorado Springs, CO"
 ],
@@ -883,6 +944,7 @@
 "tab": "other",
 "title": "New Product Introduction Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15881",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -895,8 +957,8 @@
 "hdhl.fa.us6.oraclecloud.com",
 "CX_1"
 ],
-"level": "upper",
-"level_why": "The role of a Co-op/Summer/Intern Student is to perform a variety of assignments within the process engineering discipline under the direct supervision of a Senior Designer or Engineer.",
+"level": "any",
+"level_why": "",
 "location": [
 "Boise, ID"
 ],
@@ -912,6 +974,7 @@
 "tab": "other",
 "title": "Process Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009463",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -924,8 +987,8 @@
 "hdhl.fa.us6.oraclecloud.com",
 "CX_1"
 ],
-"level": "upper",
-"level_why": "The role of a Co-op/Summer/Intern Student is to perform a variety of assignments within the process engineering discipline under the direct supervision of a Senior Designer or Engineer.",
+"level": "any",
+"level_why": "",
 "location": [
 "Denver, CO"
 ],
@@ -941,6 +1004,7 @@
 "tab": "other",
 "title": "Process Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -967,6 +1031,7 @@
 "tab": "other",
 "title": "Quality Engineer Internship - Summer 2027",
 "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -993,6 +1058,7 @@
 "tab": "other",
 "title": "Operations Management Internship - Summer 2027",
 "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121285",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -1005,7 +1071,7 @@
 "aircapture"
 ],
 "level": "upper",
-"level_why": "Leverage your technical understanding to facilitate cross team communication and anticipate technical risks and dependencies, pushing when needed to get information or tasks completed",
+"level_why": "Completed junior year or equivalent in an engineering discipline such as mechanical, chemical, environmental or similar",
 "location": [
 "Berkeley, CA"
 ],
@@ -1021,6 +1087,7 @@
 "tab": "mechanical",
 "title": "Technical Program Management Intern",
 "url": "https://job-boards.greenhouse.io/aircapture/jobs/4737862006",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1033,7 +1100,7 @@
 "fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX_1"
 ],
-"level": "any",
+"level": "upper",
 "level_why": "Are currently enrolled as an undergraduate junior",
 "location": [
 "MN"
@@ -1047,6 +1114,7 @@
 "tab": "other",
 "title": "Field/Operations Intern - Summer 2027 (Engineering, Operations, Estimating)",
 "url": "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23240",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -1079,6 +1147,7 @@
 "tab": "mechanical",
 "title": "Technical Innovation Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1109,6 +1178,7 @@
 "tab": "mechanical",
 "title": "Process Engineering Intern",
 "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9054",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1141,6 +1211,7 @@
 "tab": "other",
 "title": "Water Engineer Intern",
 "url": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46849",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -1153,7 +1224,7 @@
 "verkada"
 ],
 "level": "upper",
-"level_why": "",
+"level_why": "2027/2028 Graduation Date",
 "location": [
 "San Mateo, CA"
 ],
@@ -1168,6 +1239,7 @@
 "tab": "mechanical",
 "title": "Product Design Mechanical Engineer (Summer Co-op)",
 "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -1197,6 +1269,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Intern - Supplier Development Engineer - 6463",
 "url": "https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1228,6 +1301,7 @@
 "tab": "other",
 "title": "Field Engineering Intern",
 "url": "https://jobs.smartrecruiters.com/Veolia/744000167584470",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -1256,6 +1330,7 @@
 "tab": "other",
 "title": "Field Engineering Intern",
 "url": "https://jobs.smartrecruiters.com/Veolia/744000167584120",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -1283,6 +1358,7 @@
 "tab": "other",
 "title": "Field Engineering Intern",
 "url": "https://jobs.smartrecruiters.com/Veolia/744000167583904",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -1314,6 +1390,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Engineering Co-Op - Morrow, GA",
 "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625171",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1326,7 +1403,7 @@
 "summer_intern_program"
 ],
 "level": "any",
-"level_why": "Reports to : Senior Engineering Manager",
+"level_why": "",
 "location": [
 "Raleigh, NC (Hybrid)"
 ],
@@ -1341,6 +1418,7 @@
 "tab": "mechanical",
 "title": "Endeavour Infrastructure - 2027 Summer Mechanical Engineering Intern",
 "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4469017009",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -1353,7 +1431,7 @@
 "Antares"
 ],
 "level": "upper",
-"level_why": "You will be integrated and evaluated as a first-year junior engineer, not simply as an intern.",
+"level_why": "Currently enrolled in at least a bachelor's degree program in an engineering discipline relevant to the work and entering the junior or senior year of study.",
 "location": [
 "Los Angeles"
 ],
@@ -1366,7 +1444,42 @@
 "tab": "other",
 "title": "Systems Engineering Intern - Summer 2027",
 "url": "https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483",
+"v": 5,
 "why": "No majors listed; sorted by title"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "GE Aerospace",
+"found": "2026-12-30",
+"id": "workday|geaerospace|wd5|ge_externalsite|/job/niskayuna/ge-aerospace-research---advanced-manufacturing-lab---inspection-technologies--2027-internship_r5044764-1",
+"key": [
+"geaerospace",
+"wd5",
+"ge_externalsite"
+],
+"level": "upper",
+"level_why": "Current enrollment in a full-time Master's degree program at an accredited university, in Mechanical Engineering, Electrical Engineering, Aerospace Engineering, Materials Science/Engineering, Physics, or related STEM dis",
+"location": [
+"Niskayuna"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Aerospace",
+"Materials",
+"Physics"
+],
+"posted": "2026-12-16",
+"quote": "Current enrollment in a full-time Master's degree program at an accredited university, in Mechanical Engineering, Electrical Engineering, Aerospace Engineering, Materials Science/Engineering, Physics, or related STEM dis",
+"ref": "/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship",
+"url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1",
+"v": 5,
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-30",
@@ -1397,6 +1510,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Engineering Co-Op - Richmond, KY",
 "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625178",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1428,6 +1542,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Engineering Co-Op - Portland, OR",
 "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625175",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1457,7 +1572,8 @@
 "tab": "mechanical",
 "title": "Edged Energy - 2027 Summer Infrastructure Engineering Intern",
 "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009",
-"why": "Mechanical work, and lists mechanical"
+"v": 5,
+"why": "Lists mechanical, not materials"
 },
 {
 "checked": "2026-12-30",
@@ -1469,7 +1585,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Bellevue, Washington",
 "Costa Mesa, California"
@@ -1483,6 +1599,7 @@
 "tab": "other",
 "title": "2027 Product Sourcing Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -1495,7 +1612,7 @@
 "cobot"
 ],
 "level": "fresh",
-"level_why": "We're offering a unique opportunity for rising college freshman, sophomores, and juniors to learn and contribute in a fast-paced startup environment - with a focus on hands-on robot testing and real-w",
+"level_why": "Mechanical Engineer Intern – Rising Freshmen, Sophomores & Juniors",
 "location": [
 "Santa Clara"
 ],
@@ -1511,6 +1628,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer Intern – Rising Freshmen, Sophomores & Juniors",
 "url": "https://jobs.ashbyhq.com/cobot/f4dc3335-555e-4b6e-9b47-5340cd8bafe1",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -1523,7 +1641,7 @@
 "cobot"
 ],
 "level": "any",
-"level_why": "Build skills alongside senior engineers: Learn directly through structured onboarding, technical reviews, and hands-on cross-functional problem solving.",
+"level_why": "",
 "location": [
 "Santa Clara"
 ],
@@ -1539,6 +1657,7 @@
 "tab": "mechanical",
 "title": "Test Engineering Intern",
 "url": "https://jobs.ashbyhq.com/cobot/588be72a-87f1-4c61-80df-19d8656113f7",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1551,7 +1670,7 @@
 "cobot"
 ],
 "level": "fresh",
-"level_why": "We're offering a unique opportunity for rising college freshman, sophomores, and juniors to learn and contribute in a fast-paced startup environment - with a focus on hands-on robot testing and real-w",
+"level_why": "We're offering a unique opportunity for rising college freshman, sophomores, and juniors to learn and contribute in a fast-paced startup environment - with a focus on hands-on robot testing and real-world engineering exp",
 "location": [
 "Santa Clara"
 ],
@@ -1568,6 +1687,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer Intern, Design & Validation",
 "url": "https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -1599,6 +1719,7 @@
 "tab": "other",
 "title": "Field Engineering Intern",
 "url": "https://jobs.smartrecruiters.com/Veolia/744000167190254",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -1612,7 +1733,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited engineering, or related, Undergraduate program with an anticipated graduation date of Dec 2027 or later.",
 "location": [
 "Las Vegas, NV"
 ],
@@ -1625,6 +1746,7 @@
 "tab": "other",
 "title": "Water Resources Engineering Intern- Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100727",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -1650,6 +1772,7 @@
 "tab": "other",
 "title": "Engineering Intern - Summer 2027",
 "url": "https://jobs.ashbyhq.com/westmag/1c62e2e5-5943-49c2-8bf1-031c71d73a54",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -1679,6 +1802,7 @@
 "tab": "other",
 "title": "Camera Systems Engineering Intern - Summer 2027",
 "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -1691,7 +1815,7 @@
 "cobot"
 ],
 "level": "upper",
-"level_why": "",
+"level_why": "Mechanical Engineer Intern — Rising Senior",
 "location": [
 "Santa Clara"
 ],
@@ -1706,6 +1830,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer Intern — Rising Senior",
 "url": "https://jobs.ashbyhq.com/cobot/bf3aded4-d792-4ad1-b3c8-af21f642a494",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -1720,7 +1845,7 @@
 "Careers"
 ],
 "level": "upper",
-"level_why": "Build your professional network, learn directly from senior leaders, and gain a behind-the-scenes view of how the business works - bringing our strategy to life.",
+"level_why": "Currently pursuing a degree in Mechanical Engineering, Electrical Engineering, Computer Engineering, Robotics Engineering, Mechatronics, Computer Science, or a related technical field and graduating December 2027 or May ",
 "location": [
 "SSC Irving TX"
 ],
@@ -1737,7 +1862,39 @@
 "tab": "mechanical",
 "title": "Robotics Engineering Intern",
 "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977",
+"v": 5,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "RTX",
+"found": "2026-12-30",
+"id": "workday|globalhr|wd5|rec_rtx_ext_gateway|/job/us-az-tucson-m02--1151-e-hermans-rd--bldg-m02/chemical-analysis-intern--summer-2027---on-site-_01893966",
+"key": [
+"globalhr",
+"wd5",
+"REC_RTX_Ext_Gateway"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Tucson, AZ"
+],
+"majors": [
+"Chemical",
+"Materials"
+],
+"posted": "2026-12-14",
+"quote": "Must be pursuing Bachelor's or Advanced degree in Chemical Engineering or Material Engineering or related Science, Technology, Engineering or Mathematics (STEM) and actively enrolled through the completion of the interns",
+"ref": "/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Chemical-Analysis-Intern--Summer-2027---On-Site-_01893966",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Chemical Analysis Intern (Summer 2027) (On-Site)",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Chemical-Analysis-Intern--Summer-2027---On-Site-_01893966",
+"v": 5,
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-30",
@@ -1749,7 +1906,7 @@
 "xcimer"
 ],
 "level": "any",
-"level_why": "Qualified candidates must be enrolled in a Bachelor's, Master's or PhD degree program from an accredited college or university in mechanical engineering, electrical engineer, physics, nuclear engineer",
+"level_why": "",
 "location": [
 "Denver, CO"
 ],
@@ -1767,6 +1924,7 @@
 "tab": "other",
 "title": "Summer 2027 Internship - Systems Engineering",
 "url": "https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -1779,7 +1937,7 @@
 "xcimer"
 ],
 "level": "any",
-"level_why": "Qualified candidates must be enrolled in a Bachelor's, Master's or PhD degree program from an accredited college or university in mechanical engineering, electrical engineer, physics, nuclear engineer",
+"level_why": "",
 "location": [
 "Denver, CO"
 ],
@@ -1797,6 +1955,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Manufacturing",
 "url": "https://jobs.lever.co/xcimer/5b1bad22-07c6-423e-9fe5-33926f05fe44",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1826,6 +1985,7 @@
 "tab": "mechanical",
 "title": "Mechanical/Test Engineering Intern – Summer 2027",
 "url": "https://jobs.ashbyhq.com/Terranova/9839405f-c1f8-4a98-8801-0ec5bf603ccf",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -1839,7 +1999,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Currently a candidate pursing a Bachelor's or Master's degree in Electrical Engineering, Mechanical Engineering, Computer Science, or a related field at an accredited school in the USA.",
+"level_why": "",
 "location": [
 "United States"
 ],
@@ -1856,6 +2016,7 @@
 "tab": "mechanical",
 "title": "Optical Sensing Hardware Dev Co-Op",
 "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1868,7 +2029,7 @@
 "metoxinternationalinc"
 ],
 "level": "upper",
-"level_why": "Actively enrolled in a bachelor's degree program (sophomore standing or above) in mechanical engineering, electrical engineering, or a related field at an accredited university, with sophomore standin",
+"level_why": "Actively enrolled in a bachelor's degree program (sophomore standing or above) in mechanical engineering, electrical engineering, or a related field at an accredited university, with sophomore standing or above.",
 "location": [
 "Houston, TX"
 ],
@@ -1884,6 +2045,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Co-Op/Intern (Summer & Fall 2027)",
 "url": "https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5508849008",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -1914,6 +2076,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Intern",
 "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980571002",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1944,6 +2107,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Intern",
 "url": "https://job-boards.greenhouse.io/atoms/jobs/8980570002",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -1972,6 +2136,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Internship - Summer 2027",
 "url": "https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -2001,6 +2166,7 @@
 "tab": "other",
 "title": "Membrane Science Internship - Summer 2027",
 "url": "https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -2030,6 +2196,7 @@
 "tab": "other",
 "title": "Test Engineering Intern (Spring / Summer / Fall 2027)",
 "url": "https://jobs.ashbyhq.com/american-housing/4e5a2fba-898e-4484-bb48-51cc960044b1",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -2044,7 +2211,7 @@
 "NC_Careers"
 ],
 "level": "fresh",
-"level_why": "Applicant must be a high school graduate and at least 18 years old by January 1, 2027.",
+"level_why": "To qualify for a law internship, applicants must have completed at least one year of law school before the beginning of the internship, unless other majors are listed.",
 "location": [
 "Wake County, NC"
 ],
@@ -2057,7 +2224,41 @@
 "tab": "other",
 "title": "ACC Research & Compliance Intern",
 "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/ACC-Research---Compliance-Intern_JR-130388-1",
+"v": 5,
 "why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "RTX",
+"found": "2026-12-30",
+"id": "workday|globalhr|wd5|rec_rtx_ext_gateway|/job/us-ct-east-hartford-etc--400-main-st--bldg-etc/intern--quality-engineering--summer-2027-_01868898",
+"key": [
+"globalhr",
+"wd5",
+"REC_RTX_Ext_Gateway"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"East Hartford, CT"
+],
+"majors": [
+"Mechanical",
+"Industrial",
+"Aerospace",
+"Electrical"
+],
+"posted": "2026-12-10",
+"quote": "Enrolled in a Bachelor's or advanced degree program studying Manufacturing/Mechanical Engineering, Industrial Engineering, Aerospace/Aeronautical Engineering, or Mechatronics and must be actively enrolled through the com",
+"ref": "/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Intern: Quality Engineering (Summer 2027)",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898",
+"v": 5,
+"why": "Lists mechanical, not materials"
 },
 {
 "checked": "2026-12-30",
@@ -2070,7 +2271,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Summer Intern: Students must be enrolled full-time at an accredited U.S. college or university, actively pursuing a degree (Bachelor's, Master's, PhD, MBA, or JD), with a minimum GPA of 2.5. Candidate",
+"level_why": "",
 "location": [
 "Columbus, IN"
 ],
@@ -2083,6 +2284,7 @@
 "tab": "other",
 "title": "Chemical Systems Summer Internship Positions",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437604",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -2095,7 +2297,7 @@
 "until"
 ],
 "level": "any",
-"level_why": "Each of these requires an intersection of a variety of skills and techniques to deliver a completed device.",
+"level_why": "",
 "location": [
 "Bay Area"
 ],
@@ -2112,6 +2314,7 @@
 "tab": "mechanical",
 "title": "Hardware Intern, Instrument Fabrication",
 "url": "https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2137,6 +2340,7 @@
 "tab": "other",
 "title": "Avionics Manufacturing Engineering Intern - Summer 2027",
 "url": "https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -2149,7 +2353,7 @@
 "lucidmotors"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a Bachelor's or Master's Degree program at an accredited university",
+"level_why": "",
 "location": [
 "Newark, CA"
 ],
@@ -2166,6 +2370,7 @@
 "tab": "mechanical",
 "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
 "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2178,7 +2383,7 @@
 "lexingtonmedical"
 ],
 "level": "any",
-"level_why": "Currently enrolled at an accredited university in an undergraduate or graduate program in Mechanical Engineering, Electrical Engineering, Mechatronics, or a similar technical discipline.",
+"level_why": "",
 "location": [
 "Bedford, MA"
 ],
@@ -2194,6 +2399,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineering Intern",
 "url": "https://job-boards.greenhouse.io/lexingtonmedical/jobs/5507864008",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2225,6 +2431,7 @@
 "tab": "mechanical",
 "title": "Intern - User Centered Design (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---User-Centered-Design--Summer-2027-_R041132",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2256,6 +2463,7 @@
 "tab": "mechanical",
 "title": "Operations Management Intern",
 "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Operations-Management-Intern_R17093",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2287,7 +2495,64 @@
 "tab": "mechanical",
 "title": "Operations Management Intern",
 "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Edison-New-Jersey/Operations-Management-Intern_R17133",
+"v": 5,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "RTX",
+"found": "2026-12-30",
+"id": "workday|globalhr|wd5|rec_rtx_ext_gateway|/job/us-ma-tewksbury-tb2--50-apple-hill-dr--sudbury-bldg-tewksbury-tb2-200-sudbury/advanced-technology-aiss-engineering-intern--summer-2027---onsite-_01893757",
+"key": [
+"globalhr",
+"wd5",
+"REC_RTX_Ext_Gateway"
+],
+"level": "fresh",
+"level_why": "(Freshman Technical Intern)- must be enrolled in a Bachelor's degree program",
+"location": [
+"Tewksbury, MA"
+],
+"majors": [],
+"posted": "2026-12-09",
+"quote": "",
+"ref": "/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893757",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893757",
+"v": 5,
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "RTX",
+"found": "2026-12-30",
+"id": "workday|globalhr|wd5|rec_rtx_ext_gateway|/job/us-ma-tewksbury-tb2--50-apple-hill-dr--sudbury-bldg-tewksbury-tb2-200-sudbury/advanced-technology-aiss-engineering-intern--summer-2027---onsite-_01893750",
+"key": [
+"globalhr",
+"wd5",
+"REC_RTX_Ext_Gateway"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Tewksbury, MA"
+],
+"majors": [],
+"posted": "2026-12-09",
+"quote": "",
+"ref": "/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750",
+"v": 5,
+"why": "Open to engineering majors in general"
 },
 {
 "checked": "2026-12-30",
@@ -2316,6 +2581,7 @@
 "tab": "mechanical",
 "title": "Design Engineer Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Latrobe-PA/Design-Engineer-Intern_27063",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2345,7 +2611,64 @@
 "tab": "other",
 "title": "2027 Technical Operations Intern - Drug Product Pilot Plant",
 "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017340236",
+"v": 5,
 "why": "Several majors fit"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "P&G",
+"found": "2026-12-30",
+"id": "workday|pg|wd5|1000|/job/mason-bus-and-innovation-ctr/university-of-cincinnati-associate-researcher-co-op_r000164170",
+"key": [
+"pg",
+"wd5",
+"1000"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"MASON BUS AND INNOVATION CTR"
+],
+"majors": [],
+"posted": "2026-12-08",
+"quote": "",
+"ref": "/job/MASON-BUS-AND-INNOVATION-CTR/University-of-Cincinnati-Associate-Researcher-Co-Op_R000164170",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "University of Cincinnati Associate Researcher Co-Op",
+"url": "https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/University-of-Cincinnati-Associate-Researcher-Co-Op_R000164170",
+"v": 5,
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "P&G",
+"found": "2026-12-30",
+"id": "workday|pg|wd5|1000|/job/mason-bus-and-innovation-ctr/cincinnati-state-associate-researcher-co-op_r000164168",
+"key": [
+"pg",
+"wd5",
+"1000"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"MASON BUS AND INNOVATION CTR"
+],
+"majors": [],
+"posted": "2026-12-08",
+"quote": "",
+"ref": "/job/MASON-BUS-AND-INNOVATION-CTR/Cincinnati-State-Associate-Researcher-Co-Op_R000164168",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Cincinnati State Associate Researcher Co-Op",
+"url": "https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/Cincinnati-State-Associate-Researcher-Co-Op_R000164168",
+"v": 5,
+"why": "Open to engineering majors in general"
 },
 {
 "checked": "2026-12-30",
@@ -2358,7 +2681,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Applicants must be currently enrolled in an accredited Bachelor's Degree or Master's Degree engineering program, with preference to those focusing on structural design. #Student",
+"level_why": "",
 "location": [
 "Cincinnati, OH"
 ],
@@ -2371,6 +2694,7 @@
 "tab": "mechanical",
 "title": "Structural Engineering Internship (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009203",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -2398,6 +2722,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Intern, Computational Designer",
 "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2425,6 +2750,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Intern, Computational Designer, 3D Specialist",
 "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2454,6 +2780,7 @@
 "tab": "mechanical",
 "title": "Intern, Engineering Program Management",
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2466,7 +2793,7 @@
 "lucidmotors"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a Bachelor's Degree program at an accredited university",
+"level_why": "",
 "location": [
 "Southfield, MI"
 ],
@@ -2483,6 +2810,7 @@
 "tab": "mechanical",
 "title": "Intern, Supplier Industrialization Engineer, Summer 2027",
 "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2508,6 +2836,7 @@
 "tab": "other",
 "title": "Quality Engineering Co-op 2027",
 "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165785707",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -2537,6 +2866,7 @@
 "tab": "mechanical",
 "title": "Optics Mfg Industrial Engineering Intern",
 "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2550,7 +2880,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited Bachelor of Science Mechanical, Corrosion or System Engineering or related, Undergraduate program with an anticipated graduation date of May 2028 or later.",
 "location": [
 "Washington, DC"
 ],
@@ -2565,32 +2895,8 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern- Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "iCapital Network",
-"found": "2026-12-30",
-"id": "greenhouse|icapitalnetwork|8958678002",
-"key": [
-"icapitalnetwork"
-],
-"level": "upper",
-"level_why": "Participate in an intern team project, culminating in an end-of-summer presentation to a panel of senior executives.",
-"location": [
-"New York, New York"
-],
-"majors": [],
-"posted": "2026-12-07",
-"quote": "",
-"ref": "8958678002",
-"status": "open",
-"sys": "greenhouse",
-"tab": "mechanical",
-"title": "Platform Infrastructure - Summer 2027 Intern",
-"url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
-"why": "No majors listed; sorted by title"
 },
 {
 "checked": "2026-12-30",
@@ -2602,7 +2908,7 @@
 "echodyneinternships"
 ],
 "level": "any",
-"level_why": "A completed engineering verification or performance characterization project, including test objectives, methodology, and execution.",
+"level_why": "",
 "location": [
 "Kirkland, WA"
 ],
@@ -2621,6 +2927,7 @@
 "tab": "other",
 "title": "Summer Intern – Radar Verification & Flight Test",
 "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -2650,6 +2957,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -2680,6 +2988,7 @@
 "tab": "mechanical",
 "title": "Product and Technology Intern (Summer 2027)",
 "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026214",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2692,7 +3001,7 @@
 "neptunemedical"
 ],
 "level": "any",
-"level_why": "REPORTS TO: Senior Program Manager",
+"level_why": "",
 "location": [
 "Burlingame, California"
 ],
@@ -2709,6 +3018,7 @@
 "tab": "mechanical",
 "title": "Robotics Project Management Co-op",
 "url": "https://job-boards.greenhouse.io/neptunemedical/jobs/4761101005",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2737,6 +3047,7 @@
 "tab": "other",
 "title": "Applied Research Intern - Water (Spring/Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009139",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -2750,7 +3061,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "The 2027 Summer Internship Program also includes: lunch & learns presented by senior leaders, tours of our manufacturing plants & processes, networking opportunities, volunteering in the local communi",
+"level_why": "Minimum completion of Sophomore level coursework from an accredited institution.",
 "location": [
 "Del Rio, TX"
 ],
@@ -2766,6 +3077,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineering Intern",
 "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2779,7 +3091,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "The 2027 Summer Internship Program also includes: lunch & learns presented by senior leaders, tours of our manufacturing plants & processes, networking opportunities, volunteering in the local communi",
+"level_why": "Minimum completion of Sophomore level coursework from an accredited institution.",
 "location": [
 "Del Rio, TX"
 ],
@@ -2795,6 +3107,7 @@
 "tab": "mechanical",
 "title": "Launch Engineering Intern",
 "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120894",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2808,7 +3121,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "The 2027 Summer Internship Program also includes: lunch & learns presented by senior leaders, tours of our manufacturing plants & processes, networking opportunities, volunteering in the local communi",
+"level_why": "Minimum completion of Sophomore level coursework from an accredited institution.",
 "location": [
 "Del Rio, TX"
 ],
@@ -2824,6 +3137,7 @@
 "tab": "mechanical",
 "title": "Process Engineering Intern",
 "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120893",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2837,7 +3151,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "The 2027 Summer Internship Program also includes: lunch & learns presented by senior leaders, tours of our manufacturing plants & processes, networking opportunities, volunteering in the local communi",
+"level_why": "Minimum completion of Sophomore level coursework from an accredited institution.",
 "location": [
 "Del Rio, TX"
 ],
@@ -2853,6 +3167,7 @@
 "tab": "mechanical",
 "title": "Automation / Program Engineering Intern",
 "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120892",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2882,6 +3197,7 @@
 "tab": "mechanical",
 "title": "Design Engineering Intern",
 "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12068",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2893,7 +3209,7 @@
 "key": [
 "starfish-space-inc"
 ],
-"level": "any",
+"level": "upper",
 "level_why": "Open to: Sophomores, Juniors, Seniors, Graduates, Grad Students",
 "location": [
 "Tukwila, Washington"
@@ -2909,6 +3225,7 @@
 "tab": "other",
 "title": "Satellite Systems Engineering Intern",
 "url": "https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -2920,7 +3237,7 @@
 "key": [
 "starfish-space-inc"
 ],
-"level": "any",
+"level": "upper",
 "level_why": "Open to: Sophomores, Juniors, Seniors, Graduates, Grad Students",
 "location": [
 "Tukwila, Washington"
@@ -2937,6 +3254,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern",
 "url": "https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -2948,7 +3266,7 @@
 "key": [
 "starfish-space-inc"
 ],
-"level": "any",
+"level": "upper",
 "level_why": "Open to: Juniors, Seniors, Graduates, Grad Students",
 "location": [
 "Tukwila, Washington"
@@ -2964,6 +3282,7 @@
 "tab": "other",
 "title": "Guidance, Navigation and Control (GNC) Engineering Intern",
 "url": "https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -2991,6 +3310,7 @@
 "tab": "other",
 "title": "Intern - Operations Leadership (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Operations-Leadership-Co-Op--Jan---Aug-2027-_R040314",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3004,7 +3324,7 @@
 "jobs"
 ],
 "level": "upper",
-"level_why": "3rd or 4th year undergraduate student at an accredited university, pursuing a degree in Mechanical Engineering, Electrical Engineering, Systems Engineering, Computer Engineering, Computer Science, Ind",
+"level_why": "3rd or 4th year undergraduate student at an accredited university, pursuing a degree in Mechanical Engineering, Electrical Engineering, Systems Engineering, Computer Engineering, Computer Science, Industrial Engineering,",
 "location": [
 "Houston, TX"
 ],
@@ -3023,6 +3343,7 @@
 "tab": "mechanical",
 "title": "Systems and Reliability Engineering Intern",
 "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12037",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3048,6 +3369,7 @@
 "tab": "other",
 "title": "Print Production Intern (Summer 2027)",
 "url": "https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3077,6 +3399,7 @@
 "tab": "mechanical",
 "title": "Intern, Hardware Engineering (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3089,7 +3412,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Actively pursuing a bachelor's or graduate degree in Chemistry, Chemical Engineering, Materials Science, or a related field (juniors and seniors preferred)",
 "location": [
 "Calhoun, GA"
@@ -3107,6 +3430,7 @@
 "tab": "other",
 "title": "Chemist R&D, Intern (Summer 2027) GA",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5488",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -3119,7 +3443,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Actively pursuing a bachelor's or graduate degree in Mechanical Engineering or a related technical field (juniors and seniors preferred)",
 "location": [
 "Deerfield Beach, FL"
@@ -3135,6 +3459,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer, Intern (Summer 2027)",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5487",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -3166,32 +3491,8 @@
 "tab": "mechanical",
 "title": "Service Engineer Intern",
 "url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064",
+"v": 5,
 "why": "Lists mechanical, not materials"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "Skydio",
-"found": "2026-12-30",
-"id": "ashby|skydio|ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
-"key": [
-"skydio"
-],
-"level": "any",
-"level_why": "",
-"location": [
-"San Mateo, California"
-],
-"majors": [],
-"posted": "2026-12-01",
-"quote": "",
-"ref": "ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
-"status": "open",
-"sys": "ashby",
-"tab": "mechanical",
-"title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
-"url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
-"why": "No majors listed; sorted by title"
 },
 {
 "checked": "2026-12-30",
@@ -3218,6 +3519,7 @@
 "tab": "other",
 "title": "Engineering Technical Training/Writing Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Technical-Writing-Intern_26977",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3244,6 +3546,7 @@
 "tab": "other",
 "title": "Process & Manufacturing Engineering Intern (Summer 2027)",
 "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3270,6 +3573,7 @@
 "tab": "other",
 "title": "Plant Process Engineer Intern",
 "url": "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3299,6 +3603,7 @@
 "tab": "mechanical",
 "title": "Robotics Intern, Mobile Manipulation",
 "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3312,7 +3617,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "Your role is to work with guidance and direction on tasks and smaller projects, and as a team member of a larger project under the guidance of a Senior Engineer.",
+"level_why": "Must have completed at least second year of Bachelors' program in Mechanical Engineering by start date of Internship",
 "location": [
 "Seattle, WA"
 ],
@@ -3327,6 +3632,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009026",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -3339,8 +3645,8 @@
 "fa-essf-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX_1"
 ],
-"level": "any",
-"level_why": "MidAmerican Energy Company is seeking students pursuing a bachelor's degree in engineering, sophomore or higher standing, with an anticipated graduation date after August 2027. As an Electric Distribu",
+"level": "upper",
+"level_why": "MidAmerican Energy Company is seeking students pursuing a bachelor's degree in engineering, sophomore or higher standing, with an anticipated graduation date after August 2027. As an Electric Distribution Engineering Int",
 "location": [
 "Sioux City, IA"
 ],
@@ -3353,6 +3659,7 @@
 "tab": "other",
 "title": "Intern - Electric Distribution Engineering",
 "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006133",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3366,7 +3673,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "MidAmerican Energy Company is seeking a student pursuing a bachelor's degree in engineering graduating later than August 2027. Gas Transmission Engineering interns will be exposed to a variety of proj",
+"level_why": "MidAmerican Energy Company is seeking a student pursuing a bachelor's degree in engineering graduating later than August 2027. Gas Transmission Engineering interns will be exposed to a variety of projects and activities ",
 "location": [
 "Cedar Rapids, IA"
 ],
@@ -3379,6 +3686,7 @@
 "tab": "other",
 "title": "Intern - Gas Transmission Engineering",
 "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006048",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3391,7 +3699,7 @@
 "shield"
 ],
 "level": "upper",
-"level_why": "* You will be partnered with a senior engineer as mentor and guide for technical input and professional development.",
+"level_why": "* Have completed at least the 2nd year of a relevant degree.",
 "location": [
 "Dallas, TX, US"
 ],
@@ -3404,6 +3712,7 @@
 "tab": "other",
 "title": "2027 Summer Intern - X-BAT Engineering Avionics - 5923",
 "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -3418,7 +3727,7 @@
 "Draper_Careers"
 ],
 "level": "any",
-"level_why": "Enrolled in an accredited full-time undergraduate or graduate degree program required.",
+"level_why": "",
 "location": [
 "Cambridge, MA"
 ],
@@ -3434,6 +3743,7 @@
 "tab": "other",
 "title": "Simulation Engineering Intern (Summer 2027)",
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -3466,6 +3776,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineering Intern",
 "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1903",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3494,6 +3805,7 @@
 "tab": "other",
 "title": "Mechanical Ground Systems Engineering Internship (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -3523,6 +3835,7 @@
 "tab": "mechanical",
 "title": "Reliability Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Reliability-Engineering-Intern_27045",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3536,7 +3849,7 @@
 "wd5",
 "CTCExternal"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Preference for rising Juniors & Seniors to support this summer internship",
 "location": [
 "Tanner, AL"
@@ -3554,6 +3867,7 @@
 "tab": "mechanical",
 "title": "Project Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Project-Engineering-Intern_27044",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3585,6 +3899,7 @@
 "tab": "mechanical",
 "title": "Reliability Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Reliability-Engineering-Intern_26976",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3614,6 +3929,7 @@
 "tab": "materials",
 "title": "Metallurgy Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -3671,6 +3987,7 @@
 "tab": "other",
 "title": "Hydrogeology Intern – Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008923",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3697,6 +4014,7 @@
 "tab": "mechanical",
 "title": "2027 Mechanical Engineering Intern",
 "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12003",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -3726,6 +4044,7 @@
 "tab": "mechanical",
 "title": "Forward Deployed Engineering Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/first-resonance/465193ff-26d7-41d1-8202-2b4ecb22ad0a",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3738,7 +4057,7 @@
 "thealleninstitute"
 ],
 "level": "any",
-"level_why": "Employers can only use E-Verify once you have accepted a job offer and completed the Form I-9.",
+"level_why": "",
 "location": [
 "Seattle, WA"
 ],
@@ -3751,6 +4070,7 @@
 "tab": "other",
 "title": "Research Internship, Climate Modeling",
 "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3767,16 +4087,19 @@
 "location": [
 "San Leandro, CA"
 ],
-"majors": [],
+"majors": [
+"Mechanical"
+],
 "posted": "2026-11-20",
-"quote": "",
+"quote": "Junior or Senior standing in a 4-year Mechanical Engineering program",
 "ref": "4515017009",
 "status": "open",
 "sys": "greenhouse",
 "tab": "mechanical",
 "title": "Summer 2027 Mechanical Engineering - Precision Positioning and Alignment Internship",
 "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4515017009",
-"why": "No majors listed; sorted by title"
+"v": 5,
+"why": "Mechanical work, and lists mechanical"
 },
 {
 "checked": "2026-12-30",
@@ -3788,7 +4111,7 @@
 "lucidmotors"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a Bachelor's or Master's Degree program at an accredited university",
+"level_why": "",
 "location": [
 "Newark, CA"
 ],
@@ -3804,6 +4127,7 @@
 "tab": "mechanical",
 "title": "Intern, Vehicle Motion Controls Engineer, Summer 2027",
 "url": "https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -3818,7 +4142,7 @@
 "Reh"
 ],
 "level": "upper",
-"level_why": "Must be a junior, senior, or graduate student enrolled in an accredited college, university, or master's program for the duration of the term, pursuing a degree in Mechanical Engineering, Manufacturin",
+"level_why": "Must be a junior, senior, or graduate student enrolled in an accredited college, university, or master's program for the duration of the term, pursuing a degree in Mechanical Engineering, Manufacturing Engineering, Indus",
 "location": [
 "Sheboygan,WI"
 ],
@@ -3836,6 +4160,7 @@
 "tab": "mechanical",
 "title": "Facilities Engineering Co-Op 2027",
 "url": "https://rehlko.wd12.myworkdayjobs.com/Reh/job/SheboyganWI/Facilities-Engineering-Co-Op-2027_R05233",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3865,6 +4190,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Intern: R&D Engineering Intern",
 "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11503",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3894,6 +4220,7 @@
 "tab": "other",
 "title": "Internship, GNC Engineering (Summer 2027)",
 "url": "https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -3906,7 +4233,7 @@
 "lucidmotors"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a Bachelor's or Master's Degree program at an accredited university",
+"level_why": "",
 "location": [
 "Newark, CA"
 ],
@@ -3924,6 +4251,7 @@
 "tab": "mechanical",
 "title": "Intern, ADAS Systems, Summer 2027",
 "url": "https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3936,7 +4264,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Costa Mesa, California"
 ],
@@ -3953,7 +4281,36 @@
 "tab": "mechanical",
 "title": "2027 Engineering Systems Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5302147007?gh_jid=5302147007",
+"v": 5,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "RTX",
+"found": "2026-12-30",
+"id": "workday|globalhr|wd5|rec_rtx_ext_gateway|/job/us-ia-cedar-rapids-137--855-35th-st-ne--bldg-137/systems-engineering-intern--summer-2027----onsite_01869961",
+"key": [
+"globalhr",
+"wd5",
+"REC_RTX_Ext_Gateway"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Cedar Rapids, IA"
+],
+"majors": [],
+"posted": "2026-11-18",
+"quote": "",
+"ref": "/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Systems-Engineering-Intern--Summer-2027----Onsite_01869961",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Systems Engineering Intern (Summer 2027) - Onsite",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Systems-Engineering-Intern--Summer-2027----Onsite_01869961",
+"v": 5,
+"why": "No majors listed; sorted by title"
 },
 {
 "checked": "2026-12-30",
@@ -3966,7 +4323,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Summer Intern: Students must be enrolled full-time at an accredited U.S. college or university, actively pursuing a degree (Bachelor's, Master's, PhD, MBA, or JD), with a minimum GPA of 2.5. Candidate",
+"level_why": "",
 "location": [
 "Galesburg, MI"
 ],
@@ -3979,6 +4336,7 @@
 "tab": "mechanical",
 "title": "ECJV - Mechanical Engineering Internship",
 "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2439868",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -4008,6 +4366,7 @@
 "tab": "materials",
 "title": "Materials Engineer, Plastics & Foams - Intern (Summer 2027) FL",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5429",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -4036,6 +4395,7 @@
 "tab": "other",
 "title": "Pioneering Medicines: Drug Substance (Process Modeling) Co-Op",
 "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8948840002",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -4047,7 +4407,7 @@
 "key": [
 "castelioncorporation"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Rising junior, senior, graduate-level students (M.S. and Ph.D.) are preferred.",
 "location": [
 "Rio Rancho, NM",
@@ -4068,7 +4428,71 @@
 "tab": "mechanical",
 "title": "Spring/Summer 2027 Engineering Internships",
 "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4464192009",
+"v": 5,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "RTX",
+"found": "2026-12-30",
+"id": "workday|globalhr|wd5|rec_rtx_ext_gateway|/job/us-ia-cedar-rapids-130--5350-c-ave-ne--bldg-130/systems-engineering-intern---open-systems-solutions---summer-2027---onsite_01887898",
+"key": [
+"globalhr",
+"wd5",
+"REC_RTX_Ext_Gateway"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Cedar Rapids, IA"
+],
+"majors": [
+"Mechanical",
+"Aerospace"
+],
+"posted": "2026-11-17",
+"quote": "Must be pursuing Bachelor's or Advanced degree in Mechanical, Aerospace Engineering, or a related engineering degree and actively enrolled through the completion of the internship/co-op session.",
+"ref": "/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Intern---Open-Systems-Solutions---Summer-2027---Onsite_01887898",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Systems Engineering Intern - Open Systems Solutions - Summer 2027 - Onsite",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Intern---Open-Systems-Solutions---Summer-2027---Onsite_01887898",
+"v": 5,
+"why": "Aerospace, chemical or systems role"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "RTX",
+"found": "2026-12-30",
+"id": "workday|globalhr|wd5|rec_rtx_ext_gateway|/job/us-ia-cedar-rapids-104--400-collins-rd-ne--bldg-104/systems-engineering-intern---open-systems-solutions---summer-2027---onsite_01887900",
+"key": [
+"globalhr",
+"wd5",
+"REC_RTX_Ext_Gateway"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Cedar Rapids, IA",
+"Ft Wayne, IN"
+],
+"majors": [
+"Mechanical",
+"Aerospace"
+],
+"posted": "2026-11-17",
+"quote": "Must be pursuing Bachelor's or Advanced degree in Mechanical, Aerospace Engineering, or related engineering degree and actively enrolled through the completion of the internship/co-op session.",
+"ref": "/job/US-IA-CEDAR-RAPIDS-104--400-Collins-Rd-NE--BLDG-104/Systems-Engineering-Intern---Open-Systems-Solutions---Summer-2027---Onsite_01887900",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Systems Engineering Intern - Open Systems Solutions - Summer 2027 - Onsite",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-104--400-Collins-Rd-NE--BLDG-104/Systems-Engineering-Intern---Open-Systems-Solutions---Summer-2027---Onsite_01887900",
+"v": 5,
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-30",
@@ -4095,6 +4519,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Internship (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/american-housing/150d7707-05f9-4216-bcf2-d8bfb80a40df",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -4160,6 +4585,7 @@
 "tab": "materials",
 "title": "Materials Solutions Engineering Intern - Summer 2027",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -4173,7 +4599,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Currently a candidate for a Bachelor's degree, Master's degree, or Diploma in Mechanical Engineering, Mechatronics Engineering, Manufacturing Engineering, Product Design Engineering, Engineering Physi",
+"level_why": "",
 "location": [
 "United States"
 ],
@@ -4191,6 +4617,7 @@
 "tab": "mechanical",
 "title": "Mechanical Design Intern",
 "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41816",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -4207,16 +4634,21 @@
 "location": [
 "San Leandro, CA"
 ],
-"majors": [],
+"majors": [
+"Mechanical",
+"Civil",
+"Aerospace"
+],
 "posted": "2026-11-16",
-"quote": "",
+"quote": "Junior, senior, or graduate standing in a Mechanical Engineering, Civil Engineering, Aerospace Engineering, or Engineering Mechanics program",
 "ref": "4505980009",
 "status": "open",
 "sys": "greenhouse",
 "tab": "mechanical",
 "title": "Summer 2027 Structures & Tooling Engineering Internship",
 "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009",
-"why": "No majors listed; sorted by title"
+"v": 5,
+"why": "Mechanical work, and lists mechanical"
 },
 {
 "checked": "2026-12-30",
@@ -4236,13 +4668,14 @@
 "Mechanical"
 ],
 "posted": "2026-11-16",
-"quote": "Hands-on mechanical design experience gained through coursework, student clubs, research, or personal projects.",
+"quote": "Junior or Senior standing in a 4-year Mechanical Engineering program",
 "ref": "4505884009",
 "status": "open",
 "sys": "greenhouse",
 "tab": "mechanical",
 "title": "Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship",
 "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505884009",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -4259,16 +4692,20 @@
 "location": [
 "San Leandro, CA"
 ],
-"majors": [],
+"majors": [
+"Mechanical",
+"Physics"
+],
 "posted": "2026-11-16",
-"quote": "",
+"quote": "Junior or Senior or post-graduate (Masters/PhD) standing in a 4-year Mechanical Engineering, Engineering Physics, or Physics program",
 "ref": "4505556009",
 "status": "open",
 "sys": "greenhouse",
 "tab": "other",
 "title": "Summer 2027 Vacuum Systems Engineering Internship",
 "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505556009",
-"why": "No majors listed; sorted by title"
+"v": 5,
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-30",
@@ -4280,7 +4717,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Honolulu, Hawaii",
 "Washington, District of Columbia"
@@ -4294,6 +4731,7 @@
 "tab": "other",
 "title": "2027 Mission Operations Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -4306,7 +4744,7 @@
 "fanaticscollectibles"
 ],
 "level": "any",
-"level_why": "This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more.",
+"level_why": "",
 "location": [
 "Seattle, WA"
 ],
@@ -4319,6 +4757,7 @@
 "tab": "other",
 "title": "Summer 2027 Internship - Game Design Intern",
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507816009",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -4331,7 +4770,7 @@
 "fanaticscollectibles"
 ],
 "level": "any",
-"level_why": "This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more.",
+"level_why": "",
 "location": [
 "Sunnyvale, TX"
 ],
@@ -4347,6 +4786,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Manufacturing Automation & Controls Intern",
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507793009",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4359,7 +4799,7 @@
 "fanaticscollectibles"
 ],
 "level": "any",
-"level_why": "This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more.",
+"level_why": "",
 "location": [
 "Sunnyvale, TX"
 ],
@@ -4376,6 +4816,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Manufacturing Engineering & Capital Projects Intern",
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507781009",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4389,8 +4830,8 @@
 "wd12",
 "BWLCareers"
 ],
-"level": "upper",
-"level_why": "Currently enrolled in an accredited educational institution in an engineering program (e.g., preference in civils/structural, but may include chemical, mechanical, industrial, reliability, electrical)",
+"level": "any",
+"level_why": "Currently enrolled in an accredited educational institution in an engineering program (e.g., preference in civils/structural, but may include chemical, mechanical, industrial, reliability, electrical) with junior or seni",
 "location": [
 "Lansing, MI"
 ],
@@ -4408,7 +4849,41 @@
 "tab": "other",
 "title": "Intern, Electric System Integrity Engineer",
 "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Electric-System-Integrity-Engineer_JR100471",
+"v": 5,
 "why": "Several majors fit"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "GE Aerospace",
+"found": "2026-12-30",
+"id": "workday|geaerospace|wd5|ge_externalsite|/job/bohemia/digital-systems-engineering-intern---bohemia--ny---summer-2027_r5042961-1",
+"key": [
+"geaerospace",
+"wd5",
+"ge_externalsite"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Bohemia"
+],
+"majors": [
+"Aerospace",
+"Systems",
+"Computer science",
+"Electrical"
+],
+"posted": "2026-11-13",
+"quote": "Our customers and partners include the U.S. Government and major aerospace prime weapons systems companies.",
+"ref": "/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Digital Systems Engineering Intern - Bohemia, NY - Summer 2027",
+"url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1",
+"v": 5,
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-30",
@@ -4439,6 +4914,7 @@
 "tab": "mechanical",
 "title": "Product Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Product-Engineering-Intern_REQ-15848",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4464,6 +4940,7 @@
 "tab": "mechanical",
 "title": "Summer 2027: Mechanical Engineering Intern, Ninja (May to August)",
 "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4719580006",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -4492,6 +4969,7 @@
 "tab": "other",
 "title": "System Integration & Test Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/reliable-robotics/f4324206-46a8-460d-b674-53d6e0c4423a",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -4503,7 +4981,7 @@
 "key": [
 "reliable-robotics"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Current undergraduate student pursuing a B.S. in Mechanical, Manufacturing, Aerospace, Electrical, or Mechatronics Engineering (Junior or Senior standing preferred).",
 "location": [
 "Mountain View, CA"
@@ -4522,6 +5000,7 @@
 "tab": "mechanical",
 "title": "Supplier Engineering Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/reliable-robotics/bac27e34-c847-42f7-96d6-2bbd42df649c",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4534,7 +5013,7 @@
 "reliable-robotics"
 ],
 "level": "upper",
-"level_why": "Successful candidates will work alongside senior engineers to design, implement, and test navigation systems.",
+"level_why": "Currently enrolled as a junior or senior in an undergraduate program in aerospace engineering, electrical engineering, or equivalent practical experience",
 "location": [
 "Mountain View, CA"
 ],
@@ -4550,6 +5029,7 @@
 "tab": "other",
 "title": "Flight Navigation Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/reliable-robotics/abe9c754-1559-471f-b472-4c1be9ba6c2f",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -4577,6 +5057,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/reliable-robotics/4aa17839-d94c-478f-9ce9-9974df00314b",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -4605,6 +5086,7 @@
 "tab": "other",
 "title": "Flight Guidance Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/reliable-robotics/3df94176-256f-49be-af9a-c9a8d1d1f5e4",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -4635,6 +5117,7 @@
 "tab": "other",
 "title": "Flight Test Integration Engineer Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -4646,7 +5129,7 @@
 "key": [
 "reliable-robotics"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Current undergraduate student pursuing a B.S. in Mechanical, Manufacturing, Aerospace, Electrical, or Mechatronics Engineering (Junior or Senior standing preferred).",
 "location": [
 "Mountain View, CA"
@@ -4665,6 +5148,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineering Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/reliable-robotics/1085bdf8-f023-4cf6-90ed-93a2f4f6ded8",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4694,6 +5178,7 @@
 "tab": "mechanical",
 "title": "Hardware Test Engineering Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4733,6 +5218,40 @@
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/rockrimmon-colorado-springs-co/equipment-engineering-intern_req-15882",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "Expected graduation between December 2027 and June 2029 is preferred.",
+"location": [
+"Rockrimmon, Colorado Springs, CO"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Manufacturing",
+"Industrial",
+"Chemical"
+],
+"posted": "2026-11-12",
+"quote": "Currently pursuing a bachelor's degree in mechanical, electrical, electromechanical, manufacturing, industrial, chemical, or automation engineering, or a closely related technical field.",
+"ref": "/job/Rockrimmon-Colorado-Springs-CO/Equipment-Engineering-Intern_REQ-15882",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Equipment Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Equipment-Engineering-Intern_REQ-15882",
+"v": 5,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
 "id": "workday|entegris|wd1|entegriscareers|/job/colorado-springs-co/quality-engineering-intern_req-15867",
 "key": [
 "entegris",
@@ -4740,7 +5259,7 @@
 "entegriscareers"
 ],
 "level": "fresh",
-"level_why": "Currently enrolled as a full-time student in an accredited bachelor's degree program.",
+"level_why": "Preferred graduation date between December 2027 and June 2030. Students entering their sophomore, junior, or senior year in Fall 2027 are encouraged to apply.",
 "location": [
 "Colorado Springs, CO"
 ],
@@ -4759,6 +5278,75 @@
 "tab": "other",
 "title": "Quality Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Colorado-Springs-CO/Quality-Engineering-Intern_REQ-15867",
+"v": 5,
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/chaska-mn/quality-engineering-intern_req-15878",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "upper",
+"level_why": "Graduation Year 2029 or sooner: Mechanical Engineering, Manufacturing Engineering, Industrial Engineering, Chemical Engineering, Materials Science or Materials Engineering, Biomedical Engineering, Electrical Engineering,",
+"location": [
+"Chaska, MN"
+],
+"majors": [
+"Manufacturing",
+"Mechanical",
+"Industrial",
+"Chemical",
+"Materials",
+"Biomedical",
+"Electrical"
+],
+"posted": "2026-11-12",
+"quote": "This position is ideal for a student interested in building a career in Quality Engineering, Manufacturing Engineering, Process Engineering, or Operations and looking for meaningful project experience in a professional m",
+"ref": "/job/Chaska-MN/Quality-Engineering-Intern_REQ-15878",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Quality Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Quality-Engineering-Intern_REQ-15878",
+"v": 5,
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/aurora-il/research-associate-intern---summer-2027_req-15864",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Aurora, IL"
+],
+"majors": [
+"Chemistry",
+"Chemical",
+"Materials"
+],
+"posted": "2026-11-12",
+"quote": "Working towards a BA/BS or MS in Chemistry, Chemical Engineering, Material Science, or related field",
+"ref": "/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Research Associate Intern - Summer 2027",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -4820,36 +5408,7 @@
 "tab": "materials",
 "title": "Summer 2027 Materials & Processes Internship - Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Materials---Processes-Internship---Undergraduate_R71431",
-"why": "No majors listed; sorted by title"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "Blue Origin",
-"found": "2026-12-30",
-"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-materials---processes-internship---graduate_r71429",
-"key": [
-"blueorigin",
-"wd5",
-"blueorigin"
-],
-"level": "upper",
-"level_why": "",
-"location": [
-"Greater Seattle Area",
-"Space Coast, FL",
-"Huntsville, AL",
-"Los Angeles, CA"
-],
-"majors": [],
-"posted": "2026-11-12",
-"quote": "",
-"ref": "/job/Greater-Seattle-Area/Summer-2027-Materials---Processes-Internship---Graduate_R71429",
-"status": "open",
-"sys": "workday",
-"tab": "materials",
-"title": "Summer 2027 Materials & Processes Internship - Graduate",
-"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Materials---Processes-Internship---Graduate_R71429",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -4876,6 +5435,7 @@
 "tab": "mechanical",
 "title": "CAD/Modeling Tech Intern OR - Summer 2027",
 "url": "https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1624",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -4888,7 +5448,7 @@
 "zoox"
 ],
 "level": "upper",
-"level_why": "Good academic standing at an accredited college or university.",
+"level_why": "Expected to graduate between Fall 2027 and Summer 2028 , and enrolled at an accredited institution throughout the internship.",
 "location": [
 "Foster City, CA"
 ],
@@ -4906,6 +5466,7 @@
 "tab": "mechanical",
 "title": "Systems & Safety Engineering Intern [Summer 2027]",
 "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4934,6 +5495,7 @@
 "tab": "other",
 "title": "Systems Engineering, Intern Summer 2027",
 "url": "https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -4945,7 +5507,7 @@
 "key": [
 "castelioncorporation"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Rising junior, senior, or graduate-level student preferred.",
 "location": [
 "Torrance, CA"
@@ -4962,6 +5524,7 @@
 "tab": "other",
 "title": "Propulsion Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4503740009",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -4974,7 +5537,7 @@
 "regent"
 ],
 "level": "any",
-"level_why": "If you want a front-row seat to how a vehicle actually gets tested and moves toward certification, and you're energized by precision, fast shifts in focus, and learning from senior technical experts, ",
+"level_why": "",
 "location": [
 "North Kingstown, Rhode Island"
 ],
@@ -4990,7 +5553,39 @@
 "tab": "mechanical",
 "title": "Test Engineering Intern (Summer)",
 "url": "https://jobs.ashbyhq.com/REGENT/9e314bda-fce1-444b-9874-bacd332880f9",
+"v": 5,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/franklin-ma/r-d-intern_req-15857-1",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Franklin, MA"
+],
+"majors": [
+"Chemical",
+"Materials"
+],
+"posted": "2026-11-10",
+"quote": "Desired Major(s) & Graduation Year: Chemical Engineering or Materials Engineering/ Science., Eligibility:, Must be a currently enrolled student, WHY WORK AT ENTEGRIS?, Lead.",
+"ref": "/job/Franklin-MA/R-D-Intern_REQ-15857-1",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "R&D Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Franklin-MA/R-D-Intern_REQ-15857-1",
+"v": 5,
+"why": "Several majors fit"
 },
 {
 "checked": "2026-12-30",
@@ -5020,6 +5615,7 @@
 "tab": "mechanical",
 "title": "Quality Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Franklin-MA/Quality-Engineering-Intern_REQ-15850",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5053,6 +5649,7 @@
 "tab": "other",
 "title": "Solutions Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -5082,6 +5679,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Mechanical-Engineering-Intern_REQ-15834",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -5114,6 +5712,7 @@
 "tab": "mechanical",
 "title": "Equipment Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Equipment-Engineering-Intern_REQ-15883",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5126,7 +5725,7 @@
 "WesternDigital"
 ],
 "level": "any",
-"level_why": "Currently pursuing or recently completed a Bachelor's, Master's, or Ph.D. degree in Computer Science, Computer Engineering, Electrical Engineering, Mechanical Engineering, Systems Engineering, Softwar",
+"level_why": "",
 "location": [
 "San Jose, CA"
 ],
@@ -5147,6 +5746,7 @@
 "tab": "other",
 "title": "Summer 2027 Intern - Hardware Engineering",
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -5176,6 +5776,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern Industrial Services | Summer 2027",
 "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168741",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -5188,7 +5789,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Costa Mesa, California"
 ],
@@ -5206,6 +5807,7 @@
 "tab": "mechanical",
 "title": "2027 Optical Payload Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5219,7 +5821,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Perform project document reviews (drawings, specifications, shop drawings, submittals, etc.) with the supervision of senior staff.",
+"level_why": "",
 "location": [
 "San Francisco, CA"
 ],
@@ -5232,6 +5834,7 @@
 "tab": "other",
 "title": "Building Science Co-op/Intern (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008756",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -5244,7 +5847,7 @@
 "pivotal"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a Bachelors or Masters degree program from an accredited university",
+"level_why": "",
 "location": [
 "Palo Alto, CA"
 ],
@@ -5257,6 +5860,7 @@
 "tab": "other",
 "title": "Internship, Flight Test Engineer (Summer 2027)",
 "url": "https://jobs.lever.co/pivotal/67927cb0-cf1a-4775-93be-61db3efe684b",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -5269,7 +5873,7 @@
 "pivotal"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a bachelor's or master's degree program in Aerospace Engineering or Mechanical Engineering from an accredited institution",
+"level_why": "",
 "location": [
 "Palo Alto, CA"
 ],
@@ -5285,6 +5889,7 @@
 "tab": "other",
 "title": "Internship, Maintenance, Repair & Overhaul Engineering (Summer 2027)",
 "url": "https://jobs.lever.co/pivotal/23e45f4a-ab7f-4d45-9ec8-bae2ced5d583",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -5312,6 +5917,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 - Mechanical Engineering Intern",
 "url": "https://jobs.ashbyhq.com/shield/38ba128e-815b-4a14-b4d2-446ffc190a33",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -5324,7 +5930,7 @@
 "zoox"
 ],
 "level": "upper",
-"level_why": "Good academic standing and enrolled at an accredited college or university throughout the internship.",
+"level_why": "Expected graduation date between Fall 2027 and Summer 2028.",
 "location": [
 "Foster City, CA"
 ],
@@ -5340,6 +5946,7 @@
 "tab": "mechanical",
 "title": "Process Improvement Intern [Summer 2027]",
 "url": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5365,6 +5972,7 @@
 "tab": "mechanical",
 "title": "Summer '27 Intern - Mechanical Engineering",
 "url": "https://jobs.ashbyhq.com/mossrobotics/e334b018-a6b5-4e8c-9613-4435a730b501",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -5392,6 +6000,7 @@
 "tab": "other",
 "title": "Engineering & Technology Intern- Summer 2027 Opportunities",
 "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-MIDLAND-2101-MARKET-STREET/Engineering---Technology-Intern--Summer-2027-Opportunities_R168911",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -5419,6 +6028,7 @@
 "tab": "other",
 "title": "Field Engineering Intern- Summer 2027 Opportunities",
 "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-PA-CANONSBURG-400-TECHNOLOGY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169855",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -5446,6 +6056,7 @@
 "tab": "other",
 "title": "Manufacturing  Intern - Summer 2027 Opportunities",
 "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-OK-CLAREMORE-2210-E-L-ANDERSON-BLVD/Intern---Manufacturing---Summer-2027-Opportunities_R168909",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -5459,7 +6070,7 @@
 "CX_1001"
 ],
 "level": "any",
-"level_why": "Currently pursuing a degree or recent graduate in Process Technology, Mechanical Engineering, Industrial Engineering or Business, from at an accredited college or university;",
+"level_why": "",
 "location": [
 "Crossville, IL"
 ],
@@ -5476,6 +6087,7 @@
 "tab": "mechanical",
 "title": "Process Technology Intern Industrial Services  | Summer 2027",
 "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167974",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5506,6 +6118,7 @@
 "tab": "mechanical",
 "title": "Summer Engineering Intern",
 "url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10583",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5535,6 +6148,7 @@
 "tab": "other",
 "title": "Electric Propulsion Unit (EPU) Intern (Summer)",
 "url": "https://jobs.ashbyhq.com/REGENT/eec58f59-934a-4426-95b1-312fa5d9f7c2",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -5565,7 +6179,40 @@
 "tab": "mechanical",
 "title": "Energy Storage System (ESS) Intern (Summer)",
 "url": "https://jobs.ashbyhq.com/REGENT/ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
+"v": 5,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "GE Aerospace",
+"found": "2026-12-30",
+"id": "workday|geaerospace|wd5|ge_externalsite|/job/bohemia/propulsion-performance-engineering-intern---bohemia--ny---summer-2027_r5042754-2",
+"key": [
+"geaerospace",
+"wd5",
+"ge_externalsite"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Bohemia"
+],
+"majors": [
+"Aerospace",
+"Mechanical",
+"Systems"
+],
+"posted": "2026-11-05",
+"quote": "Our customers and partners include the U.S. Government and major aerospace prime weapons systems companies.",
+"ref": "/job/Bohemia/Propulsion-Performance-Engineering-Intern---Bohemia--NY---Summer-2027_R5042754-2",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Propulsion Performance Engineering Intern - Bohemia, NY - Summer 2027",
+"url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bohemia/Propulsion-Performance-Engineering-Intern---Bohemia--NY---Summer-2027_R5042754-2",
+"v": 5,
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-30",
@@ -5594,6 +6241,7 @@
 "tab": "other",
 "title": "Historical Research Specialist - Summer Intern",
 "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11892",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -5605,8 +6253,8 @@
 "key": [
 "generalmatter"
 ],
-"level": "any",
-"level_why": "Support punch-list walks, as-built markups, and turnover package preparation for completed systems",
+"level": "upper",
+"level_why": "The hourly pay range for this internship is $30-$40 per hour, depending on the candidate's current standing in school (i.e. sophomore, senior).",
 "location": [
 "Paducah, Kentucky"
 ],
@@ -5623,6 +6271,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Field Engineer",
 "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5473803008",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5654,6 +6303,7 @@
 "tab": "materials",
 "title": "Optics-Physics Sensor Engineering Intern (Summer 2027)",
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094",
+"v": 5,
 "why": "Lists materials, not mechanical"
 },
 {
@@ -5685,6 +6335,7 @@
 "tab": "mechanical",
 "title": "Electro-Mechanical Instrument Intern (Summer 2027)",
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -5716,6 +6367,7 @@
 "tab": "mechanical",
 "title": "Process Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Process-Engineering-Intern_26978",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5729,7 +6381,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "MidAmerican Energy Company is seeking a student pursuing a bachelor's degree program in electrical, civil, mechanical, or industrial engineering graduating later than August 2027. Gas Engineering inte",
+"level_why": "Must be a college student, sophomore or higher standing, currently enrolled in a bachelor's degree program in electrical, civil, mechanical or industrial engineering.",
 "location": [
 "Waterloo, IA"
 ],
@@ -5747,6 +6399,7 @@
 "tab": "mechanical",
 "title": "Intern - Gas Engineering",
 "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006006",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5760,7 +6413,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "MidAmerican Energy Company is seeking a student pursuing a bachelor's degree program in electrical, civil, mechanical, or industrial engineering graduating later than August 2027. Gas Engineering inte",
+"level_why": "Must be a college student, sophomore or higher standing, currently enrolled in a bachelor's degree program in electrical, civil, mechanical or industrial engineering.",
 "location": [
 "Cedar Rapids, IA"
 ],
@@ -5778,6 +6431,7 @@
 "tab": "mechanical",
 "title": "Intern - Gas Engineering",
 "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006005",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5791,7 +6445,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "MidAmerican Energy Company is seeking a student pursuing a bachelor's degree program in electrical, civil, mechanical, or industrial engineering graduating later than August 2027. Gas Engineering inte",
+"level_why": "Must be a college student, sophomore or higher standing, currently enrolled in a bachelor's degree program in electrical, civil, mechanical or industrial engineering.",
 "location": [
 "Sioux City, IA"
 ],
@@ -5809,6 +6463,7 @@
 "tab": "mechanical",
 "title": "Intern - Gas Engineering",
 "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006004",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5822,7 +6477,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "MidAmerican Energy Company is seeking a student pursuing a bachelor's degree program in electrical, civil, mechanical, or industrial engineering graduating later than August 2027. Gas Engineering inte",
+"level_why": "Must be a college student, sophomore or higher standing, currently enrolled in a bachelor's degree program in electrical, civil, mechanical or industrial engineering.",
 "location": [
 "Davenport, IA"
 ],
@@ -5840,6 +6495,7 @@
 "tab": "mechanical",
 "title": "Intern - Gas Engineering",
 "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006003",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5851,7 +6507,7 @@
 "key": [
 "cfsenergy"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "",
 "location": [
 "Somerville, MA"
@@ -5869,6 +6525,7 @@
 "tab": "mechanical",
 "title": "Intern - R&D Multiphysics Simulation Intern  - Spring or Summer 2027",
 "url": "https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5900,6 +6557,7 @@
 "tab": "mechanical",
 "title": "Hardware Engineer Intern, Manufacturing Operations [Summer 2027]",
 "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5929,6 +6587,7 @@
 "tab": "mechanical",
 "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
 "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -5959,6 +6618,7 @@
 "tab": "mechanical",
 "title": "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
 "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -5988,6 +6648,7 @@
 "tab": "other",
 "title": "Ground Systems Engineering Intern Summer 2027",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -6000,7 +6661,7 @@
 "astro-mechanica"
 ],
 "level": "any",
-"level_why": "In this role, your mission will be to help design, analyze, and validate propulsion hardware, with mentorship from senior engineers along the way.",
+"level_why": "",
 "location": [
 "San Francisco"
 ],
@@ -6016,6 +6677,7 @@
 "tab": "other",
 "title": "Propulsion Engineering Intern",
 "url": "https://jobs.ashbyhq.com/Astro-Mechanica/8406a0b9-d8d6-40ff-b3e1-081a3e68968f",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -6044,6 +6706,7 @@
 "tab": "mechanical",
 "title": "Airframe/Structures Engineering Intern",
 "url": "https://jobs.ashbyhq.com/Astro-Mechanica/746a6647-a07d-41ef-91e4-0dfe3a10800b",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6056,7 +6719,7 @@
 "astro-mechanica"
 ],
 "level": "any",
-"level_why": "Help develop and implement guidance, navigation, and control algorithms for our products, with guidance from senior engineers",
+"level_why": "",
 "location": [
 "San Francisco"
 ],
@@ -6073,6 +6736,7 @@
 "tab": "other",
 "title": "GNC Engineering Intern",
 "url": "https://jobs.ashbyhq.com/Astro-Mechanica/6ee33f39-7a07-4b46-8caf-5f6f7b62eb40",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -6086,7 +6750,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "Your role is to work with guidance and direction on tasks and smaller projects, and as a team member of a larger project under the guidance of a Senior Engineer.",
+"level_why": "Must have completed at least second year of Bachelors' program in Mechanical Engineering by start date of Internship",
 "location": [
 "San Diego, CA"
 ],
@@ -6101,6 +6765,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008571",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6114,7 +6779,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "Your role is to work with guidance and direction on tasks and smaller projects, and as a team member of a larger project under the guidance of a Senior Engineer.",
+"level_why": "Must have completed at least second year of Bachelors' program in Mechanical Engineering by start date of Internship",
 "location": [
 "Los Angeles, CA"
 ],
@@ -6129,6 +6794,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008570",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6142,7 +6808,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "Your role is to work with guidance and direction on tasks and smaller projects, and as a team member of a larger project under the guidance of a Senior Engineer.",
+"level_why": "Must have completed at least second year of Bachelors' program in Mechanical Engineering by start date of Internship",
 "location": [
 "San Francisco, CA"
 ],
@@ -6157,6 +6823,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008569",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6170,7 +6837,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "Your role is to work with guidance and direction on tasks and smaller projects, and as a team member of a larger project under the guidance of a Senior Engineer.",
+"level_why": "Must have completed at least second year of Bachelors' program in Mechanical Engineering by start date of Internship",
 "location": [
 "Sacramento, CA"
 ],
@@ -6185,6 +6852,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008568",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6211,6 +6879,7 @@
 "tab": "other",
 "title": "Mine Planning Intern - Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008554",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -6224,7 +6893,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "Assisting senior staff with technical presentations and client deliverables.",
+"level_why": "Completed at least two years of undergraduate coursework.",
 "location": [
 "Reno, NV"
 ],
@@ -6240,6 +6909,7 @@
 "tab": "materials",
 "title": "Geology Intern - Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008553",
+"v": 5,
 "why": "Lists materials, not mechanical"
 },
 {
@@ -6269,6 +6939,7 @@
 "tab": "materials",
 "title": "Metallurgy & Process Engineering Intern - Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008551",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -6298,6 +6969,7 @@
 "tab": "materials",
 "title": "Mining Studies & Project Development Intern - Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008549",
+"v": 5,
 "why": "Lists materials, not mechanical"
 },
 {
@@ -6327,6 +6999,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineering Intern Summer 2027",
 "url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5467828008",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -6354,6 +7027,7 @@
 "tab": "other",
 "title": "Manufacturing Engineering Intern",
 "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---New-Hampshire---Salem/Manufacturing-Engineering-Intern_REQ53029",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -6387,6 +7061,7 @@
 "tab": "materials",
 "title": "R&D Materials Characterization Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/R-D-Materials-Characterization-Intern_26966",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -6400,7 +7075,7 @@
 "jobs"
 ],
 "level": "upper",
-"level_why": "3rd or 4th year undergraduate student at an accredited University, pursuing a degree in mechanical engineering, physics, aerospace engineering, systems engineering, industrial engineering, electrical ",
+"level_why": "3rd or 4th year undergraduate student at an accredited University, pursuing a degree in mechanical engineering, physics, aerospace engineering, systems engineering, industrial engineering, electrical engineering, compute",
 "location": [
 "Houston, TX"
 ],
@@ -6421,6 +7096,7 @@
 "tab": "mechanical",
 "title": "IMR System Design Engineering Intern",
 "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11831",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -6433,7 +7109,7 @@
 "allen-control-systems"
 ],
 "level": "any",
-"level_why": "Coursework or project experience in requirements definition, verification planning, or systems integration (senior design projects count)",
+"level_why": "",
 "location": [
 "Austin, TX"
 ],
@@ -6451,6 +7127,7 @@
 "tab": "other",
 "title": "Systems Engineering Intern, 2027",
 "url": "https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -6477,32 +7154,7 @@
 "tab": "other",
 "title": "Undergraduate Engineering Intern - Quality",
 "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/393853",
-"why": "Open to engineering majors in general"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "Mayo Clinic",
-"found": "2026-12-30",
-"id": "oracle|fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com|cx_1|393851",
-"key": [
-"fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
-"CX_1"
-],
-"level": "upper",
-"level_why": "This graduate internship is a full-time position Summer-Fall 2027 (May or June through December) on site in Rochester, Minnesota.",
-"location": [
-"Rochester, MN"
-],
-"majors": [],
-"posted": "2026-10-27",
-"quote": "",
-"ref": "393851",
-"status": "open",
-"sys": "oracle",
-"tab": "other",
-"title": "Graduate Engineering Intern - Quality",
-"url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/393851",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -6514,7 +7166,7 @@
 "key": [
 "castelioncorporation"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Rising junior, senior, or graduate-level student preferred.",
 "location": [
 "Allen, TX"
@@ -6531,6 +7183,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4468205009",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6562,35 +7215,8 @@
 "tab": "other",
 "title": "Summer 2027 - Advanced Manufacturing Engineering Intern",
 "url": "https://jobs.ashbyhq.com/shield/043c739e-ff80-4faa-b2be-5d1e96768dfa",
+"v": 5,
 "why": "Several majors fit"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "AbbVie",
-"found": "2026-12-30",
-"id": "smart|abbvie|3743990016415256",
-"key": [
-"AbbVie"
-],
-"level": "upper",
-"level_why": "Expected graduation date between May 2028 - Dec 2028.",
-"location": [
-"Waltham, MA"
-],
-"majors": [
-"Chemistry",
-"Chemical"
-],
-"posted": "2026-10-26",
-"quote": "Currently enrolled in a university and pursuing a Master's degree in analytical chemistry, biochemistry, chemistry, pharmaceutical sciences, chemical engineering, or a related field.",
-"ref": "3743990016415256",
-"status": "open",
-"sys": "smart",
-"tab": "other",
-"title": "2027 Biologics Analytical Development Co-Op (July-Dec)",
-"url": "https://jobs.smartrecruiters.com/AbbVie/3743990016415256",
-"why": "Lists aerospace or chemical"
 },
 {
 "checked": "2026-12-30",
@@ -6619,6 +7245,7 @@
 "tab": "other",
 "title": "2027 Automation & Process Analytics Technology Co-Op (June - Dec)",
 "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016414967",
+"v": 5,
 "why": "Lists aerospace or chemical"
 },
 {
@@ -6632,7 +7259,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited Engineering or related, Undergraduate program with an anticipated graduation date of May 2028 or later.",
 "location": [
 "Lakewood, CO"
 ],
@@ -6645,6 +7272,7 @@
 "tab": "mechanical",
 "title": "Structural Engineering Intern- Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98294",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -6658,7 +7286,7 @@
 "CX_2001"
 ],
 "level": "upper",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Our Industrial Team is seeking a Full-Time Mechanical Engineering Intern - Summer 2027 to work out of our Boise, ID or Kansas City, MO office. This temporary position is seeking individuals currently enrolled in an Under",
 "location": [
 "Boise, ID"
 ],
@@ -6674,6 +7302,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98213",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6702,6 +7331,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Intern - Summer 2027",
 "url": "https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -6716,7 +7346,7 @@
 "Symbotic"
 ],
 "level": "any",
-"level_why": "The employee is responsible for owning a credit card and managing expenses personally to be reimbursed on a bi-weekly basis.",
+"level_why": "",
 "location": [
 "USA Wilmington, MA - ITC"
 ],
@@ -6733,65 +7363,8 @@
 "tab": "mechanical",
 "title": "Intern - Hardware Engineer",
 "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
+"v": 5,
 "why": "Lists mechanical, not materials"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "AbbVie",
-"found": "2026-12-30",
-"id": "smart|abbvie|3743990016346156",
-"key": [
-"AbbVie"
-],
-"level": "upper",
-"level_why": "Ensures investigations of validation failures are completed thoroughly and documented accurately",
-"location": [
-"Worcester, MA"
-],
-"majors": [
-"Chemical",
-"Mechanical",
-"Biomedical"
-],
-"posted": "2026-10-22",
-"quote": "Currently enrolled in university, pursuing a Bachelor's in Chemical Engineering, Mechanical Engineering, or Biomedical Engineering or other related field",
-"ref": "3743990016346156",
-"status": "open",
-"sys": "smart",
-"tab": "other",
-"title": "2027 Validation Engineer Co-Op (July - Dec) (Undergraduate)",
-"url": "https://jobs.smartrecruiters.com/AbbVie/3743990016346156",
-"why": "Several majors fit"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "AbbVie",
-"found": "2026-12-30",
-"id": "smart|abbvie|3743990016343376",
-"key": [
-"AbbVie"
-],
-"level": "upper",
-"level_why": "Expected graduation date between May 2028 - Dec 2028",
-"location": [
-"Worcester, MA"
-],
-"majors": [
-"Chemical",
-"Mechanical",
-"Industrial"
-],
-"posted": "2026-10-22",
-"quote": "Currently enrolled in university, pursing a bachelor's degree in Chemical Engineering, Mechanical Engineering, Industrial Engineering, or other related field.",
-"ref": "3743990016343376",
-"status": "open",
-"sys": "smart",
-"tab": "mechanical",
-"title": "2027 Mechanical Reliability Co-Op (July - Dec) (Undergraduate)",
-"url": "https://jobs.smartrecruiters.com/AbbVie/3743990016343376",
-"why": "Mechanical work, and lists mechanical"
 },
 {
 "checked": "2026-12-30",
@@ -6817,6 +7390,7 @@
 "tab": "other",
 "title": "Hydrogeology Intern – Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008387",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -6828,8 +7402,8 @@
 "key": [
 "doordashusa"
 ],
-"level": "upper",
-"level_why": "We are a highly senior team composed of former pioneers from a variety of different robotics industries.",
+"level": "any",
+"level_why": "",
 "location": [
 "Oakland, CA"
 ],
@@ -6846,6 +7420,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering, Intern - Labs (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8313401",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6858,7 +7433,7 @@
 "rivianvw.tech"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a Bachelor's or Master's program at an accredited US university",
+"level_why": "",
 "location": [
 "Palo Alto, California"
 ],
@@ -6874,6 +7449,7 @@
 "tab": "mechanical",
 "title": "Electromechanical Design Engineering Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6887,7 +7463,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's or master's degree in chemical, environmental, civil, mechanical, or a related engineering field at an accredited college or university.",
+"level_why": "",
 "location": [
 "Phoenix, AZ"
 ],
@@ -6905,6 +7481,7 @@
 "tab": "mechanical",
 "title": "Process Mechanical Engineering Intern - Water (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008324",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -6917,7 +7494,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Costa Mesa, California",
 "Irvine, California",
@@ -6932,6 +7509,7 @@
 "tab": "other",
 "title": "2027 Product Sourcing Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -6962,6 +7540,7 @@
 "tab": "mechanical",
 "title": "Intern, Automation Engineer",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Cambridge-OH/Intern--Automation-Engineer_JR002792",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -6974,8 +7553,8 @@
 "hdhl.fa.us6.oraclecloud.com",
 "CX_1"
 ],
-"level": "upper",
-"level_why": "As a Mechanical Intern (Co-Op), you will work with close guidance and direction on tasks and smaller projects, and as a team member of a larger project under the direction of a Senior Mechanical Engin",
+"level": "any",
+"level_why": "Completion of sophomore year is preferred.",
 "location": [
 "Dallas, TX"
 ],
@@ -6990,6 +7569,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008413",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7002,8 +7582,8 @@
 "hdhl.fa.us6.oraclecloud.com",
 "CX_1"
 ],
-"level": "upper",
-"level_why": "As a Mechanical Intern (Co-Op), you will work with close guidance and direction on tasks and smaller projects, and as a team member of a larger project under the direction of a Senior Mechanical Engin",
+"level": "any",
+"level_why": "Completion of sophomore year is preferred.",
 "location": [
 "Austin, TX"
 ],
@@ -7018,6 +7598,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008370",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7031,7 +7612,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "Process Engineering Intern will work with close guidance and supervision to execute tasks and support senior process engineers, designers and drafters on related tasks and projects.",
+"level_why": "The Engineering Intern should have a Mechanical or Chemical Engineering student focus with a minimum completion of 2nd year of an undergraduate engineering degree program.",
 "location": [
 "Bakersfield, CA"
 ],
@@ -7047,6 +7628,7 @@
 "tab": "other",
 "title": "Process Engineering Intern – Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008254",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -7060,7 +7642,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "MidAmerican Energy Company is seeking a student pursuing a bachelor's degree program in electrical, civil, mechanical, or industrial engineering graduating later than August 2027. Gas Engineering inte",
+"level_why": "Must be a college student, sophomore or higher standing, currently enrolled in a bachelor's degree program in electrical, civil, mechanical or industrial engineering.",
 "location": [
 "Des Moines, IA"
 ],
@@ -7078,6 +7660,7 @@
 "tab": "mechanical",
 "title": "Intern - Gas Engineering",
 "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005929",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -7091,7 +7674,7 @@
 "CX_1001"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree in mechanical, manufacturing, or chemical engineering at an accredited college or university;",
+"level_why": "",
 "location": [
 "Dugway, UT"
 ],
@@ -7108,6 +7691,7 @@
 "tab": "mechanical",
 "title": "Mechanical Project Engineer Intern - Summer 2027",
 "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167236",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7120,7 +7704,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Costa Mesa, California",
 "Honolulu, Hawaii",
@@ -7142,6 +7726,7 @@
 "tab": "other",
 "title": "2027 Technical Program Manager Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268864007?gh_jid=5268864007",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -7153,8 +7738,8 @@
 "key": [
 "andurilindustries"
 ],
-"level": "upper",
-"level_why": "Demonstrated hands-on engineering work: a capstone or senior design project, internship, undergraduate research, or a student competition team",
+"level": "any",
+"level_why": "",
 "location": [
 "Costa Mesa, California"
 ],
@@ -7172,6 +7757,7 @@
 "tab": "other",
 "title": "2027 Low Observables Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -7184,7 +7770,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Costa Mesa, California"
 ],
@@ -7202,6 +7788,7 @@
 "tab": "mechanical",
 "title": "2027 Guidance, Navigation, & Control Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268736007?gh_jid=5268736007",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -7232,6 +7819,7 @@
 "tab": "other",
 "title": "Avionics Mechanical Engineer - Summer Internship 2027",
 "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4744390005",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -7288,35 +7876,7 @@
 "tab": "other",
 "title": "Summer 2027 Aerospace Systems Engineering Internship -  Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Internship----Undergraduate_R71436",
-"why": "No majors listed; sorted by title"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "Blue Origin",
-"found": "2026-12-30",
-"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-aerospace-systems-engineering-intern---graduate_r71435",
-"key": [
-"blueorigin",
-"wd5",
-"blueorigin"
-],
-"level": "upper",
-"level_why": "",
-"location": [
-"Greater Seattle Area",
-"Space Coast, FL",
-"Denver, CO"
-],
-"majors": [],
-"posted": "2026-10-14",
-"quote": "",
-"ref": "/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Intern---Graduate_R71435",
-"status": "open",
-"sys": "workday",
-"tab": "other",
-"title": "Summer 2027 Aerospace Systems Engineering Intern - Graduate",
-"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Intern---Graduate_R71435",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -7330,7 +7890,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a Bachelor's degree program from an accredited institution.",
+"level_why": "",
 "location": [
 "Hampton, VA"
 ],
@@ -7347,6 +7907,7 @@
 "tab": "other",
 "title": "Engineering Intern - Summer 2027",
 "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119830",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -7375,6 +7936,7 @@
 "tab": "mechanical",
 "title": "Hardware / Mechanical Engineering Intern — Summer 2027",
 "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7403,6 +7965,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer - Summer Internship 2027",
 "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4743740005",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7428,6 +7991,7 @@
 "tab": "other",
 "title": "Compression Engineer Intern",
 "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5451105008",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -7440,7 +8004,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Costa Mesa, California"
 ],
@@ -7457,6 +8021,7 @@
 "tab": "other",
 "title": "2027 Flight Test Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -7486,39 +8051,8 @@
 "tab": "mechanical",
 "title": "Process Engineering Intern - Summer 2027",
 "url": "https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b",
+"v": 5,
 "why": "Lists mechanical, not materials"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "Blue Origin",
-"found": "2026-12-30",
-"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-structural---mechanical-systems-engineering-internship---graduate_r71445",
-"key": [
-"blueorigin",
-"wd5",
-"blueorigin"
-],
-"level": "upper",
-"level_why": "",
-"location": [
-"Greater Seattle Area",
-"Van Horn, TX",
-"Space Coast, FL",
-"Huntsville, AL",
-"Denver, CO",
-"Los Angeles, CA"
-],
-"majors": [],
-"posted": "2026-10-13",
-"quote": "",
-"ref": "/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Systems-Engineering-Internship---Graduate_R71445",
-"status": "open",
-"sys": "workday",
-"tab": "other",
-"title": "Summer 2027 Structural & Mechanical Systems Engineering Internship - Graduate",
-"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Systems-Engineering-Internship---Graduate_R71445",
-"why": "No majors listed; sorted by title"
 },
 {
 "checked": "2026-12-30",
@@ -7550,6 +8084,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Structural & Mechanical Engineering Internship - Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Engineering-Internship---Undergraduate_R71444",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -7610,6 +8145,7 @@
 "tab": "other",
 "title": "R&D Intern - Process Engineering",
 "url": "https://jobs.smartrecruiters.com/Carlisle/3743990016096066",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -7622,7 +8158,7 @@
 "syskahennessy"
 ],
 "level": "any",
-"level_why": "Pursuing a bachelor's Degree from an accredited university in Mechanical engineering",
+"level_why": "",
 "location": [
 "Tampa, FL"
 ],
@@ -7637,6 +8173,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer Summer Intern",
 "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8267624",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7667,6 +8204,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426",
 "url": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7680,7 +8218,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "The role of a Bridge Design Intern is to work individually on smaller projects, and as a team member of a larger project under the close guidance and supervision of a senior engineer/designer.",
+"level_why": "",
 "location": [
 "Columbia, SC"
 ],
@@ -7690,10 +8228,11 @@
 "ref": "1008240",
 "status": "open",
 "sys": "oracle",
-"tab": "mechanical",
+"tab": "other",
 "title": "Bridge Design Intern - Infrastructure (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008240",
-"why": "No majors listed; sorted by title"
+"v": 5,
+"why": "Open to engineering majors in general"
 },
 {
 "checked": "2026-12-30",
@@ -7705,7 +8244,7 @@
 "advancedspace"
 ],
 "level": "any",
-"level_why": "You write clearly and are comfortable speaking with customers and senior engineers.",
+"level_why": "",
 "location": [
 "Westminster, CO"
 ],
@@ -7718,6 +8257,7 @@
 "tab": "other",
 "title": "2026-2027 Technical Growth and Capture Intern/Co-op",
 "url": "https://job-boards.greenhouse.io/advancedspace/jobs/4444656009",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -7744,6 +8284,7 @@
 "tab": "other",
 "title": "Mining Engineering Intern - Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008018",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -7757,7 +8298,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited engineering, or related, Undergraduate program with an anticipated graduation date of Dec 2027 or later.",
 "location": [
 "Seattle, WA"
 ],
@@ -7770,6 +8311,7 @@
 "tab": "other",
 "title": "Water Resources Engineering Intern- Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97266",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -7783,7 +8325,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited engineering, or related, Undergraduate program with an anticipated graduation date of Dec 2027 or later.",
 "location": [
 "San Diego, CA"
 ],
@@ -7796,6 +8338,7 @@
 "tab": "other",
 "title": "Water Resources Engineering Intern- Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97252",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -7809,7 +8352,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited Mechanical Engineering, Electrical Engineering, Plumbing Engineering, or related Undergraduate program with an anticipated graduation date of August 2027 or later.",
 "location": [
 "Dallas, TX"
 ],
@@ -7825,6 +8368,7 @@
 "tab": "mechanical",
 "title": "MEP Engineering Intern - Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94561",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -7837,7 +8381,7 @@
 "syskahennessy"
 ],
 "level": "any",
-"level_why": "Pursing a bachelor's degree from accredited university in Mechanical engineering",
+"level_why": "",
 "location": [
 "Hamilton, NJ"
 ],
@@ -7852,6 +8396,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Summer Intern",
 "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177728",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7877,6 +8422,7 @@
 "tab": "mechanical",
 "title": "Summer 2027: Mechanical Engineering Intern, Shark (May to August)",
 "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718812006",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -7902,6 +8448,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern/Co-op (Spring or Summer 2027)",
 "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730900005",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -7929,6 +8476,7 @@
 "tab": "other",
 "title": "Intern - Digital Manufacturing Operations Engineer (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Manufacuring-Opetiations-Engineer--Summer-2027-_R041222",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -7943,7 +8491,7 @@
 "CTCExternal"
 ],
 "level": "any",
-"level_why": "Must be enrolled at an accredited university/college/trade school and be pursuing at least a two-year technical degree in Mechanical Maintenance or equivalent area and have completed the first year of",
+"level_why": "",
 "location": [
 "Reading, PA"
 ],
@@ -7959,6 +8507,7 @@
 "tab": "mechanical",
 "title": "Maintenance Intern - Mechanical",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Mechanical_26885",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7985,6 +8534,7 @@
 "tab": "other",
 "title": "Quality Engineer Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279268",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -7997,7 +8547,7 @@
 "relaypro"
 ],
 "level": "upper",
-"level_why": "This includes Account Executives, Customer Success Managers, and senior leadership.",
+"level_why": "Expected graduation between December 2027 and May 2029.",
 "location": [
 "Raleigh, NC"
 ],
@@ -8014,6 +8564,7 @@
 "tab": "mechanical",
 "title": "Value Engineering Intern (Summer 2027)",
 "url": "https://relaypro.com/careers/?gh_jid=8245644",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8040,6 +8591,7 @@
 "tab": "other",
 "title": "Hydrogeology Intern - Energy & Resources (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008074",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -8072,6 +8624,7 @@
 "tab": "mechanical",
 "title": "Technical Innovation Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279287",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8084,7 +8637,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Costa Mesa, California"
 ],
@@ -8102,6 +8655,7 @@
 "tab": "mechanical",
 "title": "2027 Reliability Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8114,7 +8668,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Ashville, Ohio",
 "Costa Mesa, California",
@@ -8131,6 +8685,7 @@
 "tab": "other",
 "title": "2027 Quality & Test Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -8143,7 +8698,7 @@
 "bedrock-robotics"
 ],
 "level": "any",
-"level_why": "Candidates will own discrete, short-term projects that can be fully completed within the internship timeframe.",
+"level_why": "",
 "location": [
 "Lockhart, TX"
 ],
@@ -8160,6 +8715,7 @@
 "tab": "mechanical",
 "title": "2027 Internship Test Operations Engineer",
 "url": "https://jobs.ashbyhq.com/bedrock-robotics/66deac22-a655-413e-8f46-3d956860619a",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8190,6 +8746,7 @@
 "tab": "mechanical",
 "title": "Industrial Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256284007",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8203,7 +8760,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "As a Mechanical Intern (Co-Op) with our multi-discipline Lexington, KY office, you will work with close guidance and direction on tasks and smaller projects, and as a team member of a larger project u",
+"level_why": "",
 "location": [
 "Lexington, KY"
 ],
@@ -8218,6 +8775,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Water (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008122",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -8231,7 +8789,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "As a Mechanical Intern (Co-Op) with our multi-discipline Nashville, TN office, you will work with close guidance and direction on tasks and smaller projects, and as a team member of a larger project u",
+"level_why": "",
 "location": [
 "Nashville, TN"
 ],
@@ -8246,6 +8804,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Water (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008121",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -8277,6 +8836,7 @@
 "tab": "materials",
 "title": "2027 Summer Intern: Engineered Materials Intern",
 "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11074",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -8306,6 +8866,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279251",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -8334,6 +8895,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern",
 "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11620",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -8346,7 +8908,7 @@
 "vardaspace"
 ],
 "level": "any",
-"level_why": "Internships are full-time and on-site in Los Angeles, CA. To be considered for this internship, candidates must be actively enrolled in an accredited undergraduate or graduate degree program.",
+"level_why": "",
 "location": [
 "El Segundo, California"
 ],
@@ -8359,6 +8921,7 @@
 "tab": "other",
 "title": "Aerodynamics & Analysis Engineering Internship - Summer 2027",
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003?gh_jid=8010632003",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -8371,7 +8934,7 @@
 "vardaspace"
 ],
 "level": "any",
-"level_why": "Internships are full-time and on-site in Los Angeles, CA. To be considered for this internship, candidates must be actively enrolled in an accredited undergraduate or graduate degree program.",
+"level_why": "",
 "location": [
 "El Segundo, California"
 ],
@@ -8384,6 +8947,7 @@
 "tab": "mechanical",
 "title": "Vehicle Integration & Test Internship - Summer 2027",
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003?gh_jid=8010170003",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -8396,7 +8960,7 @@
 "vardaspace"
 ],
 "level": "any",
-"level_why": "Internships are full-time and on-site in Los Angeles, CA. To be considered for this internship, candidates must be actively enrolled in an accredited undergraduate or graduate degree program.",
+"level_why": "",
 "location": [
 "El Segundo, California"
 ],
@@ -8414,6 +8978,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineering Internship - Summer 2027",
 "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8445,6 +9010,7 @@
 "tab": "other",
 "title": "Intern, Quality Engineer",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Warren-OH/Intern--Quality-Engineer_JR002821",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -8472,6 +9038,7 @@
 "tab": "other",
 "title": "MEP Designer Intern",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/MEP-Designer-Intern_JR002819",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -8497,6 +9064,7 @@
 "tab": "other",
 "title": "Loads & Dynamics Engineering Intern - Summer 2027",
 "url": "https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -8530,6 +9098,7 @@
 "tab": "other",
 "title": "Aircraft Design & Engineering Internships - Summer 2027",
 "url": "https://job-boards.greenhouse.io/summer2027/jobs/4398138009",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -8555,6 +9124,7 @@
 "tab": "mechanical",
 "title": "Thermal Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/muonspace/jobs/5253474007",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -8581,6 +9151,7 @@
 "tab": "other",
 "title": "Manufacturing Engineering Intern - Summer 2027",
 "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10681",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -8607,6 +9178,7 @@
 "tab": "other",
 "title": "Manufacturing Engineering Intern - Summer 2027",
 "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10680",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -8619,7 +9191,7 @@
 "freeformfuturecorp"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a bachelor's degree in mechanical or aerospace engineering from an ABET accredited university or college",
+"level_why": "",
 "location": [
 "Los Angeles, CA (On-site)"
 ],
@@ -8635,6 +9207,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineering Intern, CNC Machining (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -8667,6 +9240,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Intern: Engineering Intern",
 "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10623",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8692,6 +9266,7 @@
 "tab": "other",
 "title": "Flagship Labs 117: Generative Chemistry Co-Op",
 "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8845062002",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -8705,7 +9280,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited Traffic Engineering, or related, Undergraduate program with an anticipated graduation date of August 2027 or later.",
 "location": [
 "Valhalla, NY"
 ],
@@ -8718,6 +9293,7 @@
 "tab": "other",
 "title": "Traffic Engineering Intern- Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96307",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -8730,7 +9306,7 @@
 "CesiumAstro"
 ],
 "level": "upper",
-"level_why": "Current enrollment in a Bachelor of Science (BS), Master of Science (MS), or PhD program in Engineering (Aerospace, Electrical, Mechanical, Software), Physics, or a related technical discipline from a",
+"level_why": "Targeting rising juniors or seniors with a GPA of 3.5 or higher.",
 "location": [
 "El Segundo, CA"
 ],
@@ -8748,6 +9324,7 @@
 "tab": "other",
 "title": "Summer 2027 - Systems Engineering Internship",
 "url": "https://jobs.lever.co/CesiumAstro/ecb287e0-376b-49fd-baef-fe08c0c0234c",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -8761,7 +9338,7 @@
 "CX_1"
 ],
 "level": "upper",
-"level_why": "Collaborate with architecture and engineering design professionals in the coordination and delivery of projects under the direction of a senior engineer.",
+"level_why": "Incoming Junior or Senior Year standing.",
 "location": [
 "Houston, TX"
 ],
@@ -8774,6 +9351,7 @@
 "tab": "other",
 "title": "Fire Protection Engineering Intern - Buildings (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007969",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -8801,6 +9379,7 @@
 "tab": "mechanical",
 "title": "Product Design Engineering Intern, Summer 2027",
 "url": "https://job-boards.greenhouse.io/mill/jobs/4737767005",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8833,6 +9412,7 @@
 "tab": "other",
 "title": "Industrial Engineer - Intern",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Killeen-TX/Industrial-Engineer---Intern_JR002772",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -8858,6 +9438,7 @@
 "tab": "other",
 "title": "Propulsion Test Engineering Intern - Summer/Fall 2027",
 "url": "https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -8872,7 +9453,7 @@
 "Symbotic"
 ],
 "level": "any",
-"level_why": "The employee is responsible for owning a credit card and managing expenses personally to be reimbursed on a bi-weekly basis.",
+"level_why": "",
 "location": [
 "USA Wilmington, MA - ITC"
 ],
@@ -8889,6 +9470,7 @@
 "tab": "mechanical",
 "title": "Co-op- Hardware Engineer",
 "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8902,7 +9484,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Enrolled in an accredited University or College and pursuing a degree in Mechanical, Civil, Structural, or Electrical Engineering (or related field)",
+"level_why": "",
 "location": [
 "Portland, ME"
 ],
@@ -8919,6 +9501,7 @@
 "tab": "mechanical",
 "title": "Transportation Co-op/Intern - Fuel System (Summer 2027)",
 "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007908",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8951,6 +9534,7 @@
 "tab": "other",
 "title": "Intern, Industrial Engineer",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Blytheville-AR---Atlas/Intern--Industrial-Engineer_JR002764",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -8964,7 +9548,7 @@
 "CX_1001"
 ],
 "level": "any",
-"level_why": "Complete a presentation at the end of the internship highlighting work completed and lessons learned;",
+"level_why": "",
 "location": [
 "Sumter, SC"
 ],
@@ -8981,6 +9565,7 @@
 "tab": "other",
 "title": "Chemist Intern IS | Summer 2027",
 "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/165145",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -9006,6 +9591,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern (Summer 2027)",
 "url": "https://careers.formlabs.com/job/8199928/apply/?gh_jid=8199928",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -9035,6 +9621,7 @@
 "tab": "mechanical",
 "title": "Product Development, Design & Consumer Insights Intern Summer Opportunities (May-Aug 2027)",
 "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713878006",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -9064,6 +9651,7 @@
 "tab": "mechanical",
 "title": "Engineering & Technology Intern Summer Opportunities (May-Aug 2027)",
 "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713857006",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -9089,6 +9677,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern Summer Opportunities (May-Aug 2027)",
 "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713812006",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -9101,7 +9690,7 @@
 "formlabs"
 ],
 "level": "any",
-"level_why": "Have completed research or coursework with polymers",
+"level_why": "",
 "location": [
 "Somerville, MA"
 ],
@@ -9114,6 +9703,7 @@
 "tab": "materials",
 "title": "Materials Intern (Summer 2027)",
 "url": "https://careers.formlabs.com/job/8212692/apply/?gh_jid=8212692",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -9144,6 +9734,7 @@
 "tab": "mechanical",
 "title": "RFID New Product Development Engineering Intern Summer 2027",
 "url": "https://jobs.smartrecruiters.com/AveryDennison/744000149895029",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -9156,7 +9747,7 @@
 "CesiumAstro"
 ],
 "level": "any",
-"level_why": "Current enrollment in a Bachelor of Science (BS), Master of Science (MS), or Ph.D. program in Mechanical Engineering or Aerospace Engineering from an accredited university.",
+"level_why": "",
 "location": [
 "Westminster, CO"
 ],
@@ -9172,6 +9763,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 - Mechanical Engineering Internship",
 "url": "https://jobs.lever.co/CesiumAstro/c7217acc-8eb4-4431-9e90-f426ccca8d1f",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9184,7 +9776,7 @@
 "CesiumAstro"
 ],
 "level": "upper",
-"level_why": "Current enrollment in a Bachelor of Science (BS), Master of Science (MS), or PhD program in Engineering (Aerospace, Electrical, Mechanical, Software), Physics, or a related technical discipline from a",
+"level_why": "Targeting rising juniors or seniors with a GPA of 3.5 or higher.",
 "location": [
 "Westminster, CO"
 ],
@@ -9202,6 +9794,7 @@
 "tab": "other",
 "title": "Summer 2027 - Systems Engineering Internship",
 "url": "https://jobs.lever.co/CesiumAstro/a3b0f097-9d62-4a67-9800-de5dfe416da2",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -9214,7 +9807,7 @@
 "CesiumAstro"
 ],
 "level": "any",
-"level_why": "Current enrollment in a Bachelor of Science (BS), Master of Science (MS), or Ph.D. program in Mechanical Engineering or Aerospace Engineering from an accredited university.",
+"level_why": "",
 "location": [
 "Austin, TX"
 ],
@@ -9230,6 +9823,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 - Mechanical Engineering Internship",
 "url": "https://jobs.lever.co/CesiumAstro/042f3a1d-5fc1-44ef-8f12-57044eaa4db2",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9258,6 +9852,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408601009",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9270,7 +9865,7 @@
 "bedrock-robotics"
 ],
 "level": "any",
-"level_why": "Candidates will own discrete, short-term projects that can be fully completed within the internship timeframe.",
+"level_why": "",
 "location": [
 "San Francisco, CA"
 ],
@@ -9286,6 +9881,7 @@
 "tab": "mechanical",
 "title": "2027 Internship Hardware Engineer, Machine Integration & Test",
 "url": "https://jobs.ashbyhq.com/bedrock-robotics/c9c08251-6a42-4f9c-be4d-2621995cc8f9",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9311,6 +9907,7 @@
 "tab": "other",
 "title": "Hardware R&D Engineering Intern (Summer 2027)",
 "url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -9339,6 +9936,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer - Co-op",
 "url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113827",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9352,7 +9950,7 @@
 "CX_1"
 ],
 "level": "any",
-"level_why": "Partner with senior engineers who will provide mentorship, coaching, and professional development",
+"level_why": "",
 "location": [
 "Pittsburgh, PA"
 ],
@@ -9365,6 +9963,7 @@
 "tab": "other",
 "title": "Project Engineering Co-op - Spring, Summer & Fall 2027 Opportunities",
 "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010587",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -9378,7 +9977,7 @@
 "CX_2001"
 ],
 "level": "upper",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Our Earth and Environment Team is seeking a full-time Geological Engineering Intern - Summer 2027 to work out of our Lakewood, CO office . The following locations will also be considered: St. Louis, MO and Tucson, AZ . T",
 "location": [
 "Lakewood, CO"
 ],
@@ -9391,6 +9990,7 @@
 "tab": "other",
 "title": "Geological Engineering Intern - Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95132",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -9403,7 +10003,7 @@
 "xcimer"
 ],
 "level": "any",
-"level_why": "Qualified candidates must be enrolled in a Bachelor's, Master's or PhD degree program from an accredited college or university in mechanical engineering, electrical engineer, physics, nuclear engineer",
+"level_why": "",
 "location": [
 "Denver, CO"
 ],
@@ -9421,6 +10021,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Mechanical Engineering",
 "url": "https://jobs.lever.co/xcimer/c672a37e-007d-45ee-a4f9-b5d4dd25a2e3",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9433,7 +10034,7 @@
 "xcimer"
 ],
 "level": "any",
-"level_why": "Qualified candidates must be enrolled in a Bachelor's, Master's or PhD degree program from an accredited college or university in mechanical engineering, electrical engineer, physics, nuclear engineer",
+"level_why": "",
 "location": [
 "Denver, CO"
 ],
@@ -9451,6 +10052,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Optical Engineering",
 "url": "https://jobs.lever.co/xcimer/89ffbeda-ebea-4539-9676-c6441751b95a",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -9463,7 +10065,7 @@
 "xcimer"
 ],
 "level": "any",
-"level_why": "Qualified candidates must be enrolled in a Bachelor's, Master's or PhD degree program from an accredited college or university in mechanical engineering, electrical engineer, physics, nuclear engineer",
+"level_why": "",
 "location": [
 "Denver, CO"
 ],
@@ -9481,6 +10083,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Pulsed Power Engineering",
 "url": "https://jobs.lever.co/xcimer/39fd5473-58a8-446c-86fb-258c1dd0f67d",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -9512,6 +10115,7 @@
 "tab": "mechanical",
 "title": "E-Space 2027 Summer Internship, Arlington TX",
 "url": "https://jobs.lever.co/espace/296ec3b9-550d-440a-a2c4-1e8fc6dd648b",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -9524,7 +10128,7 @@
 "bedrock-robotics"
 ],
 "level": "any",
-"level_why": "Candidates will own discrete, short-term projects that can be fully completed within the internship timeframe.",
+"level_why": "",
 "location": [
 "San Francisco, CA"
 ],
@@ -9542,6 +10146,7 @@
 "tab": "other",
 "title": "2027 Internship Sensor Systems Engineer",
 "url": "https://jobs.ashbyhq.com/bedrock-robotics/d7da851b-55c2-45d4-bf8b-aa879282f25c",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -9554,7 +10159,7 @@
 "bedrock-robotics"
 ],
 "level": "any",
-"level_why": "Candidates will own discrete, short-term projects that can be fully completed within the internship timeframe.",
+"level_why": "",
 "location": [
 "San Francisco, CA"
 ],
@@ -9571,6 +10176,7 @@
 "tab": "mechanical",
 "title": "2027 Internship Sensor Hardware Test Engineer",
 "url": "https://jobs.ashbyhq.com/bedrock-robotics/1f413f83-b897-4938-a19e-ab91bd326c51",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -9584,7 +10190,7 @@
 "CX_2"
 ],
 "level": "any",
-"level_why": "Minimum of 3 years completed coursework in Mechanical Engineering or related field.",
+"level_why": "",
 "location": [
 "San Diego, CA"
 ],
@@ -9599,6 +10205,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern, Summer 2027",
 "url": "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309855",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9627,6 +10234,7 @@
 "tab": "mechanical",
 "title": "Fluid Component Intern Summer 2027",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990365003",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9656,6 +10264,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9686,6 +10295,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineer Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -9717,6 +10327,7 @@
 "tab": "other",
 "title": "Sustaining Engineering Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279302",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -9730,7 +10341,7 @@
 "CX"
 ],
 "level": "upper",
-"level_why": "Currently pursuing a Bachelor's degree in Mechanical Engineering or Mechanical Engineering Technology from an accredited university.",
+"level_why": "Completion of sophomore year or higher.",
 "location": [
 "Anderson, SC"
 ],
@@ -9745,6 +10356,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279301",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9758,7 +10370,7 @@
 "CX"
 ],
 "level": "upper",
-"level_why": "Currently pursuing a Bachelor's degree in Mechanical Engineering or Mechanical Engineering Technology from an accredited university.",
+"level_why": "Completion of sophomore year or higher.",
 "location": [
 "Anderson, SC"
 ],
@@ -9773,6 +10385,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279300",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9803,6 +10416,7 @@
 "tab": "materials",
 "title": "Product Material Compliance Engineering Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279284",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -9829,6 +10443,7 @@
 "tab": "other",
 "title": "Test and Operations Engineering Intern - Spring/Summer 2027",
 "url": "https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -9841,7 +10456,7 @@
 "syskahennessy"
 ],
 "level": "upper",
-"level_why": "Pursing a bachelor's degree from accredited university in Lighting Design, Architecture, Interior Design, or Architectural Engineering",
+"level_why": "Must be at a minimum in your second year of bachelor's degree",
 "location": [
 "New York, NY"
 ],
@@ -9854,6 +10469,7 @@
 "tab": "other",
 "title": "Lighting Design Summer Intern",
 "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177851",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -9866,7 +10482,7 @@
 "syskahennessy"
 ],
 "level": "any",
-"level_why": "Pursing a bachelor's Degree from accredited university in Mechanical engineering",
+"level_why": "",
 "location": [
 "Dallas, TX"
 ],
@@ -9881,6 +10497,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer Summer Intern",
 "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177511",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9893,7 +10510,7 @@
 "syskahennessy"
 ],
 "level": "any",
-"level_why": "Pursing a bachelor's Degree from accredited university in Mechanical engineering",
+"level_why": "",
 "location": [
 "San Francisco, CA"
 ],
@@ -9908,6 +10525,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer Summer Intern",
 "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177276",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9920,7 +10538,7 @@
 "syskahennessy"
 ],
 "level": "any",
-"level_why": "Pursing a bachelor's Degree from accredited university in Mechanical engineering",
+"level_why": "",
 "location": [
 "Los Angeles, CA"
 ],
@@ -9935,6 +10553,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Summer Intern",
 "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8175600",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9947,7 +10566,7 @@
 "divergent"
 ],
 "level": "any",
-"level_why": "Qualified candidates must be enrolled in a Bachelor's or Master's degree program from an accredited college or university studying Mechanical Engineering, Aerospace Engineering, Computer Science, Mate",
+"level_why": "",
 "location": [
 "Torrance, California"
 ],
@@ -9965,6 +10584,7 @@
 "tab": "other",
 "title": "Summer 2027 Engineering Intern",
 "url": "https://job-boards.greenhouse.io/divergent/jobs/5350151008",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -9976,7 +10596,7 @@
 "key": [
 "castelioncorporation"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Rising junior, senior, or graduate-level student preferred.",
 "location": [
 "Torrance, CA"
@@ -9993,6 +10613,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer Intern (Spring/Summer 2027)",
 "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4386032009",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -10005,7 +10626,7 @@
 "fab2"
 ],
 "level": "any",
-"level_why": "Design and run experiments alongside senior process engineers",
+"level_why": "",
 "location": [
 "Austin"
 ],
@@ -10018,6 +10639,7 @@
 "tab": "other",
 "title": "Process Engineering Intern - Summer",
 "url": "https://jobs.ashbyhq.com/Fab2/c8c9b760-8c9f-4481-8566-27282f8c0a07",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10043,6 +10665,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Summer",
 "url": "https://jobs.ashbyhq.com/Fab2/ada329fa-d8f5-4210-9722-82b1a33487df",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -10068,6 +10691,7 @@
 "tab": "other",
 "title": "Packaging Engineering Intern - Summer",
 "url": "https://jobs.ashbyhq.com/Fab2/832baa82-d5e1-44b9-bd6f-ef9dbf200a54",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10094,6 +10718,7 @@
 "tab": "other",
 "title": "Drilling & Completions Engineer Intern - Summer 2027",
 "url": "https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1057",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10124,6 +10749,7 @@
 "tab": "other",
 "title": "Mission Systems Engineering Intern - Summer 2027",
 "url": "https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -10149,6 +10775,7 @@
 "tab": "other",
 "title": "Summer 2027 Internship (Engineering)",
 "url": "https://jobs.ashbyhq.com/the-exploration-company/2493c3ce-e861-4a66-97a1-df97ff016cd4",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10174,6 +10801,7 @@
 "tab": "other",
 "title": "Manufacturing Engineering Intern - Summer/Fall 2027",
 "url": "https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10199,6 +10827,7 @@
 "tab": "other",
 "title": "Manufacturing Engineering Intern - Summer 2027",
 "url": "https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10226,6 +10855,7 @@
 "tab": "other",
 "title": "Intern - Digital Manufacturing Operations Engineer (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Manufacturing-Operations-Engineer--Summer-2027-_R040062",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10256,36 +10886,8 @@
 "tab": "mechanical",
 "title": "Intern - Product Engineer (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Nampa-ID/Intern---Product-Engineer--Summer-2027-_R041356",
+"v": 5,
 "why": "Lists mechanical, not materials"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "Blue Origin",
-"found": "2026-12-30",
-"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-education-programs-and-outreach-intern---undergraduate_r71515",
-"key": [
-"blueorigin",
-"wd5",
-"blueorigin"
-],
-"level": "upper",
-"level_why": "",
-"location": [
-"Greater Seattle Area"
-],
-"majors": [
-"Materials"
-],
-"posted": "2026-09-01",
-"quote": "Create resources for students and teachers: Contribute to the design and production of student-facing materials, digital resources, and take-home activities.",
-"ref": "/job/Greater-Seattle-Area/Summer-2027-Education-Programs-and-Outreach-Intern---Undergraduate_R71515",
-"status": "open",
-"sys": "workday",
-"tab": "materials",
-"title": "Summer 2027 Education Programs and Outreach Intern - Undergraduate",
-"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Education-Programs-and-Outreach-Intern---Undergraduate_R71515",
-"why": "Lists materials, not mechanical"
 },
 {
 "checked": "2026-12-30",
@@ -10298,7 +10900,7 @@
 "Aerospace"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree from an accredited college or university with a major in Mechanical Engineering, Industrial Engineering, Aerospace Engineering, Electrical Engineering, Chemical ",
+"level_why": "",
 "location": [
 "Phoenix, AZ"
 ],
@@ -10318,6 +10920,7 @@
 "tab": "other",
 "title": "ISC URDP - Engineering - Summer 2027 Intern Phoenix AZ (U.S. Person Required)",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120766",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -10331,7 +10934,7 @@
 "Aerospace"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree from an accredited college or university with a major in Mechanical Engineering, Industrial Engineering, Aerospace Engineering, Electrical Engineering, Chemical ",
+"level_why": "",
 "location": [
 "United States"
 ],
@@ -10351,6 +10954,7 @@
 "tab": "other",
 "title": "ISC University Relations Development Program (URDP) - Engineering - Summer 2027 Intern Minneapolis, MN and Clearwater, FL (U.S. Citizen Required)",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120537",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -10363,7 +10967,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Actively pursuing a bachelor's or graduate degree in Chemistry, Chemical Engineering, Materials Science, or a related field (juniors and seniors preferred)",
 "location": [
 "Garland, TX"
@@ -10381,6 +10985,7 @@
 "tab": "other",
 "title": "Chemist R&D, Intern (Summer 2027) TX",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4937",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -10393,7 +10998,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Actively pursuing a bachelor's or graduate degree in Chemistry, Chemical Engineering, Materials Science, or a related field (juniors and seniors preferred)",
 "location": [
 "Swedesboro, NJ"
@@ -10411,6 +11016,7 @@
 "tab": "other",
 "title": "Chemist R&D, Intern (Summer 2027) NJ",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4936",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -10423,7 +11029,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Actively pursuing a bachelor's or graduate degree in Chemistry, Chemical Engineering, Materials Science, or a related field (juniors and seniors preferred)",
 "location": [
 "Deerfield Beach, FL"
@@ -10441,6 +11047,7 @@
 "tab": "other",
 "title": "Chemist R&D, Intern (Summer 2027) FL",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4935",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -10453,7 +11060,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Actively pursuing a bachelor's or graduate degree in Chemistry, Chemical Engineering, Materials Science, or a related field (juniors and seniors preferred)",
 "location": [
 "Deerfield Beach, FL"
@@ -10471,6 +11078,7 @@
 "tab": "other",
 "title": "Chemist R&D, Intern (Summer 2027) FL",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4934",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -10483,7 +11091,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Actively pursuing a bachelor's or graduate degree in Mechanical Engineering or a related technical field (juniors and seniors preferred)",
 "location": [
 "Aurora, IL"
@@ -10499,6 +11107,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineer, Intern (Summer 2027)",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4929",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -10511,7 +11120,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Engineering, Polymer Engineering, Materials Science, Chemistry, or a related technical field (juniors and seniors preferred)",
 "location": [
 "Aurora, IL"
@@ -10527,6 +11136,7 @@
 "tab": "other",
 "title": "Chemical Engineer, Intern (Summer 2027)",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4928",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -10539,7 +11149,7 @@
 "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
 "CX"
 ],
-"level": "upper",
+"level": "any",
 "level_why": "Engineering, Polymer Engineering, Materials Science, Chemistry, or a related technical field (juniors and seniors preferred)",
 "location": [
 "Aurora, IL"
@@ -10555,6 +11165,7 @@
 "tab": "other",
 "title": "Chemical Engineer, Intern (Summer 2027)",
 "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4872",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -10568,7 +11179,7 @@
 "CX_2001"
 ],
 "level": "any",
-"level_why": "Our interns gain exposure to real projects while working side by side with senior staff.",
+"level_why": "Actively enrolled in an accredited Civil or Mechanical Engineering, or related, Undergraduate program with an anticipated graduation date of August 2027 or later.",
 "location": [
 "Mount Laurel, NJ"
 ],
@@ -10584,6 +11195,7 @@
 "tab": "mechanical",
 "title": "Transmission Engineering Intern - Summer 2027",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94284",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -10610,6 +11222,7 @@
 "tab": "other",
 "title": "Subsystem Test Engineering Intern - Summer 2027",
 "url": "https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10623,7 +11236,7 @@
 "Aerospace"
 ],
 "level": "any",
-"level_why": "· Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Science, Engineering or a similar field",
+"level_why": "· Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -10636,6 +11249,7 @@
 "tab": "other",
 "title": "R&D Intern - Summer 2027",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119947",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10649,7 +11263,7 @@
 "Aerospace"
 ],
 "level": "any",
-"level_why": "· Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Science, Engineering or a similar field",
+"level_why": "· Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -10662,6 +11276,7 @@
 "tab": "other",
 "title": "R&D Intern - Summer 2027 (U.S. Person Required)",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119894",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10688,6 +11303,7 @@
 "tab": "other",
 "title": "Environmental Engineering Intern",
 "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28128",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10701,7 +11317,7 @@
 "Aerospace"
 ],
 "level": "any",
-"level_why": "· Currently pursuing a bachelor's degree (or higher) from an accredited college or university in an Engineering discipline or similar field",
+"level_why": "· Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -10714,6 +11330,7 @@
 "tab": "other",
 "title": "Test Engineering Intern - Summer 2027",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119886",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10727,7 +11344,7 @@
 "Aerospace"
 ],
 "level": "any",
-"level_why": "· Currently pursuing a bachelor's degree (or higher) from an accredited college or university in an Engineering discipline or similar field",
+"level_why": "· Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -10740,6 +11357,7 @@
 "tab": "other",
 "title": "Test Engineering Intern - Summer 2027 (U.S. Person Required)",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119851",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10753,7 +11371,7 @@
 "Aerospace"
 ],
 "level": "any",
-"level_why": "· Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Mechanical Engineering, Aerospace Engineering or similar field",
+"level_why": "· Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -10769,6 +11387,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Summer 2027",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119815",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -10782,7 +11401,7 @@
 "Aerospace"
 ],
 "level": "any",
-"level_why": "· Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Mechanical Engineering, Aerospace Engineering or similar field",
+"level_why": "· Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -10798,6 +11417,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern - Summer 2027 (U.S. Person Required)",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119695",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -10827,6 +11447,7 @@
 "tab": "mechanical",
 "title": "Summer Intern/Co-op-Mechanical Engineering (2027)",
 "url": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern-Co-op-Mechanical-Engineering--2027-_JR-2026-21956",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -10856,6 +11477,7 @@
 "tab": "other",
 "title": "SUMMER CO-OP/INTERN – Chemical Engineering (FY 2027)",
 "url": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -10882,6 +11504,7 @@
 "tab": "mechanical",
 "title": "CAD/Modeling Technician Intern Summer 2027",
 "url": "https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1473",
+"v": 5,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -10912,6 +11535,7 @@
 "tab": "mechanical",
 "title": "Quality Coordinator Intern Summer 2027, Texas",
 "url": "https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1465",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -10939,6 +11563,7 @@
 "tab": "mechanical",
 "title": "2027 US Mechanical Engineering Internship",
 "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7978840003",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -10952,7 +11577,7 @@
 "Honeywell"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Manufacturing, Mechanical, Industrial, or similar field.",
+"level_why": "Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -10969,6 +11594,7 @@
 "tab": "mechanical",
 "title": "Manufacturing & Industrial Engineering - Summer 2027 Intern",
 "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155584",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -10982,7 +11608,7 @@
 "Honeywell"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Manufacturing, Mechanical, Industrial, or similar field.",
+"level_why": "Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -10999,6 +11625,7 @@
 "tab": "mechanical",
 "title": "Manufacturing & Industrial Engineering - Summer 2027 Intern (US Person Required)",
 "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155583",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -11012,7 +11639,7 @@
 "Honeywell"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Mechanical Engineering or similar field.",
+"level_why": "Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -11027,6 +11654,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering - Summer 2027 Intern",
 "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155576",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -11040,7 +11668,7 @@
 "Honeywell"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Mechanical Engineering or similar field.",
+"level_why": "Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -11055,6 +11683,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering - Summer 2027 Intern (US Person Required)",
 "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155574",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -11068,7 +11697,7 @@
 "Honeywell"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Material Science, Material Engineering or similar field.",
+"level_why": "Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -11083,6 +11712,7 @@
 "tab": "materials",
 "title": "Materials Engineering/Materials Science - Summer 2027 Intern (US Person Required)",
 "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155543",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -11096,7 +11726,7 @@
 "Honeywell"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Material Science, Material Engineering or similar field.",
+"level_why": "Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -11111,6 +11741,7 @@
 "tab": "materials",
 "title": "Materials Engineering/Materials Science - Summer 2027 Intern",
 "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155541",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -11124,7 +11755,7 @@
 "Honeywell"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Chemical Engineering or similar field",
+"level_why": "Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -11139,6 +11770,7 @@
 "tab": "other",
 "title": "Chemical Engineering - Summer 2027 Intern (US Person Required)",
 "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155526",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -11152,7 +11784,7 @@
 "Honeywell"
 ],
 "level": "any",
-"level_why": "Currently pursuing a bachelor's degree (or higher) from an accredited college or university in Chemical Engineering or similar field",
+"level_why": "Must graduate December 2027 or later",
 "location": [
 "United States"
 ],
@@ -11167,6 +11799,7 @@
 "tab": "other",
 "title": "Chemical Engineering - Summer 2027 Intern",
 "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155524",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -11192,6 +11825,7 @@
 "tab": "other",
 "title": "ArcGIS Product Engineering Internship",
 "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5217878007",
+"v": 5,
 "why": "Open to engineering majors in general"
 },
 {
@@ -11204,7 +11838,7 @@
 "freeformfuturecorp"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a bachelor's degree in mechanical or aerospace engineering from an ABET accredited university or college",
+"level_why": "",
 "location": [
 "Los Angeles, CA (On-site)"
 ],
@@ -11220,6 +11854,7 @@
 "tab": "mechanical",
 "title": "Additive Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7963719003",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -11231,7 +11866,7 @@
 "key": [
 "generalmatter"
 ],
-"level": "any",
+"level": "upper",
 "level_why": "The hourly pay range for this internship is $30-$40 per hour, depending on the candidate's current standing in school (i.e. sophomore, senior).",
 "location": [
 "Los Angeles, CA"
@@ -11250,6 +11885,7 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Manufacturing Engineering",
 "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5376060008",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -11261,8 +11897,8 @@
 "key": [
 "generalmatter"
 ],
-"level": "any",
-"level_why": "Support senior scientists and engineers on projects aimed at improving fuel cycle efficiency and waste minimization.",
+"level": "upper",
+"level_why": "The hourly pay range for this internship is $30-$40 per hour, depending on the candidate's current standing in school (i.e. sophomore, senior).",
 "location": [
 "Los Angeles, CA"
 ],
@@ -11278,6 +11914,7 @@
 "tab": "other",
 "title": "Summer 2027 Internship - Chemical Engineering",
 "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5376051008",
+"v": 5,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -11306,6 +11943,7 @@
 "tab": "mechanical",
 "title": "Mechanical/Thermal Engineering Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279133",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -11334,6 +11972,7 @@
 "tab": "materials",
 "title": "Materials Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7907965003",
+"v": 5,
 "why": "Materials work, and lists materials"
 },
 {
@@ -11363,6 +12002,7 @@
 "tab": "other",
 "title": "Process Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895787003",
+"v": 5,
 "why": "Several majors fit"
 },
 {
@@ -11375,7 +12015,7 @@
 "freeformfuturecorp"
 ],
 "level": "any",
-"level_why": "Currently enrolled in a bachelor's degree in mechanical, aerospace, or manufacturing engineering from an ABET accredited university or college",
+"level_why": "",
 "location": [
 "Los Angeles, CA (On-site)"
 ],
@@ -11392,6 +12032,7 @@
 "tab": "mechanical",
 "title": "Manufacturing Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895700003",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -11404,7 +12045,7 @@
 "freeformfuturecorp"
 ],
 "level": "any",
-"level_why": "Collaborate with senior engineers to improve system performance, reliability, and manufacturability",
+"level_why": "",
 "location": [
 "Los Angeles, CA (On-site)"
 ],
@@ -11420,6 +12061,7 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -11449,6 +12091,7 @@
 "tab": "mechanical",
 "title": "Test Engineering Intern (Summer 2027)",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279024",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -11463,7 +12106,7 @@
 "CaterpillarCareers"
 ],
 "level": "any",
-"level_why": "Must have 30 completed semester hours before the start of the internship.",
+"level_why": "",
 "location": [
 "Decatur, Illinois",
 "Sanford, North Carolina",
@@ -11489,6 +12132,7 @@
 "tab": "mechanical",
 "title": "2027 Summer Corporate Intern- Manufacturing",
 "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -11501,7 +12145,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Atlanta, Georgia",
 "Boston, Massachusetts",
@@ -11524,6 +12168,7 @@
 "tab": "mechanical",
 "title": "2027 Manufacturing Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007",
+"v": 5,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -11536,7 +12181,7 @@
 "andurilindustries"
 ],
 "level": "any",
-"level_why": "No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring",
+"level_why": "",
 "location": [
 "Atlanta, Georgia",
 "Boston, Massachusetts",
@@ -11560,6 +12205,7 @@
 "tab": "mechanical",
 "title": "2027 Mechanical Engineer Intern",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -11589,8 +12235,9 @@
 "tab": "mechanical",
 "title": "Intern, Mechanical Engineer (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/heron-power/bae1ec8f-af0b-4f8e-b009-4e459b92e769",
+"v": 5,
 "why": "Mechanical work, and lists mechanical"
 }
 ],
-"updated": "2026-12-30T12:48-05:00"
+"updated": "2026-12-30T14:49-05:00"
 }
