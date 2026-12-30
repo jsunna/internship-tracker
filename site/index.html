@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Summer 2027 engineering internships</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d2329;--mut:#5d6872;--line:#dde2e6;--acc:#1f5f8b;--soft:#f3f6f8;--ok:#17693a;--okb:#e0f3e7;--no:#8b2b22;--nob:#f9e4e1}
+@media(prefers-color-scheme:dark){:root{--bg:#15191d;--fg:#e7ebee;--mut:#9ca8b2;--line:#2d343a;--acc:#7dbce6;--soft:#1d2328;--ok:#8fdcae;--okb:#173524;--no:#f2aaa1;--nob:#40201c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 18px 60px}h1{font-size:24px;margin:0 0 4px}p{margin:0;color:var(--mut)}
+[role=tablist]{display:flex;gap:4px;margin:22px 0 14px;border-bottom:1px solid var(--line);overflow-x:auto}
+[role=tab]{font:inherit;font-weight:600;background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;color:var(--mut);cursor:pointer;white-space:nowrap}
+[role=tab][aria-selected=true]{color:var(--acc);border-color:var(--acc)}[role=tab] span{font-weight:400}
+.f{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:12px}input[type=search],select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}input[type=search]{flex:1 1 220px;min-width:0}
+.w{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:900px}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--mut);background:var(--soft)}
+td a{color:var(--acc);font-weight:600}td small{display:block;color:var(--mut)}.d{white-space:nowrap}.s{padding:2px 9px;border-radius:99px;font-size:13px;font-weight:600}.open{color:var(--ok);background:var(--okb)}.closed{color:var(--no);background:var(--nob)}
+.none{padding:36px 10px;text-align:center}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+</style></head><body><main>
+<h1>Summer 2027 engineering internships</h1><p id="u">Loading…</p>
+<div role="tablist" aria-label="Field"><button role="tab" data-t="materials">Materials <span></span></button><button role="tab" data-t="mechanical">Mechanical <span></span></button><button role="tab" data-t="other">Aero, chemical and mixed <span></span></button></div>
+<div class="f"><input type="search" id="q" placeholder="Search company, job, place or major" aria-label="Search">
+<select id="st" aria-label="Status"><option value="open">Open only</option><option value="">Open and closed</option><option value="closed">Closed only</option></select>
+<select id="lv" aria-label="Level"><option value="ok">Freshmen can apply, or no year given</option><option value="fresh">Freshmen can apply</option><option value="">Every undergrad level</option></select></div>
+<div class="w" role="tabpanel"><table><thead><tr><th>Company</th><th>Job</th><th>Level</th><th>Location</th><th>Majors it asks for</th><th>Posted</th><th>Status</th></tr></thead><tbody id="b"></tbody></table><p class="none" id="n" hidden></p></div>
+<script>
+const L={fresh:"Freshmen can apply",any:"Undergrad, year not stated",upper:"Sophomore or above"},$=i=>document.getElementById(i),tabs=[...document.querySelectorAll("[role=tab]")];
+let J=[],T=["materials","mechanical","other"].includes(location.hash.slice(1))?location.hash.slice(1):"materials";
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const day=s=>s?new Date(s+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}):"Not given";
+function match(j){const q=$("q").value.toLowerCase().trim(),s=$("st").value,l=$("lv").value;
+ return(!s||j.status===s)&&(!l||(l==="ok"?j.level!=="upper":j.level===l))&&(!q||[j.company,j.title,j.location.join(" "),j.majors.join(" ")].join(" ").toLowerCase().includes(q))}
+function draw(){const m=J.filter(match);tabs.forEach(b=>{const on=b.dataset.t===T;b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;b.lastElementChild.textContent=m.filter(j=>j.tab===b.dataset.t).length});
+ const r=m.filter(j=>j.tab===T).sort((a,b)=>(a.status<b.status)-(a.status>b.status)||(a.posted<b.posted)-(a.posted>b.posted));
+ $("b").replaceChildren(...r.map(j=>{const tr=el("tr"),t=el("td"),a=el("a",j.title);if(/^https:\/\//.test(j.url))a.href=j.url;a.target="_blank";a.rel="noopener";t.append(a);
+  const loc=j.location.slice(0,3).join("; ")+(j.location.length>3?` +${j.location.length-3} more`:""),mj=el("td",j.majors.join(", ")||"Not listed");mj.append(el("small",j.why));if(j.quote)mj.title=j.quote;
+  const st=el("td");st.append(el("span",j.status==="open"?"Open":"Closed","s "+j.status));if(j.closed)st.append(el("small",day(j.closed)));
+  tr.append(el("td",j.company),t,el("td",L[j.level]),el("td",loc),mj,el("td",day(j.posted),"d"),st);return tr}));
+ $("n").hidden=!!r.length;$("n").textContent=J.length?"No jobs match these filters.":"No jobs yet. They appear after the first update finishes."}
+tabs.forEach((b,i)=>{b.onclick=()=>{T=b.dataset.t;history.replaceState(null,"","#"+T);draw()};b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=tabs[(i+d+3)%3];n.focus();n.click()}}});
+["q","st","lv"].forEach(i=>$(i).oninput=draw);
+fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{J=d.jobs;$("u").textContent=d.updated?`Last checked ${new Date(d.updated).toLocaleString("en-US",{dateStyle:"medium",timeStyle:"short"})}. ${d.answered} company job boards read.`:"Waiting for the first update.";draw()}).catch(()=>{$("u").textContent="Couldn't load the job list. Try refreshing."});
+</script></main></body></html>
