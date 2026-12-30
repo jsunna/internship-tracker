@@ -2,7 +2,7 @@
 import json, re, threading, time
 from urllib.parse import quote
 import requests
-from rules import to_text, title_ok
+from rules import INTERN, to_text, title_ok
 
 _l = threading.local()
 HEAD = {"User-Agent": "internship-tracker (personal, runs once a day)", "Accept": "application/json"}
@@ -12,14 +12,36 @@ class Gone(Exception): "The posting no longer exists."
 class Unreachable(Exception): "Could not tell: network problem or refusal."
 
 
+class Pace:
+    """Workday limits how fast one visitor may ask. Stay slow, and pause for everyone when told to."""
+    def __init__(self, gap): self.gap, self.next, self.lock = gap, 0.0, threading.Lock(); self.deadline = None
+    def wait(self):
+        with self.lock:
+            t = max(time.monotonic(), self.next); self.next = t + self.gap
+        if self.deadline and t > self.deadline: raise Unreachable("ran out of time tonight")
+        time.sleep(max(0, t - time.monotonic()))
+    def slow_down(self, r):
+        try: secs = min(int(r.headers.get("Retry-After", 30)), 120)
+        except ValueError: secs = 30
+        with self.lock:
+            now = time.monotonic()
+            if self.next < now + secs / 2: self.gap = min(self.gap * 1.3, 2.0)
+            self.next = max(self.next, now + secs)
+
+WORKDAY = Pace(0.35)
+
+
 def get(url, body=None):
+    wd = ".myworkday" in url
     s = getattr(_l, "s", None)
     if s is None: s = _l.s = requests.Session(); s.headers.update(HEAD)
     err = None
-    for n in range(3):
+    for n in range(4 if wd else 3):
+        if wd: WORKDAY.wait()
         try:
             r = s.post(url, json=body, timeout=25) if body is not None else s.get(url, timeout=25)
             if r.status_code in (404, 410): raise Gone(url)
+            if wd and r.status_code == 429: err = "HTTP 429"; WORKDAY.slow_down(r); continue
             if r.status_code == 429 or r.status_code >= 500:
                 err = f"HTTP {r.status_code}"; time.sleep(2 * (n + 1)); continue
             if r.status_code != 200: raise Unreachable(f"HTTP {r.status_code} {r.text[:80]!r}")
@@ -65,14 +87,14 @@ def ashby(b):
 # ---- systems that need one request per posting for the description
 def workday(b):
     t, wd, site = b["key"]; base = f"https://{t}.{wd}.myworkdayjobs.com"; seen = {}
-    for q in ("intern summer 2027 engineering", "mechanical engineering intern", "materials engineering intern", "co-op engineer"):
+    for q in ("engineering intern summer 2027", "mechanical engineering intern", "materials engineering intern"):
         for off in (0, 20, 40):
-            d = get(f"{base}/wday/cxs/{t}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
-            ps = d.get("jobPostings") or []
+            ps = get(f"{base}/wday/cxs/{t}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}).get("jobPostings") or []
             for p in ps:
                 if p.get("title") and p.get("externalPath"):
                     seen[p["externalPath"]] = job(b, p["externalPath"], p["title"], f"{base}/{site}{p['externalPath']}", p.get("locationsText"), "")
             if len(ps) < 20 or not any(title_ok(p.get("title") or "") for p in ps): break
+        if not any(INTERN.search(j["title"]) for j in seen.values()): break      # no interns here, don't keep asking
     return list(seen.values())
 
 def workday_detail(j):
@@ -114,7 +136,7 @@ def oracle_detail(j):
     it = get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22{j['ref']}%22,siteNumber={site}").get("items") or []
     if not it: raise Gone(j["url"])
     d = it[0]
-    return dict(j, title=d["Title"], text=to_text("\n".join(d.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr"))),
+    return dict(j, title=d["Title"], country=d.get("PrimaryLocationCountry") or j["country"], text=to_text("\n".join(d.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr"))),
                 posted=day(d.get("ExternalPostedStartDate")) or j["posted"])
 
 

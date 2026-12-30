@@ -1,7 +1,7 @@
 """Decides, from a posting's own text, which tab a job goes in and who can apply."""
 import html, re
 
-RULES_VERSION = 2
+RULES_VERSION = 3
 GRAD_YEAR = 2030          # you graduate May 2030
 
 I = re.I
@@ -66,7 +66,7 @@ def majors(text):
     """Fields named where the posting talks about degrees, in the order it names them."""
     seg, found, quote, generic = segments(text), [], "", False
     for i, s in enumerate(seg):
-        if not DEGREE.search(s) or re.search(r"equal opportunity|protected veteran|tuition|company|leader in", s, I):
+        if not DEGREE.search(s) or re.search(r"equal opportunity|protected veteran|tuition|company|leader in|our (?:world-class )?teams?\b|leading universit", s, I):
             continue
         block = s
         if s.endswith(":"):                       # a list of majors follows

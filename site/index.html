@@ -32,7 +32,8 @@ function draw(){const m=J.filter(match);tabs.forEach(b=>{const on=b.dataset.t===
  $("b").replaceChildren(...r.map(j=>{const tr=el("tr"),t=el("td"),a=el("a",j.title);if(/^https:\/\//.test(j.url))a.href=j.url;a.target="_blank";a.rel="noopener";t.append(a);
   const loc=j.location.slice(0,3).join("; ")+(j.location.length>3?` +${j.location.length-3} more`:""),mj=el("td",j.majors.join(", ")||"Not listed");mj.append(el("small",j.why));if(j.quote)mj.title=j.quote;
   const st=el("td");st.append(el("span",j.status==="open"?"Open":"Closed","s "+j.status));if(j.closed)st.append(el("small",day(j.closed)));
-  tr.append(el("td",j.company),t,el("td",L[j.level]),el("td",loc),mj,el("td",day(j.posted),"d"),st);return tr}));
+  const lv=el("td",L[j.level]);if(j.level_why)lv.title=j.level_why;if(/prefer/i.test(j.level_why||"")&&j.level==="any")lv.append(el("small","Has a class year preference"));
+  tr.append(el("td",j.company),t,lv,el("td",loc),mj,el("td",day(j.posted),"d"),st);return tr}));
  $("n").hidden=!!r.length;$("n").textContent=J.length?"No jobs match these filters.":"No jobs yet. They appear after the first update finishes."}
 tabs.forEach((b,i)=>{b.onclick=()=>{T=b.dataset.t;history.replaceState(null,"","#"+T);draw()};b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=tabs[(i+d+3)%3];n.focus();n.click()}}});
 ["q","st","lv"].forEach(i=>$(i).oninput=draw);
