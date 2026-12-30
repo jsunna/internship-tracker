@@ -1,5 +1,5 @@
 {
-"answered": 1403,
+"answered": 1325,
 "boards": 2421,
 "jobs": [
 {
@@ -693,6 +693,33 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/tanner-al/eh-s-engineering-intern_27137",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "upper",
+"level_why": "Currently enrolled in a bachelor's degree program and will be a rising junior or rising senior in summer 2027, majoring in Environmental Engineering, Environmental Sciences, Occupational Environmental",
+"location": [
+"Tanner, AL"
+],
+"majors": [],
+"posted": "2026-12-22",
+"quote": "",
+"ref": "/job/Tanner-AL/EH-S-Engineering-Intern_27137",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "EH&S Engineering Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/EH-S-Engineering-Intern_27137",
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
 "id": "oracle|hdhl.fa.us6.oraclecloud.com|cx_1|1009441",
@@ -826,6 +853,37 @@
 "title": "Robotics Integration Engineering Intern",
 "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/rockrimmon-colorado-springs-co/new-product-introduction-engineering-intern_req-15881",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "upper",
+"level_why": "Assignments will be completed with guidance from experienced engineers and technical team members.",
+"location": [
+"Rockrimmon, Colorado Springs, CO"
+],
+"majors": [
+"Manufacturing",
+"Mechanical",
+"Materials"
+],
+"posted": "2026-12-21",
+"quote": "This internship is designed to give a college student practical experience in new product introduction, manufacturing engineering, technical documentation, data collection and analysis, and structured problem solving.",
+"ref": "/job/Rockrimmon-Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15881",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "New Product Introduction Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15881",
+"why": "Several majors fit"
 },
 {
 "checked": "2026-12-30",
@@ -2234,6 +2292,35 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/latrobe-pa/design-engineer-intern_27063",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "upper",
+"level_why": "Candidates must be a rising junior to be considered",
+"location": [
+"Latrobe, PA"
+],
+"majors": [
+"Mechanical"
+],
+"posted": "2026-12-09",
+"quote": "Currently enrolled in a bachelor's degree program majoring in Mechanical Engineering",
+"ref": "/job/Latrobe-PA/Design-Engineer-Intern_27063",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Design Engineer Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Latrobe-PA/Design-Engineer-Intern_27063",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "AbbVie",
 "found": "2026-12-30",
 "id": "smart|abbvie|3743990017340236",
@@ -2539,6 +2626,35 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/reading-pa/mechanical-engineering-intern_27062",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "upper",
+"level_why": "Candidates must be a rising junior or rising senior to be considered",
+"location": [
+"Reading, PA"
+],
+"majors": [
+"Mechanical"
+],
+"posted": "2026-12-04",
+"quote": "Currently enrolled in a bachelor's degree program majoring in Mechanical Engineering or Electro-Mechanical Engineering.",
+"ref": "/job/Reading-PA/Mechanical-Engineering-Intern_27062",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Mechanical Engineering Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062",
+"why": "Mechanical work, and lists mechanical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "First Solar",
 "found": "2026-12-30",
 "id": "oracle|fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com|cx_1|1026214",
@@ -2565,34 +2681,6 @@
 "title": "Product and Technology Intern (Summer 2027)",
 "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026214",
 "why": "Lists mechanical, not materials"
-},
-{
-"checked": "2026-12-30",
-"closed": null,
-"company": "Toyota Research Institute",
-"found": "2026-12-30",
-"id": "lever|tri|16ca9377-715c-44e2-a0de-494e3d2bb5a3",
-"key": [
-"tri"
-],
-"level": "any",
-"level_why": "",
-"location": [
-"Los Altos, CA"
-],
-"majors": [
-"Materials",
-"Computer science"
-],
-"posted": "2026-12-04",
-"quote": "Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify ",
-"ref": "16ca9377-715c-44e2-a0de-494e3d2bb5a3",
-"status": "open",
-"sys": "lever",
-"tab": "materials",
-"title": "Robotics Intern, Research Transfer and Operations",
-"url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3",
-"why": "Lists materials, not mechanical"
 },
 {
 "checked": "2026-12-30",
@@ -3108,6 +3196,33 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/reading-pa/technical-writing-intern_26977",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Reading, PA"
+],
+"majors": [],
+"posted": "2026-11-30",
+"quote": "",
+"ref": "/job/Reading-PA/Technical-Writing-Intern_26977",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Engineering Technical Training/Writing Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Technical-Writing-Intern_26977",
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "Ralliant",
 "found": "2026-12-30",
 "id": "oracle|ibwujb.fa.ocs.oraclecloud.com|cx_1001|11308",
@@ -3172,20 +3287,19 @@
 "Los Altos, CA"
 ],
 "majors": [
-"Materials",
 "Computer science",
 "Electrical",
 "Mechanical"
 ],
 "posted": "2026-11-30",
-"quote": "Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify ",
+"quote": "Currently pursuing a BS or MS in Computer Science, Robotics, Electrical Engineering, Mechanical Engineering, or a related field.",
 "ref": "6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
 "status": "open",
 "sys": "lever",
-"tab": "other",
+"tab": "mechanical",
 "title": "Robotics Intern, Mobile Manipulation",
 "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
-"why": "Several majors fit"
+"why": "Lists mechanical, not materials"
 },
 {
 "checked": "2026-12-30",
@@ -3295,6 +3409,36 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Draper",
+"found": "2026-12-30",
+"id": "workday|draper|wd5|draper_careers|/job/cambridge-ma/simulation-engineering-intern--summer-2027-_jr003181",
+"key": [
+"draper",
+"wd5",
+"Draper_Careers"
+],
+"level": "any",
+"level_why": "Enrolled in an accredited full-time undergraduate or graduate degree program required.",
+"location": [
+"Cambridge, MA"
+],
+"majors": [
+"Aerospace",
+"Computer science"
+],
+"posted": "2026-11-24",
+"quote": "Progress towards an Aerospace Engineering, Computer Science or other relevant degree",
+"ref": "/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Simulation Engineering Intern (Summer 2027)",
+"url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
+"why": "Lists aerospace or chemical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "Legrand",
 "found": "2026-12-30",
 "id": "oracle|iadugs.fa.ocs.oraclecloud.com|cx_1001|1903",
@@ -3351,6 +3495,157 @@
 "title": "Mechanical Ground Systems Engineering Internship (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627",
 "why": "Aerospace, chemical or systems role"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/tanner-al/reliability-engineering-intern_27045",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Tanner, AL"
+],
+"majors": [
+"Mechanical"
+],
+"posted": "2026-11-23",
+"quote": "Currently enrolled in a bachelor's degree program majoring in Mechanical Engineering",
+"ref": "/job/Tanner-AL/Reliability-Engineering-Intern_27045",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Reliability Engineering Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Reliability-Engineering-Intern_27045",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/tanner-al/project-engineering-intern_27044",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "upper",
+"level_why": "Preference for rising Juniors & Seniors to support this summer internship",
+"location": [
+"Tanner, AL"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Civil"
+],
+"posted": "2026-11-23",
+"quote": "Currently enrolled in a bachelor's degree program majoring in Mechanical Engineering, Electrical Engineering, Construction Engineering, Civil Engineering, Project Engineering or Project Management.",
+"ref": "/job/Tanner-AL/Project-Engineering-Intern_27044",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Project Engineering Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Project-Engineering-Intern_27044",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/reading-pa/reliability-engineering-intern_26976",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Reading, PA"
+],
+"majors": [
+"Civil",
+"Mechanical",
+"Electrical"
+],
+"posted": "2026-11-23",
+"quote": "Currently enrolled in a bachelor's degree program majoring in Civil Engineering, Mechanical Engineering, Reliability Engineering or Electrical Engineering",
+"ref": "/job/Reading-PA/Reliability-Engineering-Intern_26976",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Reliability Engineering Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Reliability-Engineering-Intern_26976",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/reading-pa/metallurgy-intern_27046",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Reading, PA"
+],
+"majors": [
+"Materials"
+],
+"posted": "2026-11-23",
+"quote": "Currently enrolled in a bachelor's degree program majoring in Materials Science & Engineering or Metallurgical Engineering.",
+"ref": "/job/Reading-PA/Metallurgy-Intern_27046",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "Metallurgy Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046",
+"why": "Materials work, and lists materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "3M",
+"found": "2026-12-30",
+"id": "workday|3m|wd1|search|/job/us-minnesota-maplewood/internship---2027-undergraduate-manufacturing-technology-intern_r01174449",
+"key": [
+"3m",
+"wd1",
+"Search"
+],
+"level": "upper",
+"level_why": "This position is limited to working 899 hours per service credit year. 3M provides eligible interns with a housing and transportation stipend in accordance with current policy.",
+"location": [
+"US, Minnesota, Maplewood"
+],
+"majors": [
+"Manufacturing",
+"Mechanical",
+"Industrial"
+],
+"posted": "2026-11-23",
+"quote": "Internship - 2027 Undergraduate Manufacturing Technology Intern",
+"ref": "/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Internship - 2027 Undergraduate Manufacturing Technology Intern",
+"url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449",
+"why": "Lists mechanical, not materials"
 },
 {
 "checked": "2026-12-30",
@@ -3805,6 +4100,71 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/chaska-mn/product-development-engineering-intern_req-15875",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "upper",
+"level_why": "Expected graduation date between December 2027 and May 2029.",
+"location": [
+"Chaska, MN"
+],
+"majors": [
+"Mechanical",
+"Chemical",
+"Materials",
+"Manufacturing"
+],
+"posted": "2026-11-16",
+"quote": "Pursuing a bachelor's or master's degree in Mechanical Engineering, Chemical Engineering, Materials Science and Engineering, Plastics Engineering, Manufacturing Engineering, or a related engineering discipline.",
+"ref": "/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Product Development Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875",
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/aurora-il/materials-solutions-engineering-intern---summer-2027_req-15856",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "Desired majors: Materials Science and Engineering, Chemical Engineering, Chemistry, Mechanical Engineering, Chemistry Physics, or a related discipline.Expected graduation date: December 2027 or later.",
+"location": [
+"Aurora, IL"
+],
+"majors": [
+"Materials",
+"Chemical",
+"Chemistry",
+"Mechanical",
+"Physics"
+],
+"posted": "2026-11-16",
+"quote": "Currently enrolled in an undergraduate or graduate program in Materials Science and Engineering, Chemical Engineering, Chemistry, Mechanical Engineering, Physics, or a related technical field Strong analytical, problem-s",
+"ref": "/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "Materials Solutions Engineering Intern - Summer 2027",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856",
+"why": "Materials work, and lists materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "Nokia",
 "found": "2026-12-30",
 "id": "oracle|fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1|41816",
@@ -4049,6 +4409,37 @@
 "title": "Intern, Electric System Integrity Engineer",
 "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Electric-System-Integrity-Engineer_JR100471",
 "why": "Several majors fit"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/chaska-mn/product-engineering-intern_req-15848",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Chaska, MN"
+],
+"majors": [
+"Mechanical",
+"Aerospace",
+"Chemical"
+],
+"posted": "2026-11-13",
+"quote": "Currently pursuing a bachelor's or graduate degree in Mechanical Engineering, Aerospace Engineering, Plastics Engineering, Chemical Engineering, or a related engineering field",
+"ref": "/job/Chaska-MN/Product-Engineering-Intern_REQ-15848",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Product Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Product-Engineering-Intern_REQ-15848",
+"why": "Lists mechanical, not materials"
 },
 {
 "checked": "2026-12-30",
@@ -4308,6 +4699,132 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/san-luis-obispo-ca/quality-intern---summer-2027_req-15846",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "upper",
+"level_why": "Currently pursuing a bachelor's degree in engineering, Quality, Manufacturing, Industrial Engineering, Mechanical Engineering, Chemical Engineering, or a related technical field with a graduation date",
+"location": [
+"San Luis Obispo, CA"
+],
+"majors": [
+"Manufacturing",
+"Industrial",
+"Mechanical",
+"Chemical"
+],
+"posted": "2026-11-12",
+"quote": "Currently pursuing a bachelor's degree in engineering, Quality, Manufacturing, Industrial Engineering, Mechanical Engineering, Chemical Engineering, or a related technical field with a graduation date of 2028/2029",
+"ref": "/job/San-Luis-Obispo-CA/Quality-Intern---Summer-2027_REQ-15846",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Quality Intern - Summer 2027",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/San-Luis-Obispo-CA/Quality-Intern---Summer-2027_REQ-15846",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/colorado-springs-co/quality-engineering-intern_req-15867",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "fresh",
+"level_why": "Currently enrolled as a full-time student in an accredited bachelor's degree program.",
+"location": [
+"Colorado Springs, CO"
+],
+"majors": [
+"Mechanical",
+"Manufacturing",
+"Industrial",
+"Materials",
+"Chemical"
+],
+"posted": "2026-11-12",
+"quote": "Pursuing a bachelor's degree in Mechanical Engineering, Manufacturing Engineering, Industrial Engineering, Materials Science and Engineering, Chemical Engineering, Plastics or Polymer Engineering, Data Science, Statistic",
+"ref": "/job/Colorado-Springs-CO/Quality-Engineering-Intern_REQ-15867",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Quality Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Colorado-Springs-CO/Quality-Engineering-Intern_REQ-15867",
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/aurora-il/ic-metals-slurry-development-intern---summer-2027_req-15863",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "Ideal candidate will have completed a BS degree in chemistry, materials science, or a related field and be working towards an advanced degree",
+"location": [
+"Aurora, IL"
+],
+"majors": [
+"Chemistry",
+"Materials",
+"Chemical"
+],
+"posted": "2026-11-12",
+"quote": "Ideal candidate will have completed a BS degree in chemistry, materials science, or a related field and be working towards an advanced degree",
+"ref": "/job/Aurora-IL/IC-Metals-Slurry-Development-Intern---Summer-2027_REQ-15863",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "IC Metals Slurry Development Intern - Summer 2027",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/IC-Metals-Slurry-Development-Intern---Summer-2027_REQ-15863",
+"why": "Lists materials, not mechanical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Blue Origin",
+"found": "2026-12-30",
+"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-materials---processes-internship---undergraduate_r71431",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "fresh",
+"level_why": "Completed at least one year of full-time coursework post high school graduation at the time of application (obtained sophomore standing).",
+"location": [
+"Greater Seattle Area",
+"Huntsville, AL",
+"Denver, CO",
+"Los Angeles, CA"
+],
+"majors": [],
+"posted": "2026-11-12",
+"quote": "",
+"ref": "/job/Greater-Seattle-Area/Summer-2027-Materials---Processes-Internship---Undergraduate_R71431",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "Summer 2027 Materials & Processes Internship - Undergraduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Materials---Processes-Internship---Undergraduate_R71431",
+"why": "No majors listed; sorted by title"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
 "id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-materials---processes-internship---graduate_r71429",
@@ -4473,6 +4990,130 @@
 "tab": "mechanical",
 "title": "Test Engineering Intern (Summer)",
 "url": "https://jobs.ashbyhq.com/REGENT/9e314bda-fce1-444b-9874-bacd332880f9",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/franklin-ma/quality-engineering-intern_req-15850",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "Must be enrolled in an undergraduate program with a graduation date of December 2027 or later",
+"location": [
+"Franklin, MA"
+],
+"majors": [
+"Industrial",
+"Mechanical"
+],
+"posted": "2026-11-10",
+"quote": "Industrial Engineering, Mechanical Engineering or other technical degree program.",
+"ref": "/job/Franklin-MA/Quality-Engineering-Intern_REQ-15850",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Quality Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Franklin-MA/Quality-Engineering-Intern_REQ-15850",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/billerica-ma/solutions-engineering-intern_req-15884",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "fresh",
+"level_why": "Student graduating 2030 or earlier in Chemical Engineering, Mechanical Engineering, Materials Science, Industrial Engineering, Biomedical Engineering, or other related technical disciplines",
+"location": [
+"Billerica, MA"
+],
+"majors": [
+"Chemical",
+"Mechanical",
+"Materials",
+"Industrial",
+"Biomedical"
+],
+"posted": "2026-11-10",
+"quote": "Student graduating 2030 or earlier in Chemical Engineering, Mechanical Engineering, Materials Science, Industrial Engineering, Biomedical Engineering, or other related technical disciplines",
+"ref": "/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Solutions Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884",
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/billerica-ma/mechanical-engineering-intern_req-15834",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Billerica, MA"
+],
+"majors": [
+"Mechanical"
+],
+"posted": "2026-11-10",
+"quote": "Desired Major(s) & Graduation Year: Mechanical Engineering, Plastics Engineering, Eligibility:, Must be a currently enrolled student, PHYSICAL REQUIREMENTS:, Lift 30 lbs",
+"ref": "/job/Billerica-MA/Mechanical-Engineering-Intern_REQ-15834",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Mechanical Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Mechanical-Engineering-Intern_REQ-15834",
+"why": "Mechanical work, and lists mechanical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-30",
+"id": "workday|entegris|wd1|entegriscareers|/job/billerica-ma/equipment-engineering-intern_req-15883",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Billerica, MA"
+],
+"majors": [
+"Mechanical",
+"Manufacturing",
+"Industrial",
+"Electrical"
+],
+"posted": "2026-11-10",
+"quote": "Desired Major(s) & Graduation Year: Mechanical Engineering, Manufacturing Engineering, Industrial Engineering, Electromechanical Engineering, Electrical Engineering, Eligibility:, Must be a currently enrolled student",
+"ref": "/job/Billerica-MA/Equipment-Engineering-Intern_REQ-15883",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Equipment Engineering Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Equipment-Engineering-Intern_REQ-15883",
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4729,6 +5370,87 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Baker Hughes",
+"found": "2026-12-30",
+"id": "workday|bakerhughes|wd5|bakerhughes|/job/us-tx-midland-2101-market-street/engineering---technology-intern--summer-2027-opportunities_r168911",
+"key": [
+"bakerhughes",
+"wd5",
+"BakerHughes"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Midland, TX"
+],
+"majors": [],
+"posted": "2026-11-06",
+"quote": "",
+"ref": "/job/US-TX-MIDLAND-2101-MARKET-STREET/Engineering---Technology-Intern--Summer-2027-Opportunities_R168911",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Engineering & Technology Intern- Summer 2027 Opportunities",
+"url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-MIDLAND-2101-MARKET-STREET/Engineering---Technology-Intern--Summer-2027-Opportunities_R168911",
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Baker Hughes",
+"found": "2026-12-30",
+"id": "workday|bakerhughes|wd5|bakerhughes|/job/us-pa-canonsburg-400-technology-drive/field-engineering-intern--summer-2027-opportunities_r169855",
+"key": [
+"bakerhughes",
+"wd5",
+"BakerHughes"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Canonsburg, PA"
+],
+"majors": [],
+"posted": "2026-11-06",
+"quote": "",
+"ref": "/job/US-PA-CANONSBURG-400-TECHNOLOGY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169855",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Field Engineering Intern- Summer 2027 Opportunities",
+"url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-PA-CANONSBURG-400-TECHNOLOGY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169855",
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Baker Hughes",
+"found": "2026-12-30",
+"id": "workday|bakerhughes|wd5|bakerhughes|/job/us-ok-claremore-2210-e-l-anderson-blvd/intern---manufacturing---summer-2027-opportunities_r168909",
+"key": [
+"bakerhughes",
+"wd5",
+"BakerHughes"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Claremore, OK"
+],
+"majors": [],
+"posted": "2026-11-06",
+"quote": "",
+"ref": "/job/US-OK-CLAREMORE-2210-E-L-ANDERSON-BLVD/Intern---Manufacturing---Summer-2027-Opportunities_R168909",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Manufacturing  Intern - Summer 2027 Opportunities",
+"url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-OK-CLAREMORE-2210-E-L-ANDERSON-BLVD/Intern---Manufacturing---Summer-2027-Opportunities_R168909",
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "Clean Harbors",
 "found": "2026-12-30",
 "id": "oracle|epyc.fa.us2.oraclecloud.com|cx_1001|167974",
@@ -4901,6 +5623,99 @@
 "tab": "mechanical",
 "title": "Summer 2027 Internship - Field Engineer",
 "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5473803008",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Draper",
+"found": "2026-12-30",
+"id": "workday|draper|wd5|draper_careers|/job/cambridge-ma/optics-physics-sensor-engineering-intern--summer-2027-_jr003094",
+"key": [
+"draper",
+"wd5",
+"Draper_Careers"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Cambridge, MA"
+],
+"majors": [
+"Physics",
+"Materials",
+"Electrical"
+],
+"posted": "2026-11-04",
+"quote": "Physics, materials science, or electrical engineering student with a minimum of a 3.0 GPA, and hands-on experience required.",
+"ref": "/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "Optics-Physics Sensor Engineering Intern (Summer 2027)",
+"url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094",
+"why": "Lists materials, not mechanical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Draper",
+"found": "2026-12-30",
+"id": "workday|draper|wd5|draper_careers|/job/cambridge-ma/electro-mechanical-instrument-intern--summer-2027-_jr003093",
+"key": [
+"draper",
+"wd5",
+"Draper_Careers"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Cambridge, MA"
+],
+"majors": [
+"Mechanical",
+"Aerospace",
+"Physics"
+],
+"posted": "2026-11-04",
+"quote": "Electro-Mechanical Instrument Student Co-op or Intern at Draper will primarily support the research and development of precision inertial guidance instruments for existing customers.",
+"ref": "/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Electro-Mechanical Instrument Intern (Summer 2027)",
+"url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093",
+"why": "Mechanical work, and lists mechanical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/reading-pa/process-engineering-intern_26978",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "upper",
+"level_why": "Rising Juniors or Seniors currently enrolled in a bachelor's degree program majoring in Manufacturing Engineering, Industrial Engineering or Mechanical Engineering.",
+"location": [
+"Reading, PA"
+],
+"majors": [
+"Manufacturing",
+"Industrial",
+"Mechanical"
+],
+"posted": "2026-11-04",
+"quote": "Rising Juniors or Seniors currently enrolled in a bachelor's degree program majoring in Manufacturing Engineering, Industrial Engineering or Mechanical Engineering.",
+"ref": "/job/Reading-PA/Process-Engineering-Intern_26978",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Process Engineering Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Process-Engineering-Intern_26978",
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5540,6 +6355,39 @@
 "title": "Manufacturing Engineering Intern",
 "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---New-Hampshire---Salem/Manufacturing-Engineering-Intern_REQ53029",
 "why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/reading-pa/r-d-materials-characterization-intern_26966",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Reading, PA"
+],
+"majors": [
+"Materials",
+"Industrial",
+"Chemical",
+"Mechanical",
+"Physics"
+],
+"posted": "2026-10-28",
+"quote": "Currently enrolled in a bachelor's degree program majoring in Materials Science & Engineering, Metallurgical Engineering, Industrial Engineering, Chemical Engineering, Mechanical Engineering or Physics",
+"ref": "/job/Reading-PA/R-D-Materials-Characterization-Intern_26966",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "R&D Materials Characterization Intern",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/R-D-Materials-Characterization-Intern_26966",
+"why": "Materials work, and lists materials"
 },
 {
 "checked": "2026-12-30",
@@ -6391,6 +7239,33 @@
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
+"id": "workday|blueorigin|wd5|blueorigin|/job/space-coast-fl/summer-2027-marine-mechanical---test-engineering-internship---undergraduate_r72238",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "fresh",
+"level_why": "Completed at least one year of full-time coursework post high school graduation at the time of application (obtained sophomore standing).",
+"location": [
+"Space Coast, FL"
+],
+"majors": [],
+"posted": "2026-10-14",
+"quote": "",
+"ref": "/job/Space-Coast-FL/Summer-2027-Marine-Mechanical---Test-Engineering-Internship---Undergraduate_R72238",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Summer 2027 Marine Mechanical & Test Engineering Internship - Undergraduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Space-Coast-FL/Summer-2027-Marine-Mechanical---Test-Engineering-Internship---Undergraduate_R72238",
+"why": "No majors listed; sorted by title"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Blue Origin",
+"found": "2026-12-30",
 "id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-aerospace-systems-engineering-internship----undergraduate_r71436",
 "key": [
 "blueorigin",
@@ -6413,6 +7288,35 @@
 "tab": "other",
 "title": "Summer 2027 Aerospace Systems Engineering Internship -  Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Internship----Undergraduate_R71436",
+"why": "No majors listed; sorted by title"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Blue Origin",
+"found": "2026-12-30",
+"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-aerospace-systems-engineering-intern---graduate_r71435",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "upper",
+"level_why": "",
+"location": [
+"Greater Seattle Area",
+"Space Coast, FL",
+"Denver, CO"
+],
+"majors": [],
+"posted": "2026-10-14",
+"quote": "",
+"ref": "/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Intern---Graduate_R71435",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Summer 2027 Aerospace Systems Engineering Intern - Graduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Intern---Graduate_R71435",
 "why": "No majors listed; sorted by title"
 },
 {
@@ -6583,6 +7487,100 @@
 "title": "Process Engineering Intern - Summer 2027",
 "url": "https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b",
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Blue Origin",
+"found": "2026-12-30",
+"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-structural---mechanical-systems-engineering-internship---graduate_r71445",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "upper",
+"level_why": "",
+"location": [
+"Greater Seattle Area",
+"Van Horn, TX",
+"Space Coast, FL",
+"Huntsville, AL",
+"Denver, CO",
+"Los Angeles, CA"
+],
+"majors": [],
+"posted": "2026-10-13",
+"quote": "",
+"ref": "/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Systems-Engineering-Internship---Graduate_R71445",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Summer 2027 Structural & Mechanical Systems Engineering Internship - Graduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Systems-Engineering-Internship---Graduate_R71445",
+"why": "No majors listed; sorted by title"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Blue Origin",
+"found": "2026-12-30",
+"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-structural---mechanical-engineering-internship---undergraduate_r71444",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "fresh",
+"level_why": "Completed at least one year of full-time coursework post high school graduation at the time of application (obtained sophomore standing).",
+"location": [
+"Greater Seattle Area",
+"Van Horn, TX",
+"Space Coast, FL",
+"Huntsville, AL",
+"Denver, CO",
+"Los Angeles, CA"
+],
+"majors": [],
+"posted": "2026-10-13",
+"quote": "",
+"ref": "/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Engineering-Internship---Undergraduate_R71444",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Summer 2027 Structural & Mechanical Engineering Internship - Undergraduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Engineering-Internship---Undergraduate_R71444",
+"why": "No majors listed; sorted by title"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Blue Origin",
+"found": "2026-12-30",
+"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-fluid-systems---propulsion-engineering-internship---undergraduate_r71441",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "fresh",
+"level_why": "Completed at least one year of full-time coursework post high school graduation at the time of application (obtained sophomore standing).",
+"location": [
+"Greater Seattle Area",
+"Space Coast, FL",
+"Huntsville, AL",
+"Denver, CO"
+],
+"majors": [],
+"posted": "2026-10-13",
+"quote": "",
+"ref": "/job/Greater-Seattle-Area/Summer-2027-Fluid-Systems---Propulsion-Engineering-Internship---Undergraduate_R71441",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Summer 2027 Fluid Systems & Propulsion Engineering Internship - Undergraduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Fluid-Systems---Propulsion-Engineering-Internship---Undergraduate_R71441",
+"why": "No majors listed; sorted by title"
 },
 {
 "checked": "2026-12-30",
@@ -6932,6 +7930,36 @@
 "title": "Intern - Digital Manufacturing Operations Engineer (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Manufacuring-Opetiations-Engineer--Summer-2027-_R041222",
 "why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Carpenter Technology",
+"found": "2026-12-30",
+"id": "workday|cartech|wd5|ctcexternal|/job/reading-pa/maintenance-intern---mechanical_26885",
+"key": [
+"cartech",
+"wd5",
+"CTCExternal"
+],
+"level": "any",
+"level_why": "Must be enrolled at an accredited university/college/trade school and be pursuing at least a two-year technical degree in Mechanical Maintenance or equivalent area and have completed the first year of",
+"location": [
+"Reading, PA"
+],
+"majors": [
+"Industrial",
+"Mechanical"
+],
+"posted": "2026-10-06",
+"quote": "The selected candidate will be onboarded as a maintenance trainee intern and will work with our current maintenance team and supervisors in an industrial maintenance discipline.",
+"ref": "/job/Reading-PA/Maintenance-Intern---Mechanical_26885",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Maintenance Intern - Mechanical",
+"url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Mechanical_26885",
+"why": "Mechanical work, and lists mechanical"
 },
 {
 "checked": "2026-12-30",
@@ -9233,6 +10261,35 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Blue Origin",
+"found": "2026-12-30",
+"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-education-programs-and-outreach-intern---undergraduate_r71515",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "upper",
+"level_why": "",
+"location": [
+"Greater Seattle Area"
+],
+"majors": [
+"Materials"
+],
+"posted": "2026-09-01",
+"quote": "Create resources for students and teachers: Contribute to the design and production of student-facing materials, digital resources, and take-home activities.",
+"ref": "/job/Greater-Seattle-Area/Summer-2027-Education-Programs-and-Outreach-Intern---Undergraduate_R71515",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "Summer 2027 Education Programs and Outreach Intern - Undergraduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Education-Programs-and-Outreach-Intern---Undergraduate_R71515",
+"why": "Lists materials, not mechanical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
 "id": "oracle|icfcjb.fa.ocs.oraclecloud.com|aerospace|120766",
@@ -9742,6 +10799,64 @@
 "title": "Mechanical Engineering Intern - Summer 2027 (U.S. Person Required)",
 "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119695",
 "why": "Mechanical work, and lists mechanical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Air Products",
+"found": "2026-12-30",
+"id": "workday|airproducts|wd5|ap0001|/job/allentown-pennsylvania/summer-intern-co-op-mechanical-engineering--2027-_jr-2026-21956",
+"key": [
+"airproducts",
+"wd5",
+"AP0001"
+],
+"level": "fresh",
+"level_why": "Generally, undergraduate students selected for the co-op program and internships have completed their freshman year.",
+"location": [
+"Allentown, Pennsylvania"
+],
+"majors": [
+"Mechanical"
+],
+"posted": "2026-08-27",
+"quote": "Currently pursuing a BS/MS Mechanical Engineering degree",
+"ref": "/job/Allentown-Pennsylvania/Summer-Intern-Co-op-Mechanical-Engineering--2027-_JR-2026-21956",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Summer Intern/Co-op-Mechanical Engineering (2027)",
+"url": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern-Co-op-Mechanical-Engineering--2027-_JR-2026-21956",
+"why": "Mechanical work, and lists mechanical"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
+"company": "Air Products",
+"found": "2026-12-30",
+"id": "workday|airproducts|wd5|ap0001|/job/allentown-pennsylvania/summer-co-op-intern---chemical-engineering--fy-2027-_jr-2026-21955",
+"key": [
+"airproducts",
+"wd5",
+"AP0001"
+],
+"level": "fresh",
+"level_why": "Generally, undergraduate students selected for the co-op program and internships have completed their freshman year.",
+"location": [
+"Allentown, Pennsylvania"
+],
+"majors": [
+"Chemical"
+],
+"posted": "2026-08-27",
+"quote": "Currently pursuing a BS/MS Chemical Engineering degree",
+"ref": "/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "SUMMER CO-OP/INTERN – Chemical Engineering (FY 2027)",
+"url": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955",
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-30",
@@ -10339,6 +11454,46 @@
 {
 "checked": "2026-12-30",
 "closed": null,
+"company": "Caterpillar",
+"found": "2026-12-30",
+"id": "workday|cat|wd5|caterpillarcareers|/job/decatur-illinois/xmlname-2027-summer-corporate-intern--manufacturing_r0000380454",
+"key": [
+"cat",
+"wd5",
+"CaterpillarCareers"
+],
+"level": "any",
+"level_why": "Must have 30 completed semester hours before the start of the internship.",
+"location": [
+"Decatur, Illinois",
+"Sanford, North Carolina",
+"Menominee, Michigan",
+"Schertz, Texas",
+"Brooklyn Park, Minnesota",
+"Franklin, Indiana",
+"Mapleton, Illinois",
+"Mossville, Illinois",
+"West Fargo, North Dakota",
+"Seguin, Texas"
+],
+"majors": [
+"Industrial",
+"Electrical",
+"Mechanical"
+],
+"posted": "2026-07-01",
+"quote": "Must be enrolled full-time in a 4-year university/college in one of the following degree programs:  Engineering, Engineering Management/Technology, Industrial Distribution/Technology, Automation Engineering Technology, M",
+"ref": "/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "2027 Summer Corporate Intern- Manufacturing",
+"url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454",
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-30",
+"closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
 "id": "greenhouse|andurilindustries|5153218007",
@@ -10437,5 +11592,5 @@
 "why": "Mechanical work, and lists mechanical"
 }
 ],
-"updated": "2026-12-30T12:35-05:00"
+"updated": "2026-12-30T12:48-05:00"
 }

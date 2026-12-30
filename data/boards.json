@@ -4,6 +4,7 @@
 "1password"
 ],
 "name": "1Password",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|1x": {
@@ -11,6 +12,7 @@
 "1x"
 ],
 "name": "1X",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|282fac21-5bf2-4821-b2e2-c3b80daa375d": {
@@ -25,6 +27,7 @@
 "42dot"
 ],
 "name": "42dot",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|abridge": {
@@ -32,6 +35,7 @@
 "abridge"
 ],
 "name": "Abridge",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|absci": {
@@ -39,6 +43,7 @@
 "absci"
 ],
 "name": "Absci",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|abundant": {
@@ -46,6 +51,7 @@
 "abundant"
 ],
 "name": "Abundant",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|adaption": {
@@ -53,6 +59,7 @@
 "adaption"
 ],
 "name": "Adaption Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|adaptivesecurity": {
@@ -60,6 +67,7 @@
 "adaptivesecurity"
 ],
 "name": "Adaptive Security",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|aevius": {
@@ -67,6 +75,7 @@
 "aevius"
 ],
 "name": "Aevius Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|afterquery": {
@@ -74,6 +83,7 @@
 "AfterQuery"
 ],
 "name": "AfterQuery",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|agzen": {
@@ -81,6 +91,7 @@
 "agzen"
 ],
 "name": "AgZen",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ai-bio": {
@@ -95,6 +106,7 @@
 "airspace-intelligence.com"
 ],
 "name": "Air Space Intelligence",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|allen-control-systems": {
@@ -102,6 +114,7 @@
 "allen-control-systems"
 ],
 "name": "Allen Control Systems",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|alljoined": {
@@ -109,6 +122,7 @@
 "alljoined"
 ],
 "name": "Alljoined",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|allpurpose": {
@@ -116,6 +130,7 @@
 "allpurpose"
 ],
 "name": "All Purpose",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|alterra-labs": {
@@ -123,6 +138,7 @@
 "alterra-labs"
 ],
 "name": "Alterra Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|altis": {
@@ -130,6 +146,7 @@
 "altis"
 ],
 "name": "Altis",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ambrook": {
@@ -137,6 +154,7 @@
 "ambrook"
 ],
 "name": "Ambrook",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|american-housing": {
@@ -144,6 +162,7 @@
 "american-housing"
 ],
 "name": "The American Housing Corporation",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ami": {
@@ -151,6 +170,7 @@
 "ami"
 ],
 "name": "AMI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|amplify": {
@@ -158,6 +178,7 @@
 "amplify"
 ],
 "name": "Amplify",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|angi": {
@@ -165,6 +186,7 @@
 "angi"
 ],
 "name": "Angi",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|antares": {
@@ -172,6 +194,7 @@
 "Antares"
 ],
 "name": "Antares Nuclear",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|anterior": {
@@ -179,6 +202,7 @@
 "anterior"
 ],
 "name": "Anterior",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|anthelioncap": {
@@ -186,6 +210,7 @@
 "anthelioncap"
 ],
 "name": "Anthelion Capital",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|apex-technology-inc": {
@@ -193,6 +218,7 @@
 "apex-technology-inc"
 ],
 "name": "Apex",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|applied": {
@@ -200,6 +226,7 @@
 "applied"
 ],
 "name": "Applied Intuition",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|aptura": {
@@ -207,6 +234,7 @@
 "aptura"
 ],
 "name": "Aptura",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|architect": {
@@ -214,6 +242,7 @@
 "architect"
 ],
 "name": "Architect Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ariesglobal": {
@@ -221,6 +250,7 @@
 "ariesglobal"
 ],
 "name": "Aries Global",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|armadin": {
@@ -228,6 +258,7 @@
 "armadin"
 ],
 "name": "Armadin",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|assorthealth": {
@@ -235,6 +266,7 @@
 "assorthealth"
 ],
 "name": "Assort Health",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|astera": {
@@ -242,6 +274,7 @@
 "astera"
 ],
 "name": "Astera",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|astro-mechanica": {
@@ -249,6 +282,7 @@
 "astro-mechanica"
 ],
 "name": "Astro Mechanica",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|astronomer": {
@@ -256,6 +290,7 @@
 "astronomer"
 ],
 "name": "Astronomer",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|atalanta": {
@@ -263,6 +298,7 @@
 "atalanta"
 ],
 "name": "Atalanta",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|aurora-operations-inc": {
@@ -270,6 +306,7 @@
 "aurora-operations-inc"
 ],
 "name": "Aurora Innovation",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|austinsensing": {
@@ -277,6 +314,7 @@
 "austinsensing"
 ],
 "name": "Austin Sensing Company",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|axiommath": {
@@ -284,6 +322,7 @@
 "axiommath"
 ],
 "name": "Axiom Math",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|barnes": {
@@ -291,6 +330,7 @@
 "barnes"
 ],
 "name": "Barnes & Thornburg",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|base-power": {
@@ -298,6 +338,7 @@
 "base-power"
 ],
 "name": "Base Power",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|basecamp-research": {
@@ -305,6 +346,7 @@
 "basecamp-research"
 ],
 "name": "Basecamp Research",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|baseten": {
@@ -312,6 +354,7 @@
 "baseten"
 ],
 "name": "Baseten",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|basis-research": {
@@ -319,6 +362,7 @@
 "basis-research"
 ],
 "name": "Basis Research Institute",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|bayesianhealth": {
@@ -326,6 +370,7 @@
 "bayesianhealth"
 ],
 "name": "Bayesian Health",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|beaconsoftware": {
@@ -340,6 +385,7 @@
 "bedrock-robotics"
 ],
 "name": "Bedrock Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|beli": {
@@ -347,6 +393,7 @@
 "beli"
 ],
 "name": "Beli",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|benchling": {
@@ -354,6 +401,7 @@
 "benchling"
 ],
 "name": "Benchling",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|bild-ai": {
@@ -361,6 +409,7 @@
 "bild-ai"
 ],
 "name": "Bild AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|binance.us": {
@@ -368,6 +417,7 @@
 "binance.us"
 ],
 "name": "Binance",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|blackbird-labs-inc": {
@@ -375,6 +425,7 @@
 "blackbird-labs-inc"
 ],
 "name": "Blackbird Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|blacksmith": {
@@ -382,6 +433,7 @@
 "Blacksmith"
 ],
 "name": "Blacksmith",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|bland": {
@@ -389,6 +441,7 @@
 "bland"
 ],
 "name": "Bland AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|blockhouse": {
@@ -396,6 +449,7 @@
 "blockhouse"
 ],
 "name": "Blockhouse",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|bloxd": {
@@ -403,6 +457,7 @@
 "bloxd"
 ],
 "name": "Bloxd",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|blp-digital": {
@@ -410,6 +465,7 @@
 "blp-digital"
 ],
 "name": "blp",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|bobyard": {
@@ -417,6 +473,7 @@
 "bobyard"
 ],
 "name": "Bobyard",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|bracket-bot": {
@@ -424,6 +481,7 @@
 "bracket-bot"
 ],
 "name": "Bracket Bot",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|brainco": {
@@ -431,6 +489,7 @@
 "brainco"
 ],
 "name": "Brain Co.",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|bree": {
@@ -438,6 +497,7 @@
 "bree"
 ],
 "name": "Bree",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|bridgeneurotech": {
@@ -445,6 +505,7 @@
 "bridgeneurotech"
 ],
 "name": "Bridge Neurotech",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|brightstar-ai": {
@@ -459,6 +520,7 @@
 "build-ai"
 ],
 "name": "Build AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|category-labs": {
@@ -466,6 +528,7 @@
 "category-labs"
 ],
 "name": "Category Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|centerfield": {
@@ -473,6 +536,7 @@
 "centerfield"
 ],
 "name": "Centerfield",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cerebras": {
@@ -480,6 +544,7 @@
 "cerebras"
 ],
 "name": "Cerebras",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|certa": {
@@ -487,6 +552,7 @@
 "certa"
 ],
 "name": "Certa",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|chainlink-labs": {
@@ -501,6 +567,7 @@
 "chartahealth"
 ],
 "name": "Charta Health",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cheiron": {
@@ -508,6 +575,7 @@
 "cheiron"
 ],
 "name": "Cheiron",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|circleback": {
@@ -515,6 +583,7 @@
 "circleback"
 ],
 "name": "Circleback",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|clasp": {
@@ -522,6 +591,7 @@
 "clasp"
 ],
 "name": "Clasp",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|claylabs": {
@@ -529,6 +599,7 @@
 "claylabs"
 ],
 "name": "Clay",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|clera": {
@@ -536,6 +607,7 @@
 "clera"
 ],
 "name": "Clera",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|clickhouse": {
@@ -543,6 +615,7 @@
 "clickhouse"
 ],
 "name": "ClickHouse",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cobot": {
@@ -550,6 +623,7 @@
 "cobot"
 ],
 "name": "Collaborative Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cocodelivery": {
@@ -557,6 +631,7 @@
 "cocodelivery"
 ],
 "name": "Coco Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|code-metal": {
@@ -564,6 +639,7 @@
 "code-metal"
 ],
 "name": "Code Metal",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|coderabbit": {
@@ -571,6 +647,7 @@
 "coderabbit"
 ],
 "name": "CodeRabbit",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cohere": {
@@ -578,6 +655,7 @@
 "cohere"
 ],
 "name": "Cohere",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|collinear-ai": {
@@ -585,6 +663,7 @@
 "collinear-ai"
 ],
 "name": "Collinear AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|commure": {
@@ -592,6 +671,7 @@
 "Commure"
 ],
 "name": "Commure",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|compa": {
@@ -599,6 +679,7 @@
 "compa"
 ],
 "name": "Compa",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|composio": {
@@ -606,6 +687,7 @@
 "composio"
 ],
 "name": "Composio",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|concept": {
@@ -613,6 +695,7 @@
 "concept"
 ],
 "name": "Concept",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|conductorai": {
@@ -620,6 +703,7 @@
 "conductorai"
 ],
 "name": "ConductorAI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|constellationspace": {
@@ -627,6 +711,7 @@
 "constellationspace"
 ],
 "name": "Constellation Space",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|contoro": {
@@ -634,6 +719,7 @@
 "contoro"
 ],
 "name": "Contoro",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|conveo": {
@@ -641,6 +727,7 @@
 "conveo"
 ],
 "name": "Conveo.ai",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|coram-ai": {
@@ -648,6 +735,7 @@
 "coram-ai"
 ],
 "name": "Coram AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cowboyspace": {
@@ -655,6 +743,7 @@
 "cowboyspace"
 ],
 "name": "Cowboy Space",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|crosby": {
@@ -662,6 +751,7 @@
 "crosby"
 ],
 "name": "Crosby",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|crusoe": {
@@ -669,6 +759,7 @@
 "crusoe"
 ],
 "name": "Crusoe",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ctgt": {
@@ -676,6 +767,7 @@
 "ctgt"
 ],
 "name": "CTGT",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cuspai": {
@@ -683,6 +775,7 @@
 "cuspai"
 ],
 "name": "CuspAI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cypherpunk": {
@@ -690,6 +783,7 @@
 "cypherpunk"
 ],
 "name": "Cypherpunk",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|cyvl": {
@@ -697,6 +791,7 @@
 "cyvl"
 ],
 "name": "Cyvl",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|d-matrix": {
@@ -704,6 +799,7 @@
 "d-Matrix"
 ],
 "name": "d-Matrix",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|dailypay": {
@@ -711,6 +807,7 @@
 "dailypay"
 ],
 "name": "DailyPay",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|dandy": {
@@ -718,6 +815,7 @@
 "dandy"
 ],
 "name": "Dandy",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|datologyai": {
@@ -725,6 +823,7 @@
 "DatologyAI"
 ],
 "name": "DatologyAI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|decagon": {
@@ -732,6 +831,7 @@
 "decagon"
 ],
 "name": "Decagon",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|dedalus-labs": {
@@ -739,6 +839,7 @@
 "dedalus-labs"
 ],
 "name": "Dedalus Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|deepgram": {
@@ -746,6 +847,7 @@
 "deepgram"
 ],
 "name": "Deepgram",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|deft-ai": {
@@ -753,6 +855,7 @@
 "deft-ai"
 ],
 "name": "Deft AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|designrulesco": {
@@ -760,6 +863,7 @@
 "designrulesco"
 ],
 "name": "The Design Rules Company",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|dexmate": {
@@ -767,6 +871,7 @@
 "dexmate"
 ],
 "name": "Dexmate",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ditto": {
@@ -774,6 +879,7 @@
 "ditto"
 ],
 "name": "Ditto",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|dmodel": {
@@ -781,6 +887,7 @@
 "dmodel"
 ],
 "name": "dmodel",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|drivewealth": {
@@ -788,6 +895,7 @@
 "drivewealth"
 ],
 "name": "DriveWealth",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|droyd": {
@@ -795,6 +903,7 @@
 "droyd"
 ],
 "name": "Droyd Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|dryft": {
@@ -802,6 +911,7 @@
 "dryft"
 ],
 "name": "Dryft",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|egra": {
@@ -816,6 +926,7 @@
 "eightsleep"
 ],
 "name": "Eight Sleep",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ema": {
@@ -823,6 +934,7 @@
 "ema"
 ],
 "name": "Ema",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|engramme": {
@@ -830,6 +942,7 @@
 "engramme"
 ],
 "name": "Engramme",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|envoy": {
@@ -837,6 +950,7 @@
 "envoy"
 ],
 "name": "Envoy",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|epianeuro": {
@@ -844,6 +958,7 @@
 "epianeuro"
 ],
 "name": "Epia Neuro",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|eragon": {
@@ -851,6 +966,7 @@
 "eragon"
 ],
 "name": "Eragon",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|espa": {
@@ -858,6 +974,7 @@
 "espa"
 ],
 "name": "Espa AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|etched": {
@@ -865,6 +982,7 @@
 "Etched"
 ],
 "name": "Etched",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|exa": {
@@ -872,6 +990,7 @@
 "exa"
 ],
 "name": "Exa",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|exegy": {
@@ -879,6 +998,7 @@
 "exegy"
 ],
 "name": "Exegy",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|exponential": {
@@ -886,6 +1006,7 @@
 "exponential"
 ],
 "name": "Exponential Security Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|f40d14d9-07f4-403d-802b-37453deccf0a": {
@@ -893,6 +1014,7 @@
 "f40d14d9-07f4-403d-802b-37453deccf0a"
 ],
 "name": "Klaviyo",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|f7d8749a-72d6-407c-bf98-292ea630c73a": {
@@ -907,6 +1029,7 @@
 "fab2"
 ],
 "name": "Fab2",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|fable": {
@@ -914,6 +1037,7 @@
 "fable"
 ],
 "name": "Fable",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|faculty": {
@@ -921,6 +1045,7 @@
 "faculty"
 ],
 "name": "Faculty AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|faculty-fellowship": {
@@ -928,6 +1053,7 @@
 "faculty-fellowship"
 ],
 "name": "Faculte",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|fanvue.com": {
@@ -935,6 +1061,7 @@
 "fanvue.com"
 ],
 "name": "Fanvue",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|firetiger": {
@@ -949,6 +1076,7 @@
 "first-resonance"
 ],
 "name": "First Resonance",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|flagright.com": {
@@ -956,6 +1084,7 @@
 "flagright.com"
 ],
 "name": "Flagright",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|flint": {
@@ -963,6 +1092,7 @@
 "flint"
 ],
 "name": "Flint",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|fluency": {
@@ -970,6 +1100,7 @@
 "fluency"
 ],
 "name": "Fluency",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|formulary": {
@@ -977,6 +1108,7 @@
 "formulary"
 ],
 "name": "Formulary Financial",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|forus": {
@@ -984,6 +1116,7 @@
 "forus"
 ],
 "name": "Forus",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|frontier-health": {
@@ -991,6 +1124,7 @@
 "frontier-health"
 ],
 "name": "Frontier Health",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|fsh": {
@@ -998,6 +1132,7 @@
 "FSH"
 ],
 "name": "FSH Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|g2": {
@@ -1005,6 +1140,7 @@
 "G2"
 ],
 "name": "G2",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|gearset": {
@@ -1012,6 +1148,7 @@
 "gearset"
 ],
 "name": "Gearset",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|gecko-robotics": {
@@ -1019,6 +1156,7 @@
 "gecko-robotics"
 ],
 "name": "Gecko Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|gen-digital": {
@@ -1026,6 +1164,7 @@
 "gen-digital"
 ],
 "name": "Gen Digital",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|generalintuition-medal": {
@@ -1033,6 +1172,7 @@
 "generalintuition-medal"
 ],
 "name": "General Intuition &amp; Medal",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|generalmagic": {
@@ -1040,6 +1180,7 @@
 "generalmagic"
 ],
 "name": "General Magic",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|genesis-molecular-ai": {
@@ -1047,6 +1188,7 @@
 "genesis-molecular-ai"
 ],
 "name": "Genesis Molecular AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|geniusai": {
@@ -1054,6 +1196,7 @@
 "geniusai"
 ],
 "name": "Genius AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|genmd": {
@@ -1061,6 +1204,7 @@
 "genmd"
 ],
 "name": "GenMD",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|georgian": {
@@ -1068,6 +1212,7 @@
 "georgian"
 ],
 "name": "Georgian Partners Growth",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|goaly": {
@@ -1075,6 +1220,7 @@
 "goaly"
 ],
 "name": "Goaly",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|goodlord": {
@@ -1082,6 +1228,7 @@
 "goodlord"
 ],
 "name": "Goodlord",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|govsignals": {
@@ -1089,6 +1236,7 @@
 "GovSignals"
 ],
 "name": "GovSignals",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|graymatter-robotics": {
@@ -1096,6 +1244,7 @@
 "graymatter-robotics"
 ],
 "name": "GrayMatter Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|greatquestion": {
@@ -1103,6 +1252,7 @@
 "greatquestion"
 ],
 "name": "Great Question",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|gritt": {
@@ -1110,6 +1260,7 @@
 "gritt"
 ],
 "name": "Gritt Robotics Inc",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|grow-therapy": {
@@ -1117,6 +1268,7 @@
 "grow-therapy"
 ],
 "name": "Grow Therapy",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|gumloop": {
@@ -1124,6 +1276,7 @@
 "Gumloop"
 ],
 "name": "Gumloop",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|h3x-technologies": {
@@ -1131,6 +1284,7 @@
 "h3x-technologies"
 ],
 "name": "H3X Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hadrian-automation": {
@@ -1138,6 +1292,7 @@
 "hadrian-automation"
 ],
 "name": "Hadrian",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|handshake": {
@@ -1145,6 +1300,7 @@
 "handshake"
 ],
 "name": "Handshake",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|happyrobot.ai": {
@@ -1152,6 +1308,7 @@
 "happyrobot.ai"
 ],
 "name": "Happyrobot",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|harvey": {
@@ -1159,6 +1316,7 @@
 "harvey"
 ],
 "name": "Harvey",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hcompany": {
@@ -1166,6 +1324,7 @@
 "hcompany"
 ],
 "name": "HCompany",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|helion": {
@@ -1173,6 +1332,7 @@
 "helion"
 ],
 "name": "Helion Energy",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|heliux": {
@@ -1180,6 +1340,7 @@
 "heliux"
 ],
 "name": "Heliux",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|heron-power": {
@@ -1187,6 +1348,7 @@
 "heron-power"
 ],
 "name": "Heron Power",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hex": {
@@ -1194,6 +1356,7 @@
 "hex"
 ],
 "name": "Hex Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hippocratic%20ai": {
@@ -1201,6 +1364,7 @@
 "Hippocratic%20AI"
 ],
 "name": "Hippocratic AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hiverge": {
@@ -1208,6 +1372,7 @@
 "hiverge"
 ],
 "name": "Hiverge",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hiya": {
@@ -1215,6 +1380,7 @@
 "hiya"
 ],
 "name": "Hiya",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|homebase": {
@@ -1222,6 +1388,7 @@
 "homebase"
 ],
 "name": "Homebase",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|horizon3ai": {
@@ -1229,6 +1396,7 @@
 "horizon3ai"
 ],
 "name": "Horizon3.ai",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hoyoverse": {
@@ -1236,6 +1404,7 @@
 "hoyoverse"
 ],
 "name": "HoYoverse",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hubs.is": {
@@ -1243,6 +1412,7 @@
 "hubs.is"
 ],
 "name": "Hubs.is",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hud": {
@@ -1250,6 +1420,7 @@
 "hud"
 ],
 "name": "HUD",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hudson-pacific-properties": {
@@ -1257,6 +1428,7 @@
 "hudson-pacific-properties"
 ],
 "name": "Hudson Pacific Properties",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|human-computer-lab": {
@@ -1264,6 +1436,7 @@
 "human-computer-lab"
 ],
 "name": "Human Computer Lab",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|humanoid": {
@@ -1271,6 +1444,7 @@
 "humanoid"
 ],
 "name": "Humanoid",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hypercubic": {
@@ -1278,6 +1452,7 @@
 "hypercubic"
 ],
 "name": "Hypercubic",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|hyphenate": {
@@ -1285,6 +1460,7 @@
 "hyphenate"
 ],
 "name": "Hyphenate",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ibotta": {
@@ -1292,6 +1468,7 @@
 "ibotta"
 ],
 "name": "ibotta",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|illumio": {
@@ -1299,6 +1476,7 @@
 "illumio"
 ],
 "name": "Illumio",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|incident": {
@@ -1306,6 +1484,7 @@
 "incident"
 ],
 "name": "incident.io",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|inferact": {
@@ -1313,6 +1492,7 @@
 "inferact"
 ],
 "name": "Inferact",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|inherent": {
@@ -1320,6 +1500,7 @@
 "inherent"
 ],
 "name": "Inherent",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|inspiration-commerce-group": {
@@ -1334,6 +1515,7 @@
 "instil"
 ],
 "name": "Instil Software Ltd",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|integrate": {
@@ -1341,6 +1523,7 @@
 "integrate"
 ],
 "name": "Integrate",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|interplay": {
@@ -1348,6 +1531,7 @@
 "interplay"
 ],
 "name": "Interplay",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ixianrobotics": {
@@ -1355,6 +1539,7 @@
 "ixianrobotics"
 ],
 "name": "Ixian Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|junior": {
@@ -1362,6 +1547,7 @@
 "junior"
 ],
 "name": "Junior AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|k-id": {
@@ -1369,6 +1555,7 @@
 "k-id"
 ],
 "name": "k-ID",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|kastle": {
@@ -1376,6 +1563,7 @@
 "kastle"
 ],
 "name": "Kastle AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|keyrock": {
@@ -1383,6 +1571,7 @@
 "keyrock"
 ],
 "name": "Keyrock",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|kineticsystems": {
@@ -1390,6 +1579,7 @@
 "kineticsystems"
 ],
 "name": "Kinetic Systems",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|kira": {
@@ -1397,6 +1587,7 @@
 "kira"
 ],
 "name": "Kira Learning",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|kirin": {
@@ -1404,6 +1595,7 @@
 "kirin"
 ],
 "name": "Kirin",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|kognitos": {
@@ -1411,6 +1603,7 @@
 "Kognitos"
 ],
 "name": "Kognitos",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|kong": {
@@ -1418,6 +1611,7 @@
 "kong"
 ],
 "name": "Kong",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|kos.ai": {
@@ -1425,6 +1619,7 @@
 "kos.ai"
 ],
 "name": "kos.ai",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|lambda": {
@@ -1432,6 +1627,7 @@
 "lambda"
 ],
 "name": "Lambda",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|laminar-jobs": {
@@ -1439,6 +1635,7 @@
 "laminar-jobs"
 ],
 "name": "Laminar",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|leantechniques": {
@@ -1446,6 +1643,7 @@
 "leantechniques"
 ],
 "name": "Lean TECHniques",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|lendable": {
@@ -1460,6 +1658,7 @@
 "light-inc"
 ],
 "name": "Light",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|linkup": {
@@ -1467,6 +1666,7 @@
 "linkup"
 ],
 "name": "Linkup",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|linqapp": {
@@ -1474,6 +1674,7 @@
 "linqapp"
 ],
 "name": "LINQ",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|logiqal": {
@@ -1481,6 +1682,7 @@
 "logiqal"
 ],
 "name": "Logiqal",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|lunon": {
@@ -1488,6 +1690,7 @@
 "Lunon"
 ],
 "name": "Lunon",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|mach": {
@@ -1502,6 +1705,7 @@
 "mach9"
 ],
 "name": "Mach9",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|machinacognita": {
@@ -1509,6 +1713,7 @@
 "machinacognita"
 ],
 "name": "Machina Cognita Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|makermaker.ai": {
@@ -1516,6 +1721,7 @@
 "makermaker.ai"
 ],
 "name": "MakerMaker",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|maticrobots": {
@@ -1523,6 +1729,7 @@
 "MaticRobots"
 ],
 "name": "Matic",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|matterworks": {
@@ -1530,6 +1737,7 @@
 "matterworks"
 ],
 "name": "Matterworks",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|maxima": {
@@ -1537,6 +1745,7 @@
 "maxima"
 ],
 "name": "Maxima",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|maximor": {
@@ -1551,6 +1760,7 @@
 "maxinsights"
 ],
 "name": "Maxinsights",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|megazone": {
@@ -1558,6 +1768,7 @@
 "megazone"
 ],
 "name": "MegazoneCloud",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|melius": {
@@ -1565,6 +1776,7 @@
 "melius"
 ],
 "name": "Melius",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|melotech": {
@@ -1572,6 +1784,7 @@
 "melotech"
 ],
 "name": "Melotech",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|mercor": {
@@ -1579,6 +1792,7 @@
 "mercor"
 ],
 "name": "Mercor",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|meshy": {
@@ -1586,6 +1800,7 @@
 "meshy"
 ],
 "name": "Meshy",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|metalenz": {
@@ -1593,6 +1808,7 @@
 "metalenz"
 ],
 "name": "Metalenz",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|metamorphic": {
@@ -1600,6 +1816,7 @@
 "metamorphic"
 ],
 "name": "Metamorphic",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|meter": {
@@ -1607,6 +1824,7 @@
 "meter"
 ],
 "name": "Meter",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|mindrobotics": {
@@ -1614,6 +1832,7 @@
 "mindrobotics"
 ],
 "name": "Mind Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|mistral.ai": {
@@ -1621,6 +1840,7 @@
 "mistral.ai"
 ],
 "name": "Mistral AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|modal": {
@@ -1628,6 +1848,7 @@
 "modal"
 ],
 "name": "Modal",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|monogram": {
@@ -1635,6 +1856,7 @@
 "monogram"
 ],
 "name": "Monogram",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|mossrobotics": {
@@ -1642,6 +1864,7 @@
 "mossrobotics"
 ],
 "name": "Moss",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|mtesting.ai": {
@@ -1656,6 +1879,7 @@
 "mubit"
 ],
 "name": "Mubit",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nash": {
@@ -1663,6 +1887,7 @@
 "Nash"
 ],
 "name": "Nash",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nationgraph": {
@@ -1670,6 +1895,7 @@
 "nationgraph"
 ],
 "name": "NationGraph",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|navi": {
@@ -1677,6 +1903,7 @@
 "navi"
 ],
 "name": "Navi AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|neocognition": {
@@ -1684,6 +1911,7 @@
 "neocognition"
 ],
 "name": "NeoCognition",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|netic": {
@@ -1691,6 +1919,7 @@
 "netic"
 ],
 "name": "Cybernetic Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nexttoken": {
@@ -1698,6 +1927,7 @@
 "nexttoken"
 ],
 "name": "NextToken",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nexus-cognitive": {
@@ -1705,6 +1935,7 @@
 "nexus-cognitive"
 ],
 "name": "Nexus Cognitive Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|niantic-spatial": {
@@ -1712,6 +1943,7 @@
 "niantic-spatial"
 ],
 "name": "Niantic Spatial",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|niural": {
@@ -1719,6 +1951,7 @@
 "niural"
 ],
 "name": "Niural",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nooks": {
@@ -1726,6 +1959,7 @@
 "nooks"
 ],
 "name": "Nooks",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|normalcomputing": {
@@ -1733,6 +1967,7 @@
 "normalcomputing"
 ],
 "name": "Normal Computing",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|northwoodspace": {
@@ -1740,6 +1975,7 @@
 "NorthwoodSpace"
 ],
 "name": "Northwood Space",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nory-co": {
@@ -1747,6 +1983,7 @@
 "nory-co"
 ],
 "name": "NORY",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|notion": {
@@ -1754,6 +1991,7 @@
 "notion"
 ],
 "name": "Notion",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nowadays": {
@@ -1761,6 +1999,7 @@
 "nowadays"
 ],
 "name": "Nowadays",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nox-metals": {
@@ -1768,6 +2007,7 @@
 "nox-metals"
 ],
 "name": "NOX METALS",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|npx": {
@@ -1775,6 +2015,7 @@
 "NPX"
 ],
 "name": "Nuclear Promise X",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ntt-data-aivista": {
@@ -1782,6 +2023,7 @@
 "ntt-data-aivista"
 ],
 "name": "NTT DATA AIVista",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|nubank": {
@@ -1789,6 +2031,7 @@
 "nubank"
 ],
 "name": "Nubank",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|oceanus": {
@@ -1796,6 +2039,7 @@
 "oceanus"
 ],
 "name": "Oceanus Marine Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|odin-dynamics": {
@@ -1810,6 +2054,7 @@
 "odys-aviation"
 ],
 "name": "Odys Aviation",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|odysseyml": {
@@ -1817,6 +2062,7 @@
 "odysseyml"
 ],
 "name": "Odyssey",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|old-mission-capital": {
@@ -1824,6 +2070,7 @@
 "old-mission-capital"
 ],
 "name": "Old Mission",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|oligo": {
@@ -1838,6 +2085,7 @@
 "olix"
 ],
 "name": "OLIX",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|oneapp": {
@@ -1845,6 +2093,7 @@
 "oneapp"
 ],
 "name": "ONE Finance",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|onepot": {
@@ -1852,6 +2101,7 @@
 "onepot"
 ],
 "name": "onepot",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|onerobot": {
@@ -1859,6 +2109,7 @@
 "onerobot"
 ],
 "name": "One Robot",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ontic": {
@@ -1866,6 +2117,7 @@
 "Ontic"
 ],
 "name": "Ontic",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|openart": {
@@ -1873,6 +2125,7 @@
 "openart"
 ],
 "name": "OpenArt AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|opengov": {
@@ -1880,6 +2133,7 @@
 "opengov"
 ],
 "name": "OpenGov",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|openmind": {
@@ -1887,6 +2141,7 @@
 "openmind"
 ],
 "name": "OpenMind",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|opusclip": {
@@ -1894,6 +2149,7 @@
 "opusclip"
 ],
 "name": "OpusClip",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|orbitalindustries": {
@@ -1901,6 +2157,7 @@
 "orbitalindustries"
 ],
 "name": "Orbital Industries",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|outmarket": {
@@ -1908,6 +2165,7 @@
 "outmarket"
 ],
 "name": "Outmarket AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|outpostnow": {
@@ -1915,6 +2173,7 @@
 "outpostnow"
 ],
 "name": "Outpost Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|output": {
@@ -1922,6 +2181,7 @@
 "output"
 ],
 "name": "Output Biosciences",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|overviewenergy": {
@@ -1929,6 +2189,7 @@
 "overviewenergy"
 ],
 "name": "Overview Energy",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|pangramlabs": {
@@ -1936,6 +2197,7 @@
 "pangramlabs"
 ],
 "name": "Pangram Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|parabola-io": {
@@ -1950,6 +2212,7 @@
 "parspec"
 ],
 "name": "Parspec",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|patreon": {
@@ -1957,6 +2220,7 @@
 "patreon"
 ],
 "name": "Patreon",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|pebl": {
@@ -1964,6 +2228,7 @@
 "pebl"
 ],
 "name": "Pebl",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|perchwell": {
@@ -1971,6 +2236,7 @@
 "Perchwell"
 ],
 "name": "Perchwell",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|periodic-labs": {
@@ -1978,6 +2244,7 @@
 "periodic-labs"
 ],
 "name": "Periodic Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|persona": {
@@ -1985,6 +2252,7 @@
 "persona"
 ],
 "name": "Persona",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|persona.ai": {
@@ -1992,6 +2260,7 @@
 "persona.ai"
 ],
 "name": "Persona AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|phil": {
@@ -1999,6 +2268,7 @@
 "phil"
 ],
 "name": "Phil",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|philolabs": {
@@ -2006,6 +2276,7 @@
 "philolabs"
 ],
 "name": "Philo Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|phlair": {
@@ -2013,6 +2284,7 @@
 "phlair"
 ],
 "name": "Phlair",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|phoebe-work": {
@@ -2020,6 +2292,7 @@
 "phoebe-work"
 ],
 "name": "Phoebe",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|phonely": {
@@ -2027,6 +2300,7 @@
 "phonely"
 ],
 "name": "Phonely",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|phonic": {
@@ -2034,6 +2308,7 @@
 "phonic"
 ],
 "name": "Phonic",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|physicalintelligence": {
@@ -2041,6 +2316,7 @@
 "physicalintelligence"
 ],
 "name": "Physical Intelligence",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|pika": {
@@ -2048,6 +2324,7 @@
 "pika"
 ],
 "name": "Pika",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|pivotrobotics": {
@@ -2055,6 +2332,7 @@
 "pivotrobotics"
 ],
 "name": "Pivot Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|plot": {
@@ -2062,6 +2340,7 @@
 "plot"
 ],
 "name": "Plot Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|pluralis-research": {
@@ -2069,6 +2348,7 @@
 "pluralis-research"
 ],
 "name": "Pluralis Research",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|podium-automation": {
@@ -2076,6 +2356,7 @@
 "podium-automation"
 ],
 "name": "Podium Automation",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|polymath": {
@@ -2083,6 +2364,7 @@
 "polymath"
 ],
 "name": "Polymath",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|powertown": {
@@ -2090,6 +2372,7 @@
 "powertown"
 ],
 "name": "Powertown",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|pramaana-labs": {
@@ -2097,6 +2380,7 @@
 "pramaana-labs"
 ],
 "name": "Pramaana Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|preference-model": {
@@ -2104,6 +2388,7 @@
 "Preference-Model"
 ],
 "name": "Preference Model",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|pressw": {
@@ -2111,6 +2396,7 @@
 "pressw"
 ],
 "name": "PressW",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|primer": {
@@ -2118,6 +2404,7 @@
 "primer"
 ],
 "name": "Primer",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|primordiant": {
@@ -2125,6 +2412,7 @@
 "primordiant"
 ],
 "name": "Primordiant",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|pylon-labs": {
@@ -2132,6 +2420,7 @@
 "pylon-labs"
 ],
 "name": "Pylon",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|quadric": {
@@ -2139,6 +2428,7 @@
 "quadric"
 ],
 "name": "Quadric",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|quadrillion-labs": {
@@ -2146,6 +2436,7 @@
 "quadrillion-labs"
 ],
 "name": "Quadrillion",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|qualified-health-pbc": {
@@ -2153,6 +2444,7 @@
 "qualified-health-pbc"
 ],
 "name": "Qualified Health",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|qumulo": {
@@ -2160,6 +2452,7 @@
 "qumulo"
 ],
 "name": "Qumulo",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ramielcapital": {
@@ -2167,6 +2460,7 @@
 "ramielcapital"
 ],
 "name": "Ramiel Capital",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|ramp": {
@@ -2174,6 +2468,7 @@
 "ramp"
 ],
 "name": "Ramp",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|range": {
@@ -2181,6 +2476,7 @@
 "range"
 ],
 "name": "Range",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|rapdev": {
@@ -2188,6 +2484,7 @@
 "rapdev"
 ],
 "name": "RapDev",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|realmalliance": {
@@ -2195,6 +2492,7 @@
 "realmalliance"
 ],
 "name": "Realm",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|red-gate": {
@@ -2202,6 +2500,7 @@
 "red-gate"
 ],
 "name": "Redgate",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|redwoodresearch": {
@@ -2209,6 +2508,7 @@
 "redwoodresearch"
 ],
 "name": "Redwood Research",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|reflect-orbital": {
@@ -2216,6 +2516,7 @@
 "reflect-orbital"
 ],
 "name": "Reflect Orbital",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|regent": {
@@ -2223,6 +2524,7 @@
 "regent"
 ],
 "name": "REGENT",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|relayfi": {
@@ -2230,6 +2532,7 @@
 "relayfi"
 ],
 "name": "Relay Financial",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|reliable-robotics": {
@@ -2237,6 +2540,7 @@
 "reliable-robotics"
 ],
 "name": "Reliable Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|relling": {
@@ -2244,6 +2548,7 @@
 "relling"
 ],
 "name": "Relling",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|remanence": {
@@ -2251,6 +2556,7 @@
 "remanence"
 ],
 "name": "Remanence",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|remarcable-inc": {
@@ -2258,6 +2564,7 @@
 "remarcable-inc"
 ],
 "name": "Remarcable",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|replit": {
@@ -2265,6 +2572,7 @@
 "replit"
 ],
 "name": "Replit",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|rescale": {
@@ -2272,6 +2580,7 @@
 "rescale"
 ],
 "name": "Rescale",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|retell-ai": {
@@ -2279,6 +2588,7 @@
 "retell-ai"
 ],
 "name": "Retell AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|revel": {
@@ -2286,6 +2596,7 @@
 "revel"
 ],
 "name": "Revel",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|reviserobotics": {
@@ -2293,6 +2604,7 @@
 "reviserobotics"
 ],
 "name": "Revise Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|rho": {
@@ -2300,6 +2612,7 @@
 "rho"
 ],
 "name": "Rho",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|rhoda-ai": {
@@ -2307,6 +2620,7 @@
 "rhoda-ai"
 ],
 "name": "Rhoda AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|rilla": {
@@ -2314,6 +2628,7 @@
 "rilla"
 ],
 "name": "Rilla",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|riveron": {
@@ -2321,6 +2636,7 @@
 "riveron"
 ],
 "name": "Riveron",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|rivet": {
@@ -2328,6 +2644,7 @@
 "rivet"
 ],
 "name": "Rivet Industries",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|rivianvw.tech": {
@@ -2335,6 +2652,7 @@
 "rivianvw.tech"
 ],
 "name": "Rivian and Volkswagen Group Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|rundoo": {
@@ -2342,6 +2660,7 @@
 "rundoo"
 ],
 "name": "Rundoo",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|runna": {
@@ -2349,6 +2668,7 @@
 "runna"
 ],
 "name": "Runna",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sandboxaq": {
@@ -2356,6 +2676,7 @@
 "sandboxaq"
 ],
 "name": "SandboxAQ",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sardine": {
@@ -2363,6 +2684,7 @@
 "sardine"
 ],
 "name": "Sardine",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|saronic": {
@@ -2370,6 +2692,7 @@
 "saronic"
 ],
 "name": "Saronic",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|scout-ai": {
@@ -2377,6 +2700,7 @@
 "scout-ai"
 ],
 "name": "Scout AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|semgrep": {
@@ -2384,6 +2708,7 @@
 "semgrep"
 ],
 "name": "Semgrep",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sentra": {
@@ -2391,6 +2716,7 @@
 "sentra"
 ],
 "name": "Sentra",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sentry": {
@@ -2398,6 +2724,7 @@
 "sentry"
 ],
 "name": "Sentry",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|seqholdings": {
@@ -2405,6 +2732,7 @@
 "seqholdings"
 ],
 "name": "Sequence Holdings",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|serval": {
@@ -2412,6 +2740,7 @@
 "serval"
 ],
 "name": "Serval",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sfdata": {
@@ -2419,6 +2748,7 @@
 "sfdata"
 ],
 "name": "San Francisco Data",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|shield": {
@@ -2426,6 +2756,7 @@
 "shield"
 ],
 "name": "Shield AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sierra": {
@@ -2433,6 +2764,7 @@
 "Sierra"
 ],
 "name": "Sierra",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|silnahealth.com": {
@@ -2440,6 +2772,7 @@
 "silnahealth.com"
 ],
 "name": "Silna Health",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|skyband%20systems": {
@@ -2447,6 +2780,7 @@
 "skyband%20systems"
 ],
 "name": "Skyband Systems",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|skydio": {
@@ -2454,6 +2788,7 @@
 "skydio"
 ],
 "name": "Skydio",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|snowflake": {
@@ -2461,6 +2796,7 @@
 "snowflake"
 ],
 "name": "Snowflake",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|solink": {
@@ -2468,6 +2804,7 @@
 "solink"
 ],
 "name": "Solink",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|spacial": {
@@ -2475,6 +2812,7 @@
 "spacial"
 ],
 "name": "Spacial AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|spaice-tech": {
@@ -2482,6 +2820,7 @@
 "spaice-tech"
 ],
 "name": "SPAICE Technology",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|spaitial": {
@@ -2489,6 +2828,7 @@
 "spaitial"
 ],
 "name": "SpAItial",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|standinsurance": {
@@ -2496,6 +2836,7 @@
 "standinsurance"
 ],
 "name": "Stand Insurance",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|starfish-space-inc": {
@@ -2503,6 +2844,7 @@
 "starfish-space-inc"
 ],
 "name": "Starfish Space",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|steel": {
@@ -2510,6 +2852,7 @@
 "steel"
 ],
 "name": "Steel",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|stradahq": {
@@ -2517,6 +2860,7 @@
 "stradahq"
 ],
 "name": "Strada",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|strava": {
@@ -2524,6 +2868,7 @@
 "Strava"
 ],
 "name": "Strava",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|subtotal": {
@@ -2531,6 +2876,7 @@
 "subtotal"
 ],
 "name": "Subtotal",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sunday": {
@@ -2538,6 +2884,7 @@
 "sunday"
 ],
 "name": "Sunday Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|super.com": {
@@ -2545,6 +2892,7 @@
 "super.com"
 ],
 "name": "Super",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|superhuman%20platform%20inc": {
@@ -2552,6 +2900,7 @@
 "Superhuman%20Platform%20Inc"
 ],
 "name": "Superhuman",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|swarmaero": {
@@ -2559,6 +2908,7 @@
 "swarmaero"
 ],
 "name": "Swarm Aero",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sweatpals": {
@@ -2566,6 +2916,7 @@
 "sweatpals"
 ],
 "name": "Sweatpals",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sycamore": {
@@ -2573,6 +2924,7 @@
 "sycamore"
 ],
 "name": "Sycamore",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|sygaldry-technologies": {
@@ -2580,6 +2932,7 @@
 "sygaldry-technologies"
 ],
 "name": "Sygaldry Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|tacit": {
@@ -2587,6 +2940,7 @@
 "tacit"
 ],
 "name": "Tacit",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|talos-trading": {
@@ -2594,6 +2948,7 @@
 "Talos-Trading"
 ],
 "name": "Talos",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|teamworks": {
@@ -2601,6 +2956,7 @@
 "teamworks"
 ],
 "name": "Teamworks",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|telus-digital": {
@@ -2608,6 +2964,7 @@
 "telus-digital"
 ],
 "name": "TELUS Digital",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|tempo-io": {
@@ -2615,6 +2972,7 @@
 "tempo-io"
 ],
 "name": "Tempo ",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|tensorwave": {
@@ -2622,6 +2980,7 @@
 "tensorwave"
 ],
 "name": "TensorWave",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|terminal": {
@@ -2629,6 +2988,7 @@
 "terminal"
 ],
 "name": "Terminal",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|terranova": {
@@ -2636,6 +2996,7 @@
 "terranova"
 ],
 "name": "Terranova",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|tessera-labs": {
@@ -2643,6 +3004,7 @@
 "tessera-labs"
 ],
 "name": "Tessera Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|teza-technologies": {
@@ -2650,6 +3012,7 @@
 "teza-technologies"
 ],
 "name": "Teza Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|the%20browser%20company": {
@@ -2657,6 +3020,7 @@
 "the%20browser%20company"
 ],
 "name": "The Browser Company",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|the-exploration-company": {
@@ -2664,6 +3028,7 @@
 "the-exploration-company"
 ],
 "name": "The Exploration Company",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|the-robotics-company": {
@@ -2678,6 +3043,7 @@
 "tldraw"
 ],
 "name": "tldraw",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|tonicai": {
@@ -2685,6 +3051,7 @@
 "tonicai"
 ],
 "name": "Tonic",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|tracelabs": {
@@ -2692,6 +3059,7 @@
 "tracelabs"
 ],
 "name": "Trace Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|trainline": {
@@ -2699,6 +3067,7 @@
 "trainline"
 ],
 "name": "Trainline",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|trajectory": {
@@ -2706,6 +3075,7 @@
 "trajectory"
 ],
 "name": "Trajectory",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|trener-robotics": {
@@ -2713,6 +3083,7 @@
 "trener-robotics"
 ],
 "name": "Trener Robotics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|triumph-arcade": {
@@ -2720,6 +3091,7 @@
 "triumph-arcade"
 ],
 "name": "Triumph",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|tryroam": {
@@ -2727,6 +3099,7 @@
 "tryroam"
 ],
 "name": "Roam",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|twin-so": {
@@ -2734,6 +3107,7 @@
 "twin-so"
 ],
 "name": "Twin Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|uipath": {
@@ -2741,6 +3115,7 @@
 "uipath"
 ],
 "name": "UiPath",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|unify": {
@@ -2748,6 +3123,7 @@
 "unify"
 ],
 "name": "Unify",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|unitxlabs": {
@@ -2755,6 +3131,7 @@
 "unitxlabs"
 ],
 "name": "UnitX",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|valon": {
@@ -2762,6 +3139,7 @@
 "Valon"
 ],
 "name": "Valon",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|valstad": {
@@ -2769,6 +3147,7 @@
 "valstad"
 ],
 "name": "Valstad",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|varick-agents": {
@@ -2776,6 +3155,7 @@
 "varick-agents"
 ],
 "name": "Varick Agents",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|veeda-ai": {
@@ -2783,6 +3163,7 @@
 "veeda-ai"
 ],
 "name": "Veeda AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|veeda-labs": {
@@ -2797,6 +3178,7 @@
 "vega"
 ],
 "name": "Vega Investment Technologies",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|vendelux": {
@@ -2804,6 +3186,7 @@
 "vendelux"
 ],
 "name": "Vendelux",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|verne%20robotics": {
@@ -2818,6 +3201,7 @@
 "vital-lyfe"
 ],
 "name": "Vital Lyfe",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|vmax": {
@@ -2825,6 +3209,7 @@
 "vmax"
 ],
 "name": "Vmax AI Corp",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|voleon": {
@@ -2832,6 +3217,7 @@
 "voleon"
 ],
 "name": "The Voleon Group",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|walrusfi": {
@@ -2839,6 +3225,7 @@
 "walrusfi"
 ],
 "name": "Walrus",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|warp-sciences": {
@@ -2846,6 +3233,7 @@
 "warp-sciences"
 ],
 "name": "Warp Sciences",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|wayve": {
@@ -2853,6 +3241,7 @@
 "wayve"
 ],
 "name": "Wayve",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|wealth-com": {
@@ -2860,6 +3249,7 @@
 "wealth-com"
 ],
 "name": "Wealth.com",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|wealthsimple": {
@@ -2867,6 +3257,7 @@
 "wealthsimple"
 ],
 "name": "Wealthsimple",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|weave": {
@@ -2874,6 +3265,7 @@
 "weave"
 ],
 "name": "Weave",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|webfx": {
@@ -2881,6 +3273,7 @@
 "webfx"
 ],
 "name": "WebFX",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|westmag": {
@@ -2888,6 +3281,7 @@
 "westmag"
 ],
 "name": "Western Magnetics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|whatnot": {
@@ -2902,6 +3296,7 @@
 "windborne-systems"
 ],
 "name": "WindBorne Systems",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|winklevosscapital": {
@@ -2909,6 +3304,7 @@
 "winklevosscapital"
 ],
 "name": "Winklevoss Capital",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|withpace": {
@@ -2916,6 +3312,7 @@
 "withpace"
 ],
 "name": "Pace",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|worldengine": {
@@ -2923,6 +3320,7 @@
 "worldengine"
 ],
 "name": "WorldEngine AI",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|worldmechanics": {
@@ -2930,6 +3328,7 @@
 "worldmechanics"
 ],
 "name": "World Mechanics",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|xona-space": {
@@ -2937,6 +3336,7 @@
 "xona-space"
 ],
 "name": "Xona Space Systems",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|yotta": {
@@ -2944,6 +3344,7 @@
 "yotta"
 ],
 "name": "Yotta Labs",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|zable": {
@@ -2951,6 +3352,7 @@
 "zable"
 ],
 "name": "Lendable",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|zello": {
@@ -2958,6 +3360,7 @@
 "Zello"
 ],
 "name": "Zello",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|zip": {
@@ -2965,6 +3368,7 @@
 "zip"
 ],
 "name": "Zip",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|zuru": {
@@ -2972,6 +3376,7 @@
 "zuru"
 ],
 "name": "Zuru",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "ashby|zus-health": {
@@ -2979,6 +3384,7 @@
 "zus-health"
 ],
 "name": "Zus Health",
+"read": "2026-12-30",
 "sys": "ashby"
 },
 "greenhouse|21shares": {
@@ -2986,6 +3392,7 @@
 "21shares"
 ],
 "name": "21Shares",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|5364856uhdfnvbkldfnbhrpkdfgbdvtyhro": {
@@ -2993,6 +3400,7 @@
 "5364856uhdfnvbkldfnbhrpkdfgbdvtyhro"
 ],
 "name": "Davidson Kempner",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|60decibelsinc": {
@@ -3007,6 +3415,7 @@
 "accuweather"
 ],
 "name": "AccuWeather",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|acluinternships": {
@@ -3014,6 +3423,7 @@
 "acluinternships"
 ],
 "name": "ACLU Kentucky",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ada18": {
@@ -3021,6 +3431,7 @@
 "ada18"
 ],
 "name": "Ada",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|addepar1": {
@@ -3028,6 +3439,7 @@
 "addepar1"
 ],
 "name": "Addepar",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|advancedspace": {
@@ -3035,6 +3447,7 @@
 "advancedspace"
 ],
 "name": "Advanced Space",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|aegworldwide": {
@@ -3042,6 +3455,7 @@
 "aegworldwide"
 ],
 "name": "AEG",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|aevexaerospace": {
@@ -3049,6 +3463,7 @@
 "aevexaerospace"
 ],
 "name": "Aevex Aerospace",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|affirm": {
@@ -3056,6 +3471,7 @@
 "affirm"
 ],
 "name": "Affirm",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|aidashinc": {
@@ -3063,6 +3479,7 @@
 "aidashinc"
 ],
 "name": "AiDash",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|aircapture": {
@@ -3070,6 +3487,7 @@
 "aircapture"
 ],
 "name": "AirCapture",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|aisi": {
@@ -3077,6 +3495,7 @@
 "aisi"
 ],
 "name": "AI Security Institute",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|akunacapitaloci": {
@@ -3084,6 +3503,7 @@
 "akunacapitaloci"
 ],
 "name": "Akuna Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|albedo": {
@@ -3091,6 +3511,7 @@
 "albedo"
 ],
 "name": "Albedo",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|amarok": {
@@ -3098,6 +3519,7 @@
 "amarok"
 ],
 "name": "AMAROK Security",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ambiqmicroinc": {
@@ -3105,6 +3527,7 @@
 "ambiqmicroinc"
 ],
 "name": "Ambiq",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|amca": {
@@ -3119,6 +3542,7 @@
 "amendconsulting"
 ],
 "name": "AMEND Consulting",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|americaninstitutesforresearch": {
@@ -3126,6 +3550,7 @@
 "americaninstitutesforresearch"
 ],
 "name": "American Institutes for Research",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|amperesand": {
@@ -3133,6 +3558,7 @@
 "amperesand"
 ],
 "name": "Amperesand",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|andurilindustries": {
@@ -3140,6 +3566,7 @@
 "andurilindustries"
 ],
 "name": "Anduril",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|anthropic": {
@@ -3147,6 +3574,7 @@
 "anthropic"
 ],
 "name": "Anthropic",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|aon3d": {
@@ -3154,6 +3582,7 @@
 "aon3d"
 ],
 "name": "AON3D",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|aperaaiinc": {
@@ -3168,6 +3597,7 @@
 "appian"
 ],
 "name": "Appian",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|appliedintuition": {
@@ -3182,6 +3612,7 @@
 "apptronik"
 ],
 "name": "Apptronik",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|arcboatcompany": {
@@ -3189,6 +3620,7 @@
 "arcboatcompany"
 ],
 "name": "Arc",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|arcesiumllc": {
@@ -3196,6 +3628,7 @@
 "arcesiumllc"
 ],
 "name": "Arcesium",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|arevonenergyimpltest": {
@@ -3203,6 +3636,7 @@
 "arevonenergyimpltest"
 ],
 "name": "Arevon",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|argmax": {
@@ -3210,6 +3644,7 @@
 "argmax"
 ],
 "name": "Argmax",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|arine": {
@@ -3224,6 +3659,7 @@
 "artefactlinkedin"
 ],
 "name": "Artefact",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|artefactnoram": {
@@ -3231,6 +3667,7 @@
 "artefactnoram"
 ],
 "name": "Artefact",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|assuredguaranty": {
@@ -3238,6 +3675,7 @@
 "assuredguaranty"
 ],
 "name": "Assured Guaranty",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|asteraearlycareer2026": {
@@ -3245,6 +3683,7 @@
 "asteraearlycareer2026"
 ],
 "name": "Astera Labs",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|asteraearlycareer2027": {
@@ -3252,6 +3691,7 @@
 "asteraearlycareer2027"
 ],
 "name": "Astera Labs",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|astranis": {
@@ -3259,6 +3699,7 @@
 "astranis"
 ],
 "name": "Astranis",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|astronicscorporation": {
@@ -3266,6 +3707,7 @@
 "astronicscorporation"
 ],
 "name": "Astronics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|athinkingape": {
@@ -3273,6 +3715,7 @@
 "athinkingape"
 ],
 "name": "A Thinking Ape",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|atoms": {
@@ -3280,6 +3723,7 @@
 "atoms"
 ],
 "name": "Atoms",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|attainpartners": {
@@ -3287,6 +3731,7 @@
 "attainpartners"
 ],
 "name": "Attain Partners",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|attentive": {
@@ -3294,6 +3739,7 @@
 "attentive"
 ],
 "name": "Attentive",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|audaxgroup": {
@@ -3301,6 +3747,7 @@
 "audaxgroup"
 ],
 "name": "Audax Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|axontalentcommunity": {
@@ -3308,6 +3755,7 @@
 "axontalentcommunity"
 ],
 "name": "Axon",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|axq": {
@@ -3315,6 +3763,7 @@
 "axq"
 ],
 "name": "AXQ Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|baidu": {
@@ -3322,6 +3771,7 @@
 "baidu"
 ],
 "name": "Baidu USA",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|baltimoreorioles": {
@@ -3329,6 +3779,7 @@
 "baltimoreorioles"
 ],
 "name": "Major League Baseball",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bandwidth": {
@@ -3336,6 +3787,7 @@
 "bandwidth"
 ],
 "name": "Bandwidth",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|baringa": {
@@ -3343,6 +3795,7 @@
 "baringa"
 ],
 "name": "Baringa",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bettermentcampusrecruiting": {
@@ -3350,6 +3803,7 @@
 "bettermentcampusrecruiting"
 ],
 "name": "Betterment",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bgeinc": {
@@ -3357,6 +3811,7 @@
 "bgeinc"
 ],
 "name": "BGE",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bgeinccampus": {
@@ -3364,6 +3819,7 @@
 "bgeinccampus"
 ],
 "name": "BGE",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|billiontoone": {
@@ -3371,6 +3827,7 @@
 "billiontoone"
 ],
 "name": "BillionToOne",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|biohub": {
@@ -3378,6 +3835,7 @@
 "biohub"
 ],
 "name": "Biohub",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bitgowinter2027": {
@@ -3385,6 +3843,7 @@
 "bitgowinter2027"
 ],
 "name": "BitGo",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|blackedgecapital": {
@@ -3392,6 +3851,7 @@
 "blackedgecapital"
 ],
 "name": "BlackEdge Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bluelabsanalyticsinc": {
@@ -3399,6 +3859,7 @@
 "bluelabsanalyticsinc"
 ],
 "name": "BlueLabs Analytics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bluestaq": {
@@ -3406,6 +3867,7 @@
 "bluestaq"
 ],
 "name": "Bluestaq",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|botauto": {
@@ -3413,6 +3875,7 @@
 "botauto"
 ],
 "name": "Bot Auto",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bracebridgecapital": {
@@ -3420,6 +3883,7 @@
 "bracebridgecapital"
 ],
 "name": "Bracebridge Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|brave": {
@@ -3427,6 +3891,7 @@
 "brave"
 ],
 "name": "Brave",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|braze": {
@@ -3434,6 +3899,7 @@
 "braze"
 ],
 "name": "Braze",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|breezeairways": {
@@ -3448,6 +3914,7 @@
 "brevium"
 ],
 "name": "Brevium",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|brightai": {
@@ -3455,6 +3922,7 @@
 "brightai"
 ],
 "name": "BrightAI",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|brunswickgroup": {
@@ -3462,6 +3930,7 @@
 "brunswickgroup"
 ],
 "name": "Brunswick Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bti36021": {
@@ -3469,6 +3938,7 @@
 "bti36021"
 ],
 "name": "BTI360",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|bugcrowd": {
@@ -3476,6 +3946,7 @@
 "bugcrowd"
 ],
 "name": "Bugcrowd",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|businessolverinvitationonly": {
@@ -3483,6 +3954,7 @@
 "businessolverinvitationonly"
 ],
 "name": "Businessolver",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|c3ascend": {
@@ -3490,6 +3962,7 @@
 "c3ascend"
 ],
 "name": "C3.ai",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cambridgeconsultantslimited": {
@@ -3497,6 +3970,7 @@
 "cambridgeconsultantslimited"
 ],
 "name": "Cambridge Consultants",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|capitaltg": {
@@ -3504,6 +3978,7 @@
 "capitaltg"
 ],
 "name": "Capital Technology Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|capstoneinvestmentadvisors": {
@@ -3511,6 +3986,7 @@
 "capstoneinvestmentadvisors"
 ],
 "name": "Capstone Investment Advisors",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cariadinc": {
@@ -3518,6 +3994,7 @@
 "cariadinc"
 ],
 "name": "CARIAD",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cartesiansystems": {
@@ -3525,6 +4002,7 @@
 "cartesiansystems"
 ],
 "name": "Cartesian Systems",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|castelioncorporation": {
@@ -3532,6 +4010,7 @@
 "castelioncorporation"
 ],
 "name": "Castelion",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cc": {
@@ -3539,6 +4018,7 @@
 "cc"
 ],
 "name": "Climate Corps",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cellsignalingtechnology79": {
@@ -3546,6 +4026,7 @@
 "cellsignalingtechnology79"
 ],
 "name": "Cell Signaling Technology",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|celonis": {
@@ -3553,6 +4034,7 @@
 "celonis"
 ],
 "name": "Celonis",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|centerforstrategicandinternationalstudiesinc": {
@@ -3560,6 +4042,7 @@
 "centerforstrategicandinternationalstudiesinc"
 ],
 "name": "Center for Strategic and International Studies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|chaosindustries": {
@@ -3567,6 +4050,7 @@
 "chaosindustries"
 ],
 "name": "CHAOS Industries",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|charlesriveranalytics90": {
@@ -3574,6 +4058,7 @@
 "charlesriveranalytics90"
 ],
 "name": "Charles River Analytics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|chicagotradingcampus": {
@@ -3581,6 +4066,7 @@
 "chicagotradingcampus"
 ],
 "name": "Chicago Trading Company",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|clarityinnovates": {
@@ -3588,6 +4074,7 @@
 "clarityinnovates"
 ],
 "name": "Clarity Innovations",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|clear": {
@@ -3595,6 +4082,7 @@
 "clear"
 ],
 "name": "CLEAR",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|clenera": {
@@ -3602,6 +4090,7 @@
 "clenera"
 ],
 "name": "Clēnera",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|clevelandguardiansbops": {
@@ -3609,6 +4098,7 @@
 "clevelandguardiansbops"
 ],
 "name": "Major League Baseball",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|clockworksystems": {
@@ -3616,6 +4106,7 @@
 "clockworksystems"
 ],
 "name": "Clockwork Systems",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cloudflare": {
@@ -3623,6 +4114,7 @@
 "cloudflare"
 ],
 "name": "Cloudflare",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cmt": {
@@ -3630,6 +4122,7 @@
 "cmt"
 ],
 "name": "Cambridge Mobile Telematics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cnssummerassociates": {
@@ -3637,6 +4130,7 @@
 "cnssummerassociates"
 ],
 "name": "Cohen & Steers",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|co-op_intern": {
@@ -3644,6 +4138,7 @@
 "co-op_intern"
 ],
 "name": "AtriCure",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|coherehealth": {
@@ -3651,6 +4146,7 @@
 "coherehealth"
 ],
 "name": "Cohere Health",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|commvault": {
@@ -3658,6 +4154,7 @@
 "commvault"
 ],
 "name": "Commvault",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|compeerfinancial": {
@@ -3665,6 +4162,7 @@
 "compeerfinancial"
 ],
 "name": "Compeer Financial",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|concentric": {
@@ -3672,6 +4170,7 @@
 "concentric"
 ],
 "name": "Concentric",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cortland": {
@@ -3679,6 +4178,7 @@
 "cortland"
 ],
 "name": "Cortland",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|courierhealth": {
@@ -3686,6 +4186,7 @@
 "courierhealth"
 ],
 "name": "Courier Health",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|covar": {
@@ -3693,6 +4194,7 @@
 "covar"
 ],
 "name": "CoVar",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cresta": {
@@ -3700,6 +4202,7 @@
 "cresta"
 ],
 "name": "Cresta",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|crypticvector": {
@@ -3707,6 +4210,7 @@
 "crypticvector"
 ],
 "name": "Cryptic Vector",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|crystaldynamics": {
@@ -3714,6 +4218,7 @@
 "crystaldynamics"
 ],
 "name": "Crystal Dynamics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cssmerge": {
@@ -3721,6 +4226,7 @@
 "cssmerge"
 ],
 "name": "Atoms",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ctccampusboard": {
@@ -3728,6 +4234,7 @@
 "ctccampusboard"
 ],
 "name": "Chicago Trading Company",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|customcomputerspecialists": {
@@ -3735,6 +4242,7 @@
 "customcomputerspecialists"
 ],
 "name": "Custom Computer Specialists",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|cylndrstudios": {
@@ -3742,6 +4250,7 @@
 "cylndrstudios"
 ],
 "name": "CYLNDR Studios",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|datacor": {
@@ -3749,6 +4258,7 @@
 "datacor"
 ],
 "name": "Datacor",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|deeplocal": {
@@ -3756,6 +4266,7 @@
 "deeplocal"
 ],
 "name": "Deeplocal",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|deliveroo": {
@@ -3763,6 +4274,7 @@
 "deliveroo"
 ],
 "name": "Deliveroo",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|densityai": {
@@ -3770,6 +4282,7 @@
 "densityai"
 ],
 "name": "DensityAI",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|dept": {
@@ -3777,6 +4290,7 @@
 "dept"
 ],
 "name": "DEPT",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|detroitlions": {
@@ -3784,6 +4298,7 @@
 "detroitlions"
 ],
 "name": "Detroit Lions",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|devtechnology": {
@@ -3791,6 +4306,7 @@
 "devtechnology"
 ],
 "name": "Dev Technology Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|didi": {
@@ -3798,6 +4314,7 @@
 "didi"
 ],
 "name": "DiDi Global",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|diligentcorporation": {
@@ -3805,6 +4322,7 @@
 "diligentcorporation"
 ],
 "name": "Diligent Corporation",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|divcowest": {
@@ -3812,6 +4330,7 @@
 "divcowest"
 ],
 "name": "DivcoWest",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|divergent": {
@@ -3819,6 +4338,7 @@
 "divergent"
 ],
 "name": "Divergent Technologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|dlhcorporation": {
@@ -3826,6 +4346,7 @@
 "dlhcorporation"
 ],
 "name": "DLH",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|dmcengineering_campus": {
@@ -3833,6 +4354,7 @@
 "dmcengineering_campus"
 ],
 "name": "DMC Engineering",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|docugami": {
@@ -3840,6 +4362,7 @@
 "docugami"
 ],
 "name": "Docugami",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|doordashcanada": {
@@ -3847,6 +4370,7 @@
 "doordashcanada"
 ],
 "name": "DoorDash",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|doordashusa": {
@@ -3854,6 +4378,7 @@
 "doordashusa"
 ],
 "name": "DoorDash",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|drivewealth": {
@@ -3868,6 +4393,7 @@
 "drweng"
 ],
 "name": "DRW",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|drwfr": {
@@ -3875,6 +4401,7 @@
 "drwfr"
 ],
 "name": "DRW",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|drwuniversityjobs": {
@@ -3882,6 +4409,7 @@
 "drwuniversityjobs"
 ],
 "name": "DRW",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|dsa-coop": {
@@ -3889,6 +4417,7 @@
 "dsa-coop"
 ],
 "name": "Data Systems Analysts",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|duolingounirecruitment": {
@@ -3896,6 +4425,7 @@
 "duolingounirecruitment"
 ],
 "name": "Duolingo",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|dvtrading": {
@@ -3903,6 +4433,7 @@
 "dvtrading"
 ],
 "name": "DV Trading",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|dymonasiacapitalsingaporepteltd": {
@@ -3910,6 +4441,7 @@
 "dymonasiacapitalsingaporepteltd"
 ],
 "name": "Dymon Asia Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|earlycareers-px": {
@@ -3917,6 +4449,7 @@
 "earlycareers-px"
 ],
 "name": "PhysicsX",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|earnin": {
@@ -3924,6 +4457,7 @@
 "earnin"
 ],
 "name": "EarnIn",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|echo": {
@@ -3931,6 +4465,7 @@
 "echo"
 ],
 "name": "Echo Neurotechnologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|echodyneinternships": {
@@ -3938,6 +4473,7 @@
 "echodyneinternships"
 ],
 "name": "Echodyne",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ecjobb": {
@@ -3945,6 +4481,7 @@
 "ecjobb"
 ],
 "name": "CarGurus",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|efficientcomputer": {
@@ -3952,6 +4489,7 @@
 "efficientcomputer"
 ],
 "name": "Efficient Computer",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|eginterns": {
@@ -3959,6 +4497,7 @@
 "eginterns"
 ],
 "name": "E-gineering",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|elementbiosciences": {
@@ -3966,6 +4505,7 @@
 "elementbiosciences"
 ],
 "name": "Element Biosciences",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|emergentlabsinc": {
@@ -3973,6 +4513,7 @@
 "emergentlabsinc"
 ],
 "name": "Emergent Labs",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|emergingtalent": {
@@ -3980,6 +4521,7 @@
 "emergingtalent"
 ],
 "name": "Maven Securities",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|energyhub": {
@@ -3987,6 +4529,7 @@
 "energyhub"
 ],
 "name": "EnergyHub",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|energysolutionsinternships": {
@@ -3994,6 +4537,7 @@
 "energysolutionsinternships"
 ],
 "name": "Energy Solutions",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|enfos": {
@@ -4001,6 +4545,7 @@
 "enfos"
 ],
 "name": "ENFOS",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|engelhart": {
@@ -4008,6 +4553,7 @@
 "engelhart"
 ],
 "name": "Engelhart",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|engineersgate": {
@@ -4015,6 +4561,7 @@
 "engineersgate"
 ],
 "name": "Engineers Gate",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|enova": {
@@ -4022,6 +4569,7 @@
 "enova"
 ],
 "name": "Enova",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|eqtcorporation": {
@@ -4029,6 +4577,7 @@
 "eqtcorporation"
 ],
 "name": "EQT Corporation",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|eudia": {
@@ -4036,6 +4585,7 @@
 "eudia"
 ],
 "name": "Eudia",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|eulerity": {
@@ -4043,6 +4593,7 @@
 "eulerity"
 ],
 "name": "Eulerity",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|eventsandinterns": {
@@ -4050,6 +4601,7 @@
 "eventsandinterns"
 ],
 "name": "GoDaddy",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|evolver": {
@@ -4057,6 +4609,7 @@
 "evolver"
 ],
 "name": "Evolver",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|excelsportsmanagement": {
@@ -4064,6 +4617,7 @@
 "excelsportsmanagement"
 ],
 "name": "Excel Sports Management",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|exoduspoint": {
@@ -4071,6 +4625,7 @@
 "exoduspoint"
 ],
 "name": "ExodusPoint",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|faire": {
@@ -4078,6 +4633,7 @@
 "faire"
 ],
 "name": "Faire",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fairlife": {
@@ -4085,6 +4641,7 @@
 "fairlife"
 ],
 "name": "Fairlife",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|familyoffice": {
@@ -4092,6 +4649,7 @@
 "familyoffice"
 ],
 "name": "Soros Fund Management",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fanaticscollectibles": {
@@ -4099,6 +4657,7 @@
 "fanaticscollectibles"
 ],
 "name": "Fanatics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|faradayfuture": {
@@ -4106,6 +4665,7 @@
 "faradayfuture"
 ],
 "name": "Faraday Future",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|farmcreditbankoftexas": {
@@ -4113,6 +4673,7 @@
 "farmcreditbankoftexas"
 ],
 "name": "Farm Credit Bank of Texas",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|farmersmutualhailinsurancecompany": {
@@ -4120,6 +4681,7 @@
 "farmersmutualhailinsurancecompany"
 ],
 "name": "Farmers Mutual Hail",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fccincinnati": {
@@ -4127,6 +4689,7 @@
 "fccincinnati"
 ],
 "name": "Fussball Club Cincinnati LLC (“FC Cincinnati”)",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fervoenergy": {
@@ -4134,6 +4697,7 @@
 "fervoenergy"
 ],
 "name": "Fervo Energy",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fgsglobal": {
@@ -4141,6 +4705,7 @@
 "fgsglobal"
 ],
 "name": "FGS Global",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|figma": {
@@ -4148,6 +4713,7 @@
 "figma"
 ],
 "name": "Figma",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|figureai": {
@@ -4155,6 +4721,7 @@
 "figureai"
 ],
 "name": "Figure",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fiveringsllc": {
@@ -4162,6 +4729,7 @@
 "fiveringsllc"
 ],
 "name": "Five Rings Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|flagshippioneeringinc": {
@@ -4169,6 +4737,7 @@
 "flagshippioneeringinc"
 ],
 "name": "Flagship Pioneering",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|flowtraders": {
@@ -4176,6 +4745,7 @@
 "flowtraders"
 ],
 "name": "Flow Traders",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|formlabs": {
@@ -4183,6 +4753,7 @@
 "formlabs"
 ],
 "name": "Formlabs",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|forwardnetworks": {
@@ -4190,6 +4761,7 @@
 "forwardnetworks"
 ],
 "name": "Forward Networks",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|foundenergy": {
@@ -4197,6 +4769,7 @@
 "foundenergy"
 ],
 "name": "Found Energy",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fourhands": {
@@ -4204,6 +4777,7 @@
 "fourhands"
 ],
 "name": "Four Hands",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fourkites": {
@@ -4211,6 +4785,7 @@
 "fourkites"
 ],
 "name": "FourKites",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|freeformfuturecorp": {
@@ -4218,6 +4793,7 @@
 "freeformfuturecorp"
 ],
 "name": "Freeform",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|freestonecapitalmanagement": {
@@ -4225,6 +4801,7 @@
 "freestonecapitalmanagement"
 ],
 "name": "Freestone Capital Management",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fschumacherco": {
@@ -4232,6 +4809,7 @@
 "fschumacherco"
 ],
 "name": "F. Schumacher & Co.",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|fspco-op012325": {
@@ -4239,6 +4817,7 @@
 "fspco-op012325"
 ],
 "name": "Flagship Pioneering",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ftsp27co-ops": {
@@ -4246,6 +4825,7 @@
 "ftsp27co-ops"
 ],
 "name": "Flow Traders",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|galaxydigitalservices": {
@@ -4253,6 +4833,7 @@
 "galaxydigitalservices"
 ],
 "name": "Galaxy",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gallup": {
@@ -4260,6 +4841,7 @@
 "gallup"
 ],
 "name": "Gallup",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gardacp": {
@@ -4267,6 +4849,7 @@
 "gardacp"
 ],
 "name": "Garda Capital Partners",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|garnerhealth": {
@@ -4274,6 +4857,7 @@
 "garnerhealth"
 ],
 "name": "Garner Health",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gassouth": {
@@ -4281,6 +4865,7 @@
 "gassouth"
 ],
 "name": "Gas South",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gcmgrosvenor": {
@@ -4288,6 +4873,7 @@
 "gcmgrosvenor"
 ],
 "name": "GCM Grosvenor",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gelbergroup": {
@@ -4295,6 +4881,7 @@
 "gelbergroup"
 ],
 "name": "Gelber Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gemini": {
@@ -4302,6 +4889,7 @@
 "gemini"
 ],
 "name": "Gemini",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|generalatlantic": {
@@ -4309,6 +4897,7 @@
 "generalatlantic"
 ],
 "name": "General Atlantic",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|generalmatter": {
@@ -4316,6 +4905,7 @@
 "generalmatter"
 ],
 "name": "General Matter",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|genevatrading": {
@@ -4323,6 +4913,7 @@
 "genevatrading"
 ],
 "name": "Geneva Trading",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|geniussports": {
@@ -4330,6 +4921,7 @@
 "geniussports"
 ],
 "name": "Genius Sports",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|genscript": {
@@ -4337,6 +4929,7 @@
 "genscript"
 ],
 "name": "GenScript",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|geocgi": {
@@ -4344,6 +4937,7 @@
 "geocgi"
 ],
 "name": "Geospatial Consulting Group International",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gitai": {
@@ -4351,6 +4945,7 @@
 "gitai"
 ],
 "name": "GITAI",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gleanwork": {
@@ -4358,6 +4953,7 @@
 "gleanwork"
 ],
 "name": "Glean",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|glencoreuk": {
@@ -4365,6 +4961,7 @@
 "glencoreuk"
 ],
 "name": "Glencore",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|glossgenius": {
@@ -4379,6 +4976,7 @@
 "gofundme"
 ],
 "name": "GoFundMe",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|goldenpetbrands": {
@@ -4393,6 +4991,7 @@
 "graphcore"
 ],
 "name": "Graphcore",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|graphcore-early-careers": {
@@ -4400,6 +4999,7 @@
 "graphcore-early-careers"
 ],
 "name": "Graphcore",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|grassrootsanalytics": {
@@ -4407,6 +5007,7 @@
 "grassrootsanalytics"
 ],
 "name": "Grassroots Analytics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gravitonresearchcapital": {
@@ -4414,6 +5015,7 @@
 "gravitonresearchcapital"
 ],
 "name": "Graviton",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|greenworkssunriseglobalmarketing": {
@@ -4421,6 +5023,7 @@
 "greenworkssunriseglobalmarketing"
 ],
 "name": "Greenworks",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|groma": {
@@ -4428,6 +5031,7 @@
 "groma"
 ],
 "name": "Groma",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|grvty": {
@@ -4435,6 +5039,7 @@
 "grvty"
 ],
 "name": "GRVTY",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gsacapital": {
@@ -4442,6 +5047,7 @@
 "gsacapital"
 ],
 "name": "GSA Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|guidepointsecurity": {
@@ -4449,6 +5055,7 @@
 "guidepointsecurity"
 ],
 "name": "GuidePoint Security",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|gusto": {
@@ -4456,6 +5063,7 @@
 "gusto"
 ],
 "name": "Gusto",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|harbingermotors": {
@@ -4463,6 +5071,7 @@
 "harbingermotors"
 ],
 "name": "Harbinger Motors",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hasbro": {
@@ -4470,6 +5079,7 @@
 "hasbro"
 ],
 "name": "Hasbro",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|haven": {
@@ -4477,6 +5087,7 @@
 "haven"
 ],
 "name": "Haven Studios",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|headlandstechnologiesllc": {
@@ -4484,6 +5095,7 @@
 "headlandstechnologiesllc"
 ],
 "name": "Headlands Tech Holdings",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hearst": {
@@ -4491,6 +5103,7 @@
 "hearst"
 ],
 "name": "Hearst",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|heartflowinc": {
@@ -4498,6 +5111,7 @@
 "heartflowinc"
 ],
 "name": "HeartFlow",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hevenaerotech": {
@@ -4505,6 +5119,7 @@
 "hevenaerotech"
 ],
 "name": "Heven AeroTech",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hexarmor": {
@@ -4512,6 +5127,7 @@
 "hexarmor"
 ],
 "name": "HexArmor",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|heygen": {
@@ -4519,6 +5135,7 @@
 "heygen"
 ],
 "name": "HeyGen",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hivefinancialsystems": {
@@ -4526,6 +5143,7 @@
 "hivefinancialsystems"
 ],
 "name": "Hive Financial Systems",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hometapjobs": {
@@ -4533,6 +5151,7 @@
 "hometapjobs"
 ],
 "name": "Hometap",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|honehealth": {
@@ -4540,6 +5159,7 @@
 "honehealth"
 ],
 "name": "Hone Health",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hootsuite": {
@@ -4547,6 +5167,7 @@
 "hootsuite"
 ],
 "name": "Hootsuite",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|horizonindustrieslimited": {
@@ -4554,6 +5175,7 @@
 "horizonindustrieslimited"
 ],
 "name": "Horizon Industries",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|horizontradingsolutions": {
@@ -4561,6 +5183,7 @@
 "horizontradingsolutions"
 ],
 "name": "Horizon Trading Solutions",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hpiq": {
@@ -4568,6 +5191,7 @@
 "hpiq"
 ],
 "name": "HP IQ",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hpsinterns": {
@@ -4575,6 +5199,7 @@
 "hpsinterns"
 ],
 "name": "HPS Investment Partners",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hudl": {
@@ -4582,6 +5207,7 @@
 "hudl"
 ],
 "name": "Hudl",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|hyannisportresearch": {
@@ -4589,6 +5215,7 @@
 "hyannisportresearch"
 ],
 "name": "HPR (Hyannis Port Research)",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|icapitalnetwork": {
@@ -4596,6 +5223,7 @@
 "icapitalnetwork"
 ],
 "name": "iCapital Network",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|iconiqhandshake": {
@@ -4603,6 +5231,7 @@
 "iconiqhandshake"
 ],
 "name": "ICONIQ Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|idmeuniversityrecruiting": {
@@ -4610,6 +5239,7 @@
 "idmeuniversityrecruiting"
 ],
 "name": "ID.me",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|iex-interns": {
@@ -4617,6 +5247,7 @@
 "iex-interns"
 ],
 "name": "IEX",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|iherb": {
@@ -4631,6 +5262,7 @@
 "imanage"
 ],
 "name": "iManage",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|imc": {
@@ -4638,6 +5270,7 @@
 "imc"
 ],
 "name": "IMC Trading",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|impact": {
@@ -4645,6 +5278,7 @@
 "impact"
 ],
 "name": " impact.com ",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|incidentiq": {
@@ -4652,6 +5286,7 @@
 "incidentiq"
 ],
 "name": "Incident IQ",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|inizio": {
@@ -4659,6 +5294,7 @@
 "inizio"
 ],
 "name": "Inizio",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|innodatainc": {
@@ -4666,6 +5302,7 @@
 "innodatainc"
 ],
 "name": "Innodata",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|insomniac": {
@@ -4673,6 +5310,7 @@
 "insomniac"
 ],
 "name": "Insomniac Games",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|instalilyai": {
@@ -4680,6 +5318,7 @@
 "instalilyai"
 ],
 "name": "InstaLILY",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|instead": {
@@ -4687,6 +5326,7 @@
 "instead"
 ],
 "name": "Instead",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|integra": {
@@ -4694,6 +5334,7 @@
 "integra"
 ],
 "name": "Integra FEC",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|integrainterns": {
@@ -4701,6 +5342,7 @@
 "integrainterns"
 ],
 "name": "Integra FEC",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|internrecruiting": {
@@ -4708,6 +5350,7 @@
 "internrecruiting"
 ],
 "name": "Vestmark",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|internshiplist2000": {
@@ -4715,6 +5358,7 @@
 "internshiplist2000"
 ],
 "name": "Geotab",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|intersystems": {
@@ -4722,6 +5366,7 @@
 "intersystems"
 ],
 "name": "InterSystems",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|inversionspace": {
@@ -4729,6 +5374,7 @@
 "inversionspace"
 ],
 "name": "Inversion Space",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ionq": {
@@ -4736,6 +5382,7 @@
 "ionq"
 ],
 "name": "IonQ",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|isam": {
@@ -4743,6 +5390,7 @@
 "isam"
 ],
 "name": "iSAM",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ispottv": {
@@ -4750,6 +5398,7 @@
 "ispottv"
 ],
 "name": "iSpot.tv",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ivalua": {
@@ -4757,6 +5406,7 @@
 "ivalua"
 ],
 "name": "Ivalua",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|janestreet": {
@@ -4764,6 +5414,7 @@
 "janestreet"
 ],
 "name": "Jane Street",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|joblinks": {
@@ -4771,6 +5422,7 @@
 "joblinks"
 ],
 "name": "AQR Capital Management",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|jobsatphamily": {
@@ -4778,6 +5430,7 @@
 "jobsatphamily"
 ],
 "name": "Phamily",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|jomboymedia": {
@@ -4785,6 +5438,7 @@
 "jomboymedia"
 ],
 "name": "Jomboy Media",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|judihealth": {
@@ -4792,6 +5446,7 @@
 "judihealth"
 ],
 "name": "Judi Health",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|k2spacecorporation": {
@@ -4799,6 +5454,7 @@
 "k2spacecorporation"
 ],
 "name": "K2 Space",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|kasa": {
@@ -4806,6 +5462,7 @@
 "kasa"
 ],
 "name": "Kasa Living",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|kensingtontours": {
@@ -4813,6 +5470,7 @@
 "kensingtontours"
 ],
 "name": "Kensington",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|keyfactorinccampusrecruiting": {
@@ -4820,6 +5478,7 @@
 "keyfactorinccampusrecruiting"
 ],
 "name": "Keyfactor",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|khanacademy": {
@@ -4827,6 +5486,7 @@
 "khanacademy"
 ],
 "name": "Khan Academy",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|kikoff": {
@@ -4834,6 +5494,7 @@
 "kikoff"
 ],
 "name": "Kikoff",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|klaviyocampus": {
@@ -4841,6 +5502,7 @@
 "klaviyocampus"
 ],
 "name": "Klaviyo",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|knowbe4": {
@@ -4848,6 +5510,7 @@
 "knowbe4"
 ],
 "name": "KnowBe4",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|kodiak": {
@@ -4855,6 +5518,7 @@
 "kodiak"
 ],
 "name": "Kodiak Robotics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|krollbondratingagency": {
@@ -4862,6 +5526,7 @@
 "krollbondratingagency"
 ],
 "name": "Kroll Bond Rating Agency",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|langanengineeringandenvironmentalservicesllc": {
@@ -4869,6 +5534,7 @@
 "langanengineeringandenvironmentalservicesllc"
 ],
 "name": "Langan Engineering & Environmental Services",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|later": {
@@ -4876,6 +5542,7 @@
 "later"
 ],
 "name": "Later",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|legendcareers": {
@@ -4883,6 +5550,7 @@
 "legendcareers"
 ],
 "name": "Legend Biotech",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|lexingtonmedical": {
@@ -4890,6 +5558,7 @@
 "lexingtonmedical"
 ],
 "name": "Lexington Medical",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|lightmatter": {
@@ -4897,6 +5566,7 @@
 "lightmatter"
 ],
 "name": "Lightmatter",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|lilasciences": {
@@ -4904,6 +5574,7 @@
 "lilasciences"
 ],
 "name": "Lila Sciences",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|lucidmotors": {
@@ -4911,6 +5582,7 @@
 "lucidmotors"
 ],
 "name": "Lucid Motors",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|lucidsoftware": {
@@ -4918,6 +5590,7 @@
 "lucidsoftware"
 ],
 "name": "Lucid",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|lumbermens": {
@@ -4925,6 +5598,7 @@
 "lumbermens"
 ],
 "name": "Lumbermen's",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|lunarenergy": {
@@ -4932,6 +5606,7 @@
 "lunarenergy"
 ],
 "name": "Lunar Energy",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|maintainx": {
@@ -4946,6 +5621,7 @@
 "mangroup"
 ],
 "name": "Man Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|mavensecuritiesholdingltd": {
@@ -4953,6 +5629,7 @@
 "mavensecuritiesholdingltd"
 ],
 "name": "Maven Securities",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|mcmastercarr": {
@@ -4960,6 +5637,7 @@
 "mcmastercarr"
 ],
 "name": "McMaster-Carr",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|medelitellc": {
@@ -4967,6 +5645,7 @@
 "medelitellc"
 ],
 "name": "MedElite",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|memphismeats": {
@@ -4981,6 +5660,7 @@
 "memx"
 ],
 "name": "MEMX",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|mercury": {
@@ -4988,6 +5668,7 @@
 "mercury"
 ],
 "name": "Mercury",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|merqube": {
@@ -4995,6 +5676,7 @@
 "merqube"
 ],
 "name": "MerQube",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|method": {
@@ -5002,6 +5684,7 @@
 "method"
 ],
 "name": "Method",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|metoxinternationalinc": {
@@ -5009,6 +5692,7 @@
 "metoxinternationalinc"
 ],
 "name": "MetOx International",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|mill": {
@@ -5016,6 +5700,7 @@
 "mill"
 ],
 "name": "Mill",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|minitab": {
@@ -5023,6 +5708,7 @@
 "minitab"
 ],
 "name": "Minitab",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|moloco": {
@@ -5030,6 +5716,7 @@
 "moloco"
 ],
 "name": "Moloco",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|momentenergy": {
@@ -5037,6 +5724,7 @@
 "momentenergy"
 ],
 "name": "Moment Energy",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|morph": {
@@ -5044,6 +5732,7 @@
 "morph"
 ],
 "name": "Morph Labs",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|morsecorpcoop": {
@@ -5051,6 +5740,7 @@
 "morsecorpcoop"
 ],
 "name": "Meridian Partners",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|mthreerecruitingportal": {
@@ -5058,6 +5748,7 @@
 "mthreerecruitingportal"
 ],
 "name": "mthree",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|muonspace": {
@@ -5065,6 +5756,7 @@
 "muonspace"
 ],
 "name": "Muon Space",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|mwinternshipprogram": {
@@ -5072,6 +5764,7 @@
 "mwinternshipprogram"
 ],
 "name": "Marshall Wace",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nanopathinc": {
@@ -5079,6 +5772,7 @@
 "nanopathinc"
 ],
 "name": "Nanopath",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nasdaq": {
@@ -5086,6 +5780,7 @@
 "nasdaq"
 ],
 "name": "Nasdaq",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|natera": {
@@ -5093,6 +5788,7 @@
 "natera"
 ],
 "name": "Natera",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nationallifeinsurancecompany": {
@@ -5100,6 +5796,7 @@
 "nationallifeinsurancecompany"
 ],
 "name": "National Life",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nationalpublicradioinc": {
@@ -5107,6 +5804,7 @@
 "nationalpublicradioinc"
 ],
 "name": "NPR",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ncinoearlytalent": {
@@ -5114,6 +5812,7 @@
 "ncinoearlytalent"
 ],
 "name": "Ncino",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|neptunemedical": {
@@ -5121,6 +5820,7 @@
 "neptunemedical"
 ],
 "name": "Neptune Medical",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nerostechnologies": {
@@ -5128,6 +5828,7 @@
 "nerostechnologies"
 ],
 "name": "Neros Technologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|netcraft": {
@@ -5135,6 +5836,7 @@
 "netcraft"
 ],
 "name": "Netcraft",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|neuralink": {
@@ -5142,6 +5844,7 @@
 "neuralink"
 ],
 "name": "Neuralink",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|newsbreak": {
@@ -5149,6 +5852,7 @@
 "newsbreak"
 ],
 "name": "NewsBreak",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nex": {
@@ -5156,6 +5860,7 @@
 "nex"
 ],
 "name": "Nex",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nice": {
@@ -5163,6 +5868,7 @@
 "nice"
 ],
 "name": "NiCE ",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nisc": {
@@ -5170,6 +5876,7 @@
 "nisc"
 ],
 "name": "National Information Solutions Cooperative",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nyisocoops": {
@@ -5177,6 +5884,7 @@
 "nyisocoops"
 ],
 "name": "New York ISO",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|nyisointernships": {
@@ -5184,6 +5892,7 @@
 "nyisointernships"
 ],
 "name": "New York ISO",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|oceanx": {
@@ -5191,6 +5900,7 @@
 "oceanx"
 ],
 "name": "OceanX",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|octaura": {
@@ -5198,6 +5908,7 @@
 "octaura"
 ],
 "name": "Octaura",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|offerup": {
@@ -5205,6 +5916,7 @@
 "offerup"
 ],
 "name": "OfferUp",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ohio": {
@@ -5212,6 +5924,7 @@
 "ohio"
 ],
 "name": "OH.io",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|oneethos": {
@@ -5219,6 +5932,7 @@
 "oneethos"
 ],
 "name": "OneEthos",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|opensesame": {
@@ -5226,6 +5940,7 @@
 "opensesame"
 ],
 "name": "OpenSesame",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|optiverprivate": {
@@ -5233,6 +5948,7 @@
 "optiverprivate"
 ],
 "name": "Optiver",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|orennia": {
@@ -5240,6 +5956,7 @@
 "orennia"
 ],
 "name": "Orennia",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|otrcapital1": {
@@ -5247,6 +5964,7 @@
 "otrcapital1"
 ],
 "name": "OTR Solutions",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|oura": {
@@ -5254,6 +5972,7 @@
 "oura"
 ],
 "name": "Oura",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|pacificfusion": {
@@ -5261,6 +5980,7 @@
 "pacificfusion"
 ],
 "name": "Pacific Fusion",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|parallel": {
@@ -5268,6 +5988,7 @@
 "parallel"
 ],
 "name": "Parallel Systems",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|paretocaptiveservicesllc": {
@@ -5275,6 +5996,7 @@
 "paretocaptiveservicesllc"
 ],
 "name": "ParetoHealth",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|pathrobotics": {
@@ -5282,6 +6004,7 @@
 "pathrobotics"
 ],
 "name": "Path Robotics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|patientpointinviteonly": {
@@ -5289,6 +6012,7 @@
 "patientpointinviteonly"
 ],
 "name": "PatientPoint",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|pdtpartners": {
@@ -5296,6 +6020,7 @@
 "pdtpartners"
 ],
 "name": "PDT Partners",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|perpay": {
@@ -5303,6 +6028,7 @@
 "perpay"
 ],
 "name": "Perpay",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|perscholashires": {
@@ -5310,6 +6036,7 @@
 "perscholashires"
 ],
 "name": "Per Scholas",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|phaidra": {
@@ -5317,6 +6044,7 @@
 "phaidra"
 ],
 "name": "Phaidra",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|phoenixcontact": {
@@ -5324,6 +6052,7 @@
 "phoenixcontact"
 ],
 "name": "Phoenix Contact",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|planetlabs": {
@@ -5331,6 +6060,7 @@
 "planetlabs"
 ],
 "name": "Planet Labs",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|planetscale": {
@@ -5338,6 +6068,7 @@
 "planetscale"
 ],
 "name": "PlanetScale",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|plscareers": {
@@ -5345,6 +6076,7 @@
 "plscareers"
 ],
 "name": "PLS",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|podium81": {
@@ -5352,6 +6084,7 @@
 "podium81"
 ],
 "name": "Podium",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|point72": {
@@ -5359,6 +6092,7 @@
 "point72"
 ],
 "name": "Point72",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|pointc": {
@@ -5366,6 +6100,7 @@
 "pointc"
 ],
 "name": "Point C",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|postman": {
@@ -5380,6 +6115,7 @@
 "premierautomation"
 ],
 "name": "Premier Automation",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|pretiuminternships2027": {
@@ -5394,6 +6130,7 @@
 "profluent"
 ],
 "name": "Profluent",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|prophet": {
@@ -5401,6 +6138,7 @@
 "prophet"
 ],
 "name": "Prophet",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|protagonist": {
@@ -5408,6 +6146,7 @@
 "protagonist"
 ],
 "name": "Protagonist",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|purestorage": {
@@ -5415,6 +6154,7 @@
 "purestorage"
 ],
 "name": "Pure Storage",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|quantiq": {
@@ -5422,6 +6162,7 @@
 "quantiq"
 ],
 "name": "Quantiq",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|quberesearchandtechnologies": {
@@ -5429,6 +6170,7 @@
 "quberesearchandtechnologies"
 ],
 "name": "Qube Research & Technologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|queracomputinginc": {
@@ -5436,6 +6178,7 @@
 "queracomputinginc"
 ],
 "name": "QuEra Computing",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|racapitalmanagementllc": {
@@ -5443,6 +6186,7 @@
 "racapitalmanagementllc"
 ],
 "name": "RA Capital Management",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|readystate": {
@@ -5450,6 +6194,7 @@
 "readystate"
 ],
 "name": "Readystate Asset Management",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|redapt": {
@@ -5457,6 +6202,7 @@
 "redapt"
 ],
 "name": "Redapt",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|redwoodmaterials": {
@@ -5464,6 +6210,7 @@
 "redwoodmaterials"
 ],
 "name": "Redwood Materials",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|relaypro": {
@@ -5471,6 +6218,7 @@
 "relaypro"
 ],
 "name": "Relay",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|rendezvousrobotics": {
@@ -5478,6 +6226,7 @@
 "rendezvousrobotics"
 ],
 "name": "Rendezvous Robotics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|rfsmart": {
@@ -5485,6 +6234,7 @@
 "rfsmart"
 ],
 "name": "RF-SMART",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ridgeline": {
@@ -5492,6 +6242,7 @@
 "ridgeline"
 ],
 "name": "Ridgeline",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|riotgamesup": {
@@ -5499,6 +6250,7 @@
 "riotgamesup"
 ],
 "name": "Riot Games",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|rise8": {
@@ -5506,6 +6258,7 @@
 "rise8"
 ],
 "name": "Rise8",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|riversidenaturalfoodsltd": {
@@ -5513,6 +6266,7 @@
 "riversidenaturalfoodsltd"
 ],
 "name": "Riverside Natural Foods",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|robinhood": {
@@ -5520,6 +6274,7 @@
 "robinhood"
 ],
 "name": "Robinhood",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|roboforce": {
@@ -5527,6 +6282,7 @@
 "roboforce"
 ],
 "name": "RoboForce",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|rocketlab": {
@@ -5534,6 +6290,7 @@
 "rocketlab"
 ],
 "name": "Rocket Lab USA",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|rothesaygraduates": {
@@ -5541,6 +6298,7 @@
 "rothesaygraduates"
 ],
 "name": "Rothesay",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|rtwinvestments": {
@@ -5548,6 +6306,7 @@
 "rtwinvestments"
 ],
 "name": "RTW Investments",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ruggedrobotics": {
@@ -5555,6 +6314,7 @@
 "ruggedrobotics"
 ],
 "name": "Rugged Robotics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sage49": {
@@ -5562,6 +6322,7 @@
 "sage49"
 ],
 "name": "Sage",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|samsungresearchamericainternship": {
@@ -5569,6 +6330,7 @@
 "samsungresearchamericainternship"
 ],
 "name": "Samsung Research America",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|samsungsemiconductor": {
@@ -5576,6 +6338,7 @@
 "samsungsemiconductor"
 ],
 "name": "Samsung",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|scaleai": {
@@ -5583,6 +6346,7 @@
 "scaleai"
 ],
 "name": "Scale AI",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|schonfeld": {
@@ -5590,6 +6354,7 @@
 "schonfeld"
 ],
 "name": "Schonfeld",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|schoolmint": {
@@ -5597,6 +6362,7 @@
 "schoolmint"
 ],
 "name": "SchoolMint",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|scmaea": {
@@ -5604,6 +6370,7 @@
 "scmaea"
 ],
 "name": "SCM",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|scopely": {
@@ -5611,6 +6378,7 @@
 "scopely"
 ],
 "name": "Scopely",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|scoutmotors": {
@@ -5618,6 +6386,7 @@
 "scoutmotors"
 ],
 "name": "Scout Motors",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|scoutspace": {
@@ -5625,6 +6394,7 @@
 "scoutspace"
 ],
 "name": "Scout Space",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sesco": {
@@ -5632,6 +6402,7 @@
 "sesco"
 ],
 "name": "SESCO",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sevenresearch": {
@@ -5639,6 +6410,7 @@
 "sevenresearch"
 ],
 "name": "Seven Research",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sezzle": {
@@ -5646,6 +6418,7 @@
 "sezzle"
 ],
 "name": "Sezzle",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sharkninjaoperatingllc": {
@@ -5653,6 +6426,7 @@
 "sharkninjaoperatingllc"
 ],
 "name": "SharkNinja",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sharpelectronics": {
@@ -5660,6 +6434,7 @@
 "sharpelectronics"
 ],
 "name": "Sharp Electronics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|shein": {
@@ -5674,6 +6449,7 @@
 "sigmacomputing"
 ],
 "name": "Sigma Computing",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|signifyd95": {
@@ -5681,6 +6457,7 @@
 "signifyd95"
 ],
 "name": "Signifyd",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|silananotechnologies": {
@@ -5688,6 +6465,7 @@
 "silananotechnologies"
 ],
 "name": "Sila Nanotechnologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|simpletechnologysolutions": {
@@ -5695,6 +6473,7 @@
 "simpletechnologysolutions"
 ],
 "name": "Simple Technology Solutions",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|singlestore": {
@@ -5702,6 +6481,7 @@
 "singlestore"
 ],
 "name": "SingleStore",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sitimecorporation": {
@@ -5709,6 +6489,7 @@
 "sitimecorporation"
 ],
 "name": "SiTime",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|skhynixamerica": {
@@ -5716,6 +6497,7 @@
 "skhynixamerica"
 ],
 "name": "SK hynix",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|skhynixmemorysolutionsamericainc": {
@@ -5723,6 +6505,7 @@
 "skhynixmemorysolutionsamericainc"
 ],
 "name": "SK hynix",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|skillzinc": {
@@ -5730,6 +6513,7 @@
 "skillzinc"
 ],
 "name": "skillz",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|smartlyio": {
@@ -5737,6 +6521,7 @@
 "smartlyio"
 ],
 "name": "Smartly.io",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|smartsheetjobads": {
@@ -5744,6 +6529,7 @@
 "smartsheetjobads"
 ],
 "name": "Smartsheet",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|smartsheetur": {
@@ -5751,6 +6537,7 @@
 "smartsheetur"
 ],
 "name": "Smartsheet",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|snorkelai": {
@@ -5758,6 +6545,7 @@
 "snorkelai"
 ],
 "name": "Snorkel AI",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|solidpower": {
@@ -5765,6 +6553,7 @@
 "solidpower"
 ],
 "name": "Solid Power",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|solutions": {
@@ -5772,6 +6561,7 @@
 "solutions"
 ],
 "name": "Cadence Solutions",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sonyinteractiveentertainmentglobal": {
@@ -5779,6 +6569,7 @@
 "sonyinteractiveentertainmentglobal"
 ],
 "name": "Sony Interactive Entertainment",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|southernpovertylawcenter": {
@@ -5786,6 +6577,7 @@
 "southernpovertylawcenter"
 ],
 "name": "SPLC",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|spaceium": {
@@ -5793,6 +6585,7 @@
 "spaceium"
 ],
 "name": "Spaceium",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|spacekinetic": {
@@ -5800,6 +6593,7 @@
 "spacekinetic"
 ],
 "name": "Space Kinetic",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|spacex": {
@@ -5807,6 +6601,7 @@
 "spacex"
 ],
 "name": "SpaceX",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sparksoftcorporation": {
@@ -5814,6 +6609,7 @@
 "sparksoftcorporation"
 ],
 "name": "Sparksoft",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sparxlearning": {
@@ -5821,6 +6617,7 @@
 "sparxlearning"
 ],
 "name": "Sparx Learning",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|stackadapt-confidential": {
@@ -5828,6 +6625,7 @@
 "stackadapt-confidential"
 ],
 "name": "StackAdapt",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|stackav": {
@@ -5835,6 +6633,7 @@
 "stackav"
 ],
 "name": "StackAV",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|stateaffairs": {
@@ -5842,6 +6641,7 @@
 "stateaffairs"
 ],
 "name": "State Affairs",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|stratolaunch": {
@@ -5849,6 +6649,7 @@
 "stratolaunch"
 ],
 "name": "Stratolaunch",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|studentinternships": {
@@ -5856,6 +6657,7 @@
 "studentinternships"
 ],
 "name": "ISO New England",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|studentprogram": {
@@ -5863,6 +6665,7 @@
 "studentprogram"
 ],
 "name": "Esri",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|studiokraftonboard": {
@@ -5870,6 +6673,7 @@
 "studiokraftonboard"
 ],
 "name": "KRAFTON",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|summer2027": {
@@ -5877,6 +6681,7 @@
 "summer2027"
 ],
 "name": "Beta Technologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|summer_intern_program": {
@@ -5884,6 +6689,7 @@
 "summer_intern_program"
 ],
 "name": "Endeavour",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|sxinternships": {
@@ -5891,6 +6697,7 @@
 "sxinternships"
 ],
 "name": "SoundExchange",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|syskahennessy": {
@@ -5898,6 +6705,7 @@
 "syskahennessy"
 ],
 "name": "Syska Hennessy Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|systemstechnologyresearch": {
@@ -5905,6 +6713,7 @@
 "systemstechnologyresearch"
 ],
 "name": "STR",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|t2earlycareers": {
@@ -5912,6 +6721,7 @@
 "t2earlycareers"
 ],
 "name": "Take Two",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tactilemedical": {
@@ -5919,6 +6729,7 @@
 "tactilemedical"
 ],
 "name": "Tactile Medical",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tanium": {
@@ -5926,6 +6737,7 @@
 "tanium"
 ],
 "name": "Tanium",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tapestryenergy": {
@@ -5933,6 +6745,7 @@
 "tapestryenergy"
 ],
 "name": "Tapestry",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|technergetics": {
@@ -5940,6 +6753,7 @@
 "technergetics"
 ],
 "name": "Technergetics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tenet3": {
@@ -5947,6 +6761,7 @@
 "tenet3"
 ],
 "name": "Tenet3",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tensordyne": {
@@ -5954,6 +6769,7 @@
 "tensordyne"
 ],
 "name": "Tensordyne",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tenstorrentuniversity": {
@@ -5961,6 +6777,7 @@
 "tenstorrentuniversity"
 ],
 "name": "Tenstorrent",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|terrapowerllc": {
@@ -5968,6 +6785,7 @@
 "terrapowerllc"
 ],
 "name": "TerraPower",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|testnisc": {
@@ -5975,6 +6793,7 @@
 "testnisc"
 ],
 "name": "National Information Solutions Cooperative",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|thealleninstitute": {
@@ -5982,6 +6801,7 @@
 "thealleninstitute"
 ],
 "name": "The Allen Institute for AI",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|thebrattlegroup": {
@@ -5989,6 +6809,7 @@
 "thebrattlegroup"
 ],
 "name": "The Brattle Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|themjcos": {
@@ -5996,6 +6817,7 @@
 "themjcos"
 ],
 "name": "The MJ Companies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|thenewyorktimes": {
@@ -6003,6 +6825,7 @@
 "thenewyorktimes"
 ],
 "name": "The New York Times",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|thenuclearcompany": {
@@ -6010,6 +6833,7 @@
 "thenuclearcompany"
 ],
 "name": "The Nuclear Company",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|thetradedesk": {
@@ -6017,6 +6841,7 @@
 "thetradedesk"
 ],
 "name": "The Trade Desk",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tobogganlabs": {
@@ -6024,6 +6849,7 @@
 "tobogganlabs"
 ],
 "name": "TobogganLabs",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|togetherai": {
@@ -6031,6 +6857,7 @@
 "togetherai"
 ],
 "name": "Together AI",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|torcrobotics": {
@@ -6038,6 +6865,7 @@
 "torcrobotics"
 ],
 "name": "Torc Robotics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|toshibaglobalcommercesolutions": {
@@ -6045,6 +6873,7 @@
 "toshibaglobalcommercesolutions"
 ],
 "name": "Toshiba Global Commerce",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tpcengineeringholdingsllc": {
@@ -6052,6 +6881,7 @@
 "tpcengineeringholdingsllc"
 ],
 "name": "Trexon",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tpgcareers": {
@@ -6059,6 +6889,7 @@
 "tpgcareers"
 ],
 "name": "TPG",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|trace3": {
@@ -6066,6 +6897,7 @@
 "trace3"
 ],
 "name": "Trace3",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|transmarketgroup": {
@@ -6073,6 +6905,7 @@
 "transmarketgroup"
 ],
 "name": "TransMarket Group",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tribalscale": {
@@ -6087,6 +6920,7 @@
 "trueanomalyinc"
 ],
 "name": "True Anomaly",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|truveta": {
@@ -6094,6 +6928,7 @@
 "truveta"
 ],
 "name": "Truveta",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|tubitv": {
@@ -6101,6 +6936,7 @@
 "tubitv"
 ],
 "name": "Tubi",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|twitch": {
@@ -6108,6 +6944,7 @@
 "twitch"
 ],
 "name": "Twitch",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|twosixtechnologies": {
@@ -6115,6 +6952,7 @@
 "twosixtechnologies"
 ],
 "name": "Two Six Technologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|uberfreight": {
@@ -6122,6 +6960,7 @@
 "uberfreight"
 ],
 "name": "Uber Freight",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|usafacts": {
@@ -6129,6 +6968,7 @@
 "usafacts"
 ],
 "name": "USAFacts",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|uvimco": {
@@ -6136,6 +6976,7 @@
 "uvimco"
 ],
 "name": "University of Virginia Investment Management Company (UVIMCO)",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|vardaspace": {
@@ -6143,6 +6984,7 @@
 "vardaspace"
 ],
 "name": "Varda Space",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|vaticlabs": {
@@ -6150,6 +6992,7 @@
 "vaticlabs"
 ],
 "name": "Vatic Investments",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|veeamsoftware": {
@@ -6157,6 +7000,7 @@
 "veeamsoftware"
 ],
 "name": "Veeam Software",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|vercel": {
@@ -6164,6 +7008,7 @@
 "vercel"
 ],
 "name": "Vercel",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|verkada": {
@@ -6171,6 +7016,7 @@
 "verkada"
 ],
 "name": "Verkada",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|vestmark": {
@@ -6178,6 +7024,7 @@
 "vestmark"
 ],
 "name": "Vestmark",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|viamrobotics": {
@@ -6185,6 +7032,7 @@
 "viamrobotics"
 ],
 "name": "Viam",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|vikingglobalinvestors": {
@@ -6192,6 +7040,7 @@
 "vikingglobalinvestors"
 ],
 "name": "Viking Global",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|virtu": {
@@ -6199,6 +7048,7 @@
 "virtu"
 ],
 "name": "Virtu Financial",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|visiersolutionsinc": {
@@ -6213,6 +7063,7 @@
 "vmax"
 ],
 "name": "Vmax",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|voloridgeinvestmentmanagement": {
@@ -6220,6 +7071,7 @@
 "voloridgeinvestmentmanagement"
 ],
 "name": "Voloridge",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|voyagertechnologiesinc": {
@@ -6227,6 +7079,7 @@
 "voyagertechnologiesinc"
 ],
 "name": "Voyager Technologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|vscfiresecurityinc": {
@@ -6234,6 +7087,7 @@
 "vscfiresecurityinc"
 ],
 "name": "VSC Fire & Security",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|walleyecapital-external-students": {
@@ -6241,6 +7095,7 @@
 "walleyecapital-external-students"
 ],
 "name": "Walleye Capital",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|wfclainc": {
@@ -6248,6 +7103,7 @@
 "wfclainc"
 ],
 "name": "Angel City",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|whitewatermidstream": {
@@ -6255,6 +7111,7 @@
 "whitewatermidstream"
 ],
 "name": "WhiteWater Midstream",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|wikimedia": {
@@ -6262,6 +7119,7 @@
 "wikimedia"
 ],
 "name": "Wikimedia Foundation",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|woolpert": {
@@ -6269,6 +7127,7 @@
 "woolpert"
 ],
 "name": "Woolpert",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|workshop": {
@@ -6276,6 +7135,7 @@
 "workshop"
 ],
 "name": "Workshop",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|workstream": {
@@ -6283,6 +7143,7 @@
 "workstream"
 ],
 "name": "Workstream",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|worldsurfleague": {
@@ -6290,6 +7151,7 @@
 "worldsurfleague"
 ],
 "name": "World Surf League",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|wppmedia": {
@@ -6297,6 +7159,7 @@
 "wppmedia"
 ],
 "name": "WPP Media",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|wurljobs": {
@@ -6304,6 +7167,7 @@
 "wurljobs"
 ],
 "name": "Wurl",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|xai": {
@@ -6318,6 +7182,7 @@
 "xairatherapeutics"
 ],
 "name": "Xaira Therapeutics",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|xantium": {
@@ -6325,6 +7190,7 @@
 "xantium"
 ],
 "name": "Xantium",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|xebiausa": {
@@ -6332,6 +7198,7 @@
 "xebiausa"
 ],
 "name": "Xebia",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|xometry": {
@@ -6339,6 +7206,7 @@
 "xometry"
 ],
 "name": "Xometry",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|xpengmotors": {
@@ -6346,6 +7214,7 @@
 "xpengmotors"
 ],
 "name": "XPENG Motors",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|xtxmarketstechnologies": {
@@ -6353,6 +7222,7 @@
 "xtxmarketstechnologies"
 ],
 "name": "XTX Markets",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|ziprecruiter": {
@@ -6360,6 +7230,7 @@
 "ziprecruiter"
 ],
 "name": "ZipRecruiter",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|zone5technologies": {
@@ -6367,6 +7238,7 @@
 "zone5technologies"
 ],
 "name": "Zone 5 Technologies",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "greenhouse|zyngaearlycareers": {
@@ -6374,6 +7246,7 @@
 "zyngaearlycareers"
 ],
 "name": "Zynga",
+"read": "2026-12-30",
 "sys": "greenhouse"
 },
 "lever|acceldata": {
@@ -6381,6 +7254,7 @@
 "acceldata"
 ],
 "name": "Acceldata",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|achievers": {
@@ -6388,6 +7262,7 @@
 "achievers"
 ],
 "name": "Achievers",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|acronaviation": {
@@ -6395,6 +7270,7 @@
 "acronaviation"
 ],
 "name": "Acron Aviation",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|aifund": {
@@ -6402,6 +7278,7 @@
 "AIFund"
 ],
 "name": "AI Fund",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|allegiantair": {
@@ -6409,6 +7286,7 @@
 "allegiantair"
 ],
 "name": "Allegiant Air",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|altaml": {
@@ -6416,6 +7294,7 @@
 "altaml"
 ],
 "name": "AltaML",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|ambirobotics": {
@@ -6423,6 +7302,7 @@
 "ambirobotics"
 ],
 "name": "Ambi Robotics",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|analyticpartners": {
@@ -6430,6 +7310,7 @@
 "analyticpartners"
 ],
 "name": "Analytic Partners",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|anavationllc": {
@@ -6437,6 +7318,7 @@
 "anavationllc"
 ],
 "name": "AnaVation",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|aprio": {
@@ -6444,6 +7326,7 @@
 "Aprio"
 ],
 "name": "Aprio",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|arcteryx.com": {
@@ -6451,6 +7334,7 @@
 "arcteryx.com"
 ],
 "name": "Arc'teryx Equipment",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|atomcomputing": {
@@ -6458,6 +7342,7 @@
 "atomcomputing"
 ],
 "name": "Atom Computing",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|azul": {
@@ -6465,6 +7350,7 @@
 "azul"
 ],
 "name": "Azul Systems",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|belvederetrading": {
@@ -6472,6 +7358,7 @@
 "belvederetrading"
 ],
 "name": "Belvedere Trading",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|bestegg": {
@@ -6479,6 +7366,7 @@
 "BestEgg"
 ],
 "name": "Best Egg",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|bhvr": {
@@ -6486,6 +7374,7 @@
 "bhvr"
 ],
 "name": "Behaviour Interactive",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|bosonai": {
@@ -6493,6 +7382,7 @@
 "bosonai"
 ],
 "name": "Boson Ai",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|brightmachines": {
@@ -6500,6 +7390,7 @@
 "brightmachines"
 ],
 "name": "Bright Machines",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|brooksrunning": {
@@ -6507,6 +7398,7 @@
 "brooksrunning"
 ],
 "name": "Brooks Running",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|calstart": {
@@ -6521,6 +7413,7 @@
 "camstex"
 ],
 "name": "CAMS",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|catalist": {
@@ -6528,6 +7421,7 @@
 "catalist"
 ],
 "name": "Catalist",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|cesiumastro": {
@@ -6535,6 +7429,7 @@
 "CesiumAstro"
 ],
 "name": "CesiumAstro",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|cfsenergy": {
@@ -6542,6 +7437,7 @@
 "cfsenergy"
 ],
 "name": "Commonwealth Fusion Systems",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|chirprobotics": {
@@ -6549,6 +7445,7 @@
 "chirprobotics"
 ],
 "name": "CHIRP Robotics",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|cimgroup": {
@@ -6556,6 +7453,7 @@
 "cimgroup"
 ],
 "name": "CIM Group",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|clearedge": {
@@ -6563,6 +7461,7 @@
 "clearedge"
 ],
 "name": "ClearEdge",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|clovirtualfashion": {
@@ -6570,6 +7469,7 @@
 "clovirtualfashion"
 ],
 "name": "CLO Virtual Fashion",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|colibrigroup": {
@@ -6577,6 +7477,7 @@
 "colibrigroup"
 ],
 "name": "Colibri Group",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|cologix": {
@@ -6584,6 +7485,7 @@
 "cologix"
 ],
 "name": "Cologix",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|crestoperations": {
@@ -6591,6 +7493,7 @@
 "crestoperations"
 ],
 "name": "Crest Industries",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|cscgeneration-2": {
@@ -6598,6 +7501,7 @@
 "cscgeneration-2"
 ],
 "name": "CSC Generation",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|dga": {
@@ -6605,6 +7509,7 @@
 "dga"
 ],
 "name": "Democratic Governors Association",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|diamondfoundry": {
@@ -6612,6 +7517,7 @@
 "diamondfoundry"
 ],
 "name": "Diamond Foundry",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|diversified-automation": {
@@ -6619,6 +7525,7 @@
 "diversified-automation"
 ],
 "name": "Diversified Automation",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|dnagenotek": {
@@ -6626,6 +7533,7 @@
 "dnagenotek"
 ],
 "name": "OraSure Technologies",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|dodmg": {
@@ -6633,6 +7541,7 @@
 "dodmg"
 ],
 "name": "HRL Laboratories",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|duetti": {
@@ -6640,6 +7549,7 @@
 "duetti"
 ],
 "name": "Duetti",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|dynamiccatholic": {
@@ -6647,6 +7557,7 @@
 "dynamiccatholic"
 ],
 "name": "Dynamic Catholic",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|economicmodeling": {
@@ -6654,6 +7565,7 @@
 "economicmodeling"
 ],
 "name": "Lightcast",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|ekimetrics": {
@@ -6661,6 +7573,7 @@
 "ekimetrics"
 ],
 "name": "Ekimetrics",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|ekohealth": {
@@ -6668,6 +7581,7 @@
 "ekohealth"
 ],
 "name": "Eko Health",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|emersoncollective": {
@@ -6675,6 +7589,7 @@
 "emersoncollective"
 ],
 "name": "Emerson Collective",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|endpointclinical": {
@@ -6682,6 +7597,7 @@
 "endpointclinical"
 ],
 "name": "Endpoint Clinical",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|epwealth": {
@@ -6689,6 +7605,7 @@
 "epwealth"
 ],
 "name": "EP Wealth Advisors",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|eqbank": {
@@ -6696,6 +7613,7 @@
 "eqbank"
 ],
 "name": "Equitable Bank",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|espace": {
@@ -6703,6 +7621,7 @@
 "espace"
 ],
 "name": "E-Space",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|esrtreit": {
@@ -6710,6 +7629,7 @@
 "esrtreit"
 ],
 "name": "Empire State Realty Trust",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|evr": {
@@ -6717,6 +7637,7 @@
 "evr"
 ],
 "name": "Elk Valley Resources",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|evrealty-us": {
@@ -6724,6 +7645,7 @@
 "evrealty-us"
 ],
 "name": "EV Realty",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|exowatt": {
@@ -6731,6 +7653,7 @@
 "exowatt"
 ],
 "name": "Exowatt",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|field-ai": {
@@ -6738,6 +7661,7 @@
 "field-ai"
 ],
 "name": "Field AI",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|fireworkhq": {
@@ -6745,6 +7669,7 @@
 "fireworkhq"
 ],
 "name": "Firework",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|fluxergy-2": {
@@ -6752,6 +7677,7 @@
 "fluxergy-2"
 ],
 "name": "Fluxergy",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|futo-org": {
@@ -6759,6 +7685,7 @@
 "futo-org"
 ],
 "name": "FUTO",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|genbio": {
@@ -6766,6 +7693,7 @@
 "genbio"
 ],
 "name": "GenBio AI",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|geocomply-2": {
@@ -6773,6 +7701,7 @@
 "geocomply-2"
 ],
 "name": "GeoComply",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|gomaterials": {
@@ -6780,6 +7709,7 @@
 "gomaterials"
 ],
 "name": "GoMaterials",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|great-gray-group": {
@@ -6787,6 +7717,7 @@
 "great-gray-group"
 ],
 "name": "Great Gray",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|hermeus": {
@@ -6794,6 +7725,7 @@
 "hermeus"
 ],
 "name": "Hermeus",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|humble-robotics": {
@@ -6801,6 +7733,7 @@
 "humble-robotics"
 ],
 "name": "Humble Robotics",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|ifm-us": {
@@ -6808,6 +7741,7 @@
 "ifm-us"
 ],
 "name": "Institute of Foundation Models",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|immuta": {
@@ -6815,6 +7749,7 @@
 "immuta"
 ],
 "name": "Immuta",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|intropic": {
@@ -6822,6 +7757,7 @@
 "intropic"
 ],
 "name": "Intropic",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|kabam": {
@@ -6829,6 +7765,7 @@
 "kabam"
 ],
 "name": "Kabam",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|kepler": {
@@ -6836,6 +7773,7 @@
 "kepler"
 ],
 "name": "Kepler Communications",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|kitware": {
@@ -6843,6 +7781,7 @@
 "kitware"
 ],
 "name": "Kitware",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|kpler": {
@@ -6850,6 +7789,7 @@
 "kpler"
 ],
 "name": "Kpler",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|lendbuzz": {
@@ -6857,6 +7797,7 @@
 "lendbuzz"
 ],
 "name": "Lendbuzz",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|loftorbital": {
@@ -6864,6 +7805,7 @@
 "loftorbital"
 ],
 "name": "Loft Orbital",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|machinalabs": {
@@ -6871,6 +7813,7 @@
 "MachinaLabs"
 ],
 "name": "Machina Labs",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|magnetforensics": {
@@ -6878,6 +7821,7 @@
 "magnetforensics"
 ],
 "name": "Magnet Forensics",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|make-rain": {
@@ -6885,6 +7829,7 @@
 "make-rain"
 ],
 "name": "Rainmaker",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|massschoolbuildings": {
@@ -6892,6 +7837,7 @@
 "massschoolbuildings"
 ],
 "name": "Massachusetts School Building Authority",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|matchgroup": {
@@ -6899,6 +7845,7 @@
 "matchgroup"
 ],
 "name": "Tinder",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|matillion": {
@@ -6906,6 +7853,7 @@
 "matillion"
 ],
 "name": "Matillion",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|mbrdna": {
@@ -6913,6 +7861,7 @@
 "MBRDNA"
 ],
 "name": "Mercedes-Benz",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|mirego": {
@@ -6920,6 +7869,7 @@
 "mirego"
 ],
 "name": "Mirego",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|momsmeals": {
@@ -6927,6 +7877,7 @@
 "momsmeals"
 ],
 "name": "Mom's Meals",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|multiplylabs": {
@@ -6934,6 +7885,7 @@
 "multiplylabs"
 ],
 "name": "Multiply Labs",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|neighbor": {
@@ -6941,6 +7893,7 @@
 "neighbor"
 ],
 "name": "Neighbor",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|newwesterncorporate": {
@@ -6948,6 +7901,7 @@
 "newwesterncorporate"
 ],
 "name": "New Western Acquisitions",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|nextgenfed": {
@@ -6955,6 +7909,7 @@
 "nextgenfed"
 ],
 "name": "NextGen Federal Systems",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|njstateofficeofinnovation": {
@@ -6962,6 +7917,7 @@
 "NJStateOfficeofInnovation"
 ],
 "name": "New Jersey Innovation Authority",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|nomagic": {
@@ -6969,6 +7925,7 @@
 "Nomagic"
 ],
 "name": "Nomagic",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|nuvacore": {
@@ -6976,6 +7933,7 @@
 "nuvacore"
 ],
 "name": "NUVACORE",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|palantir": {
@@ -6983,6 +7941,7 @@
 "palantir"
 ],
 "name": "Palantir",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|parallelwireless": {
@@ -6990,6 +7949,7 @@
 "parallelwireless"
 ],
 "name": "Parallel Wireless",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|patchmypc": {
@@ -6997,6 +7957,7 @@
 "patchmypc"
 ],
 "name": "Patch My PC",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|pattern": {
@@ -7004,6 +7965,7 @@
 "pattern"
 ],
 "name": "Pattern",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|pelmorex": {
@@ -7011,6 +7973,7 @@
 "pelmorex"
 ],
 "name": "Pelmorex",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|pentagrp": {
@@ -7018,6 +7981,7 @@
 "pentagrp"
 ],
 "name": "Penta Group",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|pivotal": {
@@ -7025,6 +7989,7 @@
 "pivotal"
 ],
 "name": "Pivotal Aero",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|plus-2": {
@@ -7032,6 +7997,7 @@
 "plus-2"
 ],
 "name": "PlusAI",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|prosper": {
@@ -7039,6 +8005,7 @@
 "prosper"
 ],
 "name": "Prosper Funding",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|protective": {
@@ -7046,6 +8013,7 @@
 "protective"
 ],
 "name": "Protective Life",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|quandri": {
@@ -7053,6 +8021,7 @@
 "quandri"
 ],
 "name": "Quandri",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|questanalytics": {
@@ -7060,6 +8029,7 @@
 "questanalytics"
 ],
 "name": "Quest Analytics",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|ravl_io": {
@@ -7067,6 +8037,7 @@
 "ravl_io"
 ],
 "name": "RAVL",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|reachpower": {
@@ -7074,6 +8045,7 @@
 "reachpower"
 ],
 "name": "Reach Labs",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|redsox": {
@@ -7081,6 +8053,7 @@
 "redsox"
 ],
 "name": "Major League Baseball",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|reply": {
@@ -7088,6 +8061,7 @@
 "reply"
 ],
 "name": "Reply",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|researchinnovations.com": {
@@ -7095,6 +8069,7 @@
 "researchinnovations.com"
 ],
 "name": "Research Innovations",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|rhombus-systems": {
@@ -7102,6 +8077,7 @@
 "rhombus-systems"
 ],
 "name": "Rhombus",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|rigetti": {
@@ -7109,6 +8085,7 @@
 "rigetti"
 ],
 "name": "Rigetti",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|rosaiclabs": {
@@ -7116,6 +8093,7 @@
 "rosaiclabs"
 ],
 "name": "RosaicLabs",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|runlaminar": {
@@ -7123,6 +8101,7 @@
 "runlaminar"
 ],
 "name": "Laminar",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|salesdemo-jr": {
@@ -7130,6 +8109,7 @@
 "salesdemo-jr"
 ],
 "name": "Parkdepot",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|saviynt": {
@@ -7137,6 +8117,7 @@
 "saviynt"
 ],
 "name": "Saviynt",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|sep": {
@@ -7144,6 +8125,7 @@
 "sep"
 ],
 "name": "SEP",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|shieldai": {
@@ -7151,6 +8133,7 @@
 "shieldai"
 ],
 "name": "Shield AI",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|shopback-2": {
@@ -7158,6 +8141,7 @@
 "shopback-2"
 ],
 "name": "ShopBack",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|shyftlabs": {
@@ -7165,6 +8149,7 @@
 "shyftlabs"
 ],
 "name": "ShyftLabs",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|simberobotics": {
@@ -7172,6 +8157,7 @@
 "SimbeRobotics"
 ],
 "name": "Simbe Robotics",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|solopulseco": {
@@ -7179,6 +8165,7 @@
 "solopulseco"
 ],
 "name": "SoloPulse",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|sonatype": {
@@ -7186,6 +8173,7 @@
 "sonatype"
 ],
 "name": "Sonatype",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|spawglass": {
@@ -7193,6 +8181,7 @@
 "spawglass"
 ],
 "name": "SpawGlass",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|spineandsportsmed": {
@@ -7200,6 +8189,7 @@
 "spineandsportsmed"
 ],
 "name": "SportsMed Physical Therapy",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|spotify": {
@@ -7207,6 +8197,7 @@
 "spotify"
 ],
 "name": "Spotify",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|standtogether": {
@@ -7214,6 +8205,7 @@
 "standtogether"
 ],
 "name": "Stand Together",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|stradaeducation": {
@@ -7221,6 +8213,7 @@
 "stradaeducation"
 ],
 "name": "Strada Education Foundation",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|sunsrce": {
@@ -7228,6 +8221,7 @@
 "sunsrce"
 ],
 "name": "SunSource",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|sunwatercapital": {
@@ -7235,6 +8229,7 @@
 "sunwatercapital"
 ],
 "name": "Sunwater Capital",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|syntax": {
@@ -7242,6 +8237,7 @@
 "syntax"
 ],
 "name": "Syntax",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|tahoebio-ai": {
@@ -7249,6 +8245,7 @@
 "tahoebio-ai"
 ],
 "name": "Tahoe Therapeutics",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|telesat": {
@@ -7256,6 +8253,7 @@
 "telesat"
 ],
 "name": "Telesat",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|thea.energy": {
@@ -7263,6 +8261,7 @@
 "thea.energy"
 ],
 "name": "Thea Energy",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|traackr": {
@@ -7270,6 +8269,7 @@
 "traackr"
 ],
 "name": "Traackr",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|tri": {
@@ -7277,6 +8277,7 @@
 "tri"
 ],
 "name": "Toyota Research Institute",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|until": {
@@ -7284,6 +8285,7 @@
 "until"
 ],
 "name": "UntilLabs",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|upscale-ai": {
@@ -7291,6 +8293,7 @@
 "upscale-ai"
 ],
 "name": "Upscale AI",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|veeva": {
@@ -7298,6 +8301,7 @@
 "veeva"
 ],
 "name": "Veeva Systems",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|viget": {
@@ -7305,6 +8309,7 @@
 "viget"
 ],
 "name": "Viget",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|virginiagreen": {
@@ -7312,6 +8317,7 @@
 "virginiagreen"
 ],
 "name": "Virginia Green",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|voltus": {
@@ -7319,6 +8325,7 @@
 "voltus"
 ],
 "name": "Voltus",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|waabi": {
@@ -7326,6 +8333,7 @@
 "waabi"
 ],
 "name": "Waabi",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|wepclinical": {
@@ -7333,6 +8341,7 @@
 "wepclinical"
 ],
 "name": "WEP Clinical",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|westair": {
@@ -7340,6 +8349,7 @@
 "westair"
 ],
 "name": "Western Aircraft",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|wisdomtree": {
@@ -7347,6 +8357,7 @@
 "wisdomtree"
 ],
 "name": "WisdomTree",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|woven-by-toyota": {
@@ -7354,6 +8365,7 @@
 "woven-by-toyota"
 ],
 "name": "Woven",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|xcimer": {
@@ -7361,6 +8373,7 @@
 "xcimer"
 ],
 "name": "Xcimer Energy",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|xpansiv": {
@@ -7375,6 +8388,7 @@
 "xsolla"
 ],
 "name": "Xsolla",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|zoox": {
@@ -7382,6 +8396,7 @@
 "zoox"
 ],
 "name": "Zoox",
+"read": "2026-12-30",
 "sys": "lever"
 },
 "lever|zushealth": {
@@ -7397,6 +8412,7 @@
 "CX_3"
 ],
 "name": "Standard Aero",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ebcs.fa.em2.oraclecloud.com|cx_1": {
@@ -7405,6 +8421,7 @@
 "CX_1"
 ],
 "name": "Arcadis",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ebfr.fa.us2.oraclecloud.com|jobs": {
@@ -7413,6 +8430,7 @@
 "jobs"
 ],
 "name": "Oceaneering",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ebgj.fa.us2.oraclecloud.com|cx_1": {
@@ -7421,6 +8439,7 @@
 "CX_1"
 ],
 "name": "Pella",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ebwb.fa.us2.oraclecloud.com|cx": {
@@ -7429,6 +8448,7 @@
 "CX"
 ],
 "name": "Hologic",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ebwg.fa.us2.oraclecloud.com|cx": {
@@ -7437,6 +8457,7 @@
 "CX"
 ],
 "name": "ACI Worldwide ",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ebwh.fa.us2.oraclecloud.com|cx_1001": {
@@ -7445,6 +8466,7 @@
 "CX_1001"
 ],
 "name": "Macy's",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ebxr.fa.us2.oraclecloud.com|cx_1": {
@@ -7453,6 +8475,7 @@
 "CX_1"
 ],
 "name": "DTCC",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ebxs.fa.us2.oraclecloud.com|cx_2": {
@@ -7461,6 +8484,7 @@
 "CX_2"
 ],
 "name": "Michael Baker International",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ecge.fa.us2.oraclecloud.com|cx_1003": {
@@ -7469,6 +8493,7 @@
 "CX_1003"
 ],
 "name": "Blue Shield of California",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ecnf.fa.us2.oraclecloud.com|cx": {
@@ -7477,6 +8502,7 @@
 "CX"
 ],
 "name": "Tradeweb",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ecqf.fa.em2.oraclecloud.com|ipsoscareers": {
@@ -7485,6 +8511,7 @@
 "IpsosCareers"
 ],
 "name": "Ipsos",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ecyq.fa.em2.oraclecloud.com|cx_1": {
@@ -7493,6 +8520,7 @@
 "CX_1"
 ],
 "name": "DNV",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|edbz.fa.us2.oraclecloud.com|cx": {
@@ -7501,6 +8529,7 @@
 "CX"
 ],
 "name": "Texas Instruments",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|edix.fa.us2.oraclecloud.com|cx_1": {
@@ -7509,6 +8538,7 @@
 "CX_1"
 ],
 "name": "Corsair",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|edqo.fa.us2.oraclecloud.com|cx_3001": {
@@ -7517,6 +8547,7 @@
 "CX_3001"
 ],
 "name": "ITC Holdings",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|edqv.fa.us2.oraclecloud.com|cx": {
@@ -7525,6 +8556,7 @@
 "CX"
 ],
 "name": "GCI",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|edxn.fa.us2.oraclecloud.com|cx_5001": {
@@ -7533,6 +8565,7 @@
 "CX_5001"
 ],
 "name": "Boston Properties",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eedu.fa.em3.oraclecloud.com|cx_1003": {
@@ -7541,6 +8574,7 @@
 "CX_1003"
 ],
 "name": "WTW",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eeho.fa.us2.oraclecloud.com|cx_45001": {
@@ -7549,6 +8583,7 @@
 "CX_45001"
 ],
 "name": "Oracle",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eevd.fa.us6.oraclecloud.com|cx_1": {
@@ -7557,6 +8592,7 @@
 "CX_1"
 ],
 "name": "Hearst",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eewl.fa.us6.oraclecloud.com|cx": {
@@ -7565,6 +8601,7 @@
 "CX"
 ],
 "name": "Sundt",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eexs.fa.us2.oraclecloud.com|greenwoodvillagesouth": {
@@ -7573,6 +8610,7 @@
 "GreenwoodVillageSouth"
 ],
 "name": "Greenwood Village South",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eezy.fa.ca2.oraclecloud.com|cx": {
@@ -7581,6 +8619,7 @@
 "CX"
 ],
 "name": "ATCO",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|efds.fa.em5.oraclecloud.com|cx_1": {
@@ -7589,6 +8628,7 @@
 "CX_1"
 ],
 "name": "Ford Motor Company",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|efet.fa.us2.oraclecloud.com|cx_1009": {
@@ -7597,6 +8637,7 @@
 "CX_1009"
 ],
 "name": "Hilton Worldwide",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|efsp.fa.us6.oraclecloud.com|cx": {
@@ -7605,6 +8646,7 @@
 "CX"
 ],
 "name": "Hoffman Construction",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|egay.fa.us6.oraclecloud.com|cx_4001": {
@@ -7613,6 +8655,7 @@
 "CX_4001"
 ],
 "name": "NOV",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|egmn.fa.us2.oraclecloud.com|harmonic": {
@@ -7621,6 +8664,7 @@
 "Harmonic"
 ],
 "name": "Harmonic",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|egsd.fa.us2.oraclecloud.com|cx": {
@@ -7629,6 +8673,7 @@
 "CX"
 ],
 "name": "The State Bar of California",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|egua.fa.us2.oraclecloud.com|cx_1": {
@@ -7637,6 +8682,7 @@
 "CX_1"
 ],
 "name": "Conduent",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|egud.fa.us2.oraclecloud.com|cx_1": {
@@ -7645,6 +8691,7 @@
 "CX_1"
 ],
 "name": "AutoZone",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|egug.fa.us2.oraclecloud.com|cx_1": {
@@ -7653,6 +8700,7 @@
 "CX_1"
 ],
 "name": "American Express",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|egup.fa.us2.oraclecloud.com|cx": {
@@ -7661,6 +8709,7 @@
 "CX"
 ],
 "name": "Vertiv",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ehac.fa.us6.oraclecloud.com|cx_1": {
@@ -7669,6 +8718,7 @@
 "CX_1"
 ],
 "name": "Williams-Sonoma",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ehpv.fa.em2.oraclecloud.com|cx_1": {
@@ -7677,6 +8727,7 @@
 "CX_1"
 ],
 "name": "DP World",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ehtl.fa.us6.oraclecloud.com|cx": {
@@ -7685,6 +8736,7 @@
 "CX"
 ],
 "name": "Resideo",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ehzq.fa.us2.oraclecloud.com|cx_1": {
@@ -7693,6 +8745,7 @@
 "CX_1"
 ],
 "name": "Grant Thornton",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eicl.fa.em5.oraclecloud.com|corp": {
@@ -7701,6 +8754,7 @@
 "CORP"
 ],
 "name": "Carnival Corporation",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eihu.fa.us8.oraclecloud.com|cx": {
@@ -7709,6 +8763,7 @@
 "CX"
 ],
 "name": "SAIC",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ejhp.fa.us6.oraclecloud.com|cx_2": {
@@ -7717,6 +8772,7 @@
 "CX_2"
 ],
 "name": "Sherwin-Williams",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ejia.fa.us6.oraclecloud.com|cx_1001": {
@@ -7725,6 +8781,7 @@
 "CX_1001"
 ],
 "name": "S&C Electric Company",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ejko.fa.us2.oraclecloud.com|cx_2": {
@@ -7733,6 +8790,7 @@
 "CX_2"
 ],
 "name": "Emergent Holdings",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ejko.fa.us2.oraclecloud.com|cx_3": {
@@ -7741,6 +8799,7 @@
 "CX_3"
 ],
 "name": "Blue Cross Blue Shield of Michigan",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ejov.fa.ca2.oraclecloud.com|cx": {
@@ -7749,6 +8808,7 @@
 "CX"
 ],
 "name": "GHD",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ejta.fa.us6.oraclecloud.com|cx_2001": {
@@ -7757,6 +8817,7 @@
 "CX_2001"
 ],
 "name": "Fortive",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ekbq.fa.em2.oraclecloud.com|cx_2": {
@@ -7765,6 +8826,7 @@
 "CX_2"
 ],
 "name": "Schroders",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ekiz.fa.em2.oraclecloud.com|cx": {
@@ -7773,6 +8835,7 @@
 "CX"
 ],
 "name": "Carmeuse",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ekkf.fa.em2.oraclecloud.com|cx": {
@@ -7781,6 +8844,7 @@
 "CX"
 ],
 "name": "Samsonite",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ekkh.fa.us2.oraclecloud.com|cx_2002": {
@@ -7789,6 +8853,7 @@
 "CX_2002"
 ],
 "name": "Hormel Foods",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ekmu.fa.em3.oraclecloud.com|cx_6009": {
@@ -7797,6 +8862,7 @@
 "CX_6009"
 ],
 "name": "Fife Council",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eljs.fa.us2.oraclecloud.com|cx": {
@@ -7805,6 +8871,7 @@
 "CX"
 ],
 "name": "Tiffany & Co.",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|elvp.fa.us2.oraclecloud.com|cx_1001": {
@@ -7813,6 +8880,7 @@
 "CX_1001"
 ],
 "name": "City of Greeley",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|elxb.fa.us2.oraclecloud.com|cx": {
@@ -7821,6 +8889,7 @@
 "CX"
 ],
 "name": "DC Water",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|elxw.fa.em3.oraclecloud.com|cx_1001": {
@@ -7829,6 +8898,7 @@
 "CX_1001"
 ],
 "name": "The University of Edinburgh",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|elyq.fa.em3.oraclecloud.com|cx": {
@@ -7837,6 +8907,7 @@
 "CX"
 ],
 "name": "Newham",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|emcm.fa.us2.oraclecloud.com|wmcareers": {
@@ -7845,6 +8916,7 @@
 "WMCareers"
 ],
 "name": "Waste Management",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|emit.fa.ca3.oraclecloud.com|cx_2001": {
@@ -7853,6 +8925,7 @@
 "CX_2001"
 ],
 "name": "WSP",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|emje.fa.us6.oraclecloud.com|cx_1001": {
@@ -7861,6 +8934,7 @@
 "CX_1001"
 ],
 "name": "Southern Company",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|emqz.fa.us2.oraclecloud.com|cx_1": {
@@ -7869,6 +8943,7 @@
 "CX_1"
 ],
 "name": "Wayne County",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eoce.fa.em3.oraclecloud.com|cx_1004": {
@@ -7877,6 +8952,7 @@
 "CX_1004"
 ],
 "name": "Suffolk County",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eodr.fa.us2.oraclecloud.com|cx_1001": {
@@ -7885,6 +8961,7 @@
 "CX_1001"
 ],
 "name": "Tenet Healthcare",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eofe.fa.us2.oraclecloud.com|cx_1001": {
@@ -7893,6 +8970,7 @@
 "CX_1001"
 ],
 "name": "BNY",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eoje.fa.us2.oraclecloud.com|cx_1001": {
@@ -7901,6 +8979,7 @@
 "CX_1001"
 ],
 "name": "Black Box",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|eppr.fa.us2.oraclecloud.com|cx_2": {
@@ -7909,6 +8988,7 @@
 "CX_2"
 ],
 "name": "Northwell Health",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|epyc.fa.us2.oraclecloud.com|cx_1001": {
@@ -7917,6 +8997,7 @@
 "CX_1001"
 ],
 "name": "Clean Harbors",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|erqh.fa.us2.oraclecloud.com|cx_1001": {
@@ -7925,6 +9006,7 @@
 "CX_1001"
 ],
 "name": "Atlantic Health System",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|etyy.fa.ap2.oraclecloud.com|cx_1": {
@@ -7933,6 +9015,7 @@
 "CX_1"
 ],
 "name": "Kulicke & Soffa",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ewvl.fa.us8.oraclecloud.com|cx_1": {
@@ -7941,6 +9024,7 @@
 "CX_1"
 ],
 "name": "Savannah River National Laboratory",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com|cx": {
@@ -7949,6 +9033,7 @@
 "CX"
 ],
 "name": "Mapei",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com|csxcareers": {
@@ -7957,6 +9042,7 @@
 "CSXCareers"
 ],
 "name": "CSX",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-epzg-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -7965,6 +9051,7 @@
 "CX_1"
 ],
 "name": "Brent Council",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -7973,6 +9060,7 @@
 "CX_1"
 ],
 "name": "Hunt Oil Company",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -7981,6 +9069,7 @@
 "CX_1"
 ],
 "name": "ADT",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-errt-saasfaprod1.fa.ocs.oraclecloud.com|cx_2001": {
@@ -7989,6 +9078,7 @@
 "CX_2001"
 ],
 "name": "SCOR",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com|cx_2": {
@@ -7997,6 +9087,7 @@
 "CX_2"
 ],
 "name": "Photon",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8005,6 +9096,7 @@
 "CX_1"
 ],
 "name": "First Solar",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8013,6 +9105,7 @@
 "CX_1"
 ],
 "name": "Montenson",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8021,6 +9114,7 @@
 "CX_1"
 ],
 "name": "Cummins",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-essf-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8029,6 +9123,7 @@
 "CX_1"
 ],
 "name": "Berkshire Hathaway Energy",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com|nfcu": {
@@ -8037,6 +9132,7 @@
 "nfcu"
 ],
 "name": "Navy Federal",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-etum-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8045,6 +9141,7 @@
 "CX_1"
 ],
 "name": "GuideWell Mutual",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-eups-saasfaprod1.fa.ocs.oraclecloud.com|ulsolutionscareers": {
@@ -8053,6 +9150,7 @@
 "ULSolutionsCareers"
 ],
 "name": "UL Solutions",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8061,6 +9159,7 @@
 "CX_1"
 ],
 "name": "Mayo Clinic",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8069,6 +9168,7 @@
 "CX_1"
 ],
 "name": "Citco",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8077,6 +9177,7 @@
 "CX_1"
 ],
 "name": "BGIS",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8085,6 +9186,7 @@
 "CX_1"
 ],
 "name": "Nokia",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8093,6 +9195,7 @@
 "CX_1"
 ],
 "name": "University of Maine - Presque Isle",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com|cx_2001": {
@@ -8101,6 +9204,7 @@
 "CX_2001"
 ],
 "name": "Chubb",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com|cx_2": {
@@ -8109,6 +9213,7 @@
 "CX_2"
 ],
 "name": "EXL",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8117,6 +9222,7 @@
 "CX_1"
 ],
 "name": "Verisk",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com|cx_26": {
@@ -8125,6 +9231,7 @@
 "CX_26"
 ],
 "name": "Duracell",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-exby-saasfaprod1.fa.ocs.oraclecloud.com|cx_1013": {
@@ -8133,6 +9240,7 @@
 "CX_1013"
 ],
 "name": "BC Pensions",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com|staplesinc": {
@@ -8141,6 +9249,7 @@
 "StaplesInc"
 ],
 "name": "Staples",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-exjq-saasfaprod1.fa.ocs.oraclecloud.com|shein": {
@@ -8149,6 +9258,7 @@
 "SHEIN"
 ],
 "name": "SHEIN",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-exki-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8157,6 +9267,7 @@
 "CX_1"
 ],
 "name": "Fanatics",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-exkk-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8165,6 +9276,7 @@
 "CX_1"
 ],
 "name": "Arlington County VA",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-extu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8173,6 +9285,7 @@
 "CX_1"
 ],
 "name": "Akamai Technologies",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-exty-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8181,6 +9294,7 @@
 "CX_1"
 ],
 "name": "Howmet Aerospace",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1": {
@@ -8189,6 +9303,7 @@
 "CX_1"
 ],
 "name": "GM financial",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hbbq.fa.us2.oraclecloud.com|cx_1": {
@@ -8197,6 +9312,7 @@
 "CX_1"
 ],
 "name": "American Bureau of Shipping",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hccz.fa.em3.oraclecloud.com|cx_2": {
@@ -8205,6 +9321,7 @@
 "CX_2"
 ],
 "name": "Pearson",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hcgn.fa.us2.oraclecloud.com|cx_1": {
@@ -8213,6 +9330,7 @@
 "CX_1"
 ],
 "name": "Citizens Financial Group",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hcjy.fa.us2.oraclecloud.com|cx_1": {
@@ -8221,6 +9339,7 @@
 "CX_1"
 ],
 "name": "Cooper Companies",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hckd.fa.us2.oraclecloud.com|cx_1": {
@@ -8229,6 +9348,7 @@
 "CX_1"
 ],
 "name": "Molina Healthcare",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hckz.fa.us2.oraclecloud.com|cx_1": {
@@ -8237,6 +9357,7 @@
 "CX_1"
 ],
 "name": "Seaspan",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hcor.fa.us2.oraclecloud.com|cx_1": {
@@ -8245,6 +9366,7 @@
 "CX_1"
 ],
 "name": "Midmark ",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hctz.fa.us2.oraclecloud.com|cx_1001": {
@@ -8253,6 +9375,7 @@
 "CX_1001"
 ],
 "name": "onsemi",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hcwp.fa.us2.oraclecloud.com|cx_1": {
@@ -8261,6 +9384,7 @@
 "CX_1"
 ],
 "name": "Coherent ",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hdde.fa.us2.oraclecloud.com|cx": {
@@ -8269,6 +9393,7 @@
 "CX"
 ],
 "name": "Rheem",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hdep.fa.us2.oraclecloud.com|cx": {
@@ -8277,6 +9402,7 @@
 "CX"
 ],
 "name": "Digital Realty",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hdhl.fa.us6.oraclecloud.com|cx_1": {
@@ -8285,6 +9411,7 @@
 "CX_1"
 ],
 "name": "Stantec",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hdjq.fa.us2.oraclecloud.com|cx_1": {
@@ -8293,6 +9420,7 @@
 "CX_1"
 ],
 "name": "Emerson Electric",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hdks.fa.ca2.oraclecloud.com|cx_1": {
@@ -8301,6 +9429,7 @@
 "CX_1"
 ],
 "name": "Definity Financial",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hdnn.fa.us6.oraclecloud.com|cx": {
@@ -8309,6 +9438,7 @@
 "CX"
 ],
 "name": "Arconic",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hdow.fa.us6.oraclecloud.com|cx_1001": {
@@ -8317,6 +9447,7 @@
 "CX_1001"
 ],
 "name": "Newmark Group",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|hdow.fa.us6.oraclecloud.com|cx_1003": {
@@ -8325,6 +9456,7 @@
 "CX_1003"
 ],
 "name": "Cantor Fitzgerald",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|iadugs.fa.ocs.oraclecloud.com|cx_1001": {
@@ -8333,6 +9465,7 @@
 "CX_1001"
 ],
 "name": "Legrand",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|iawmqy.fa.ocs.oraclecloud.com|careers": {
@@ -8341,6 +9474,7 @@
 "careers"
 ],
 "name": "Dell Technologies",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|iaziqy.fa.ocs.oraclecloud.com|cx_1": {
@@ -8349,6 +9483,7 @@
 "CX_1"
 ],
 "name": "Uber",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ibqbjb.fa.ocs.oraclecloud.com|honeywell": {
@@ -8357,6 +9492,7 @@
 "Honeywell"
 ],
 "name": "Honeywell",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|ibwujb.fa.ocs.oraclecloud.com|cx_1001": {
@@ -8365,6 +9501,7 @@
 "CX_1001"
 ],
 "name": "Ralliant",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|icbpjb.fa.ocs.oraclecloud.com|lazardprofessionalcareers": {
@@ -8373,6 +9510,7 @@
 "LazardProfessionalCareers"
 ],
 "name": "Lazard",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|icfcjb.fa.ocs.oraclecloud.com|aerospace": {
@@ -8381,6 +9519,7 @@
 "Aerospace"
 ],
 "name": "Honeywell Aerospace",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "oracle|jpmc.fa.oraclecloud.com|cx_1001": {
@@ -8389,6 +9528,7 @@
 "CX_1001"
 ],
 "name": "JP Morgan Chase",
+"read": "2026-12-30",
 "sys": "oracle"
 },
 "smart|abbvie": {
@@ -8396,6 +9536,7 @@
 "AbbVie"
 ],
 "name": "AbbVie",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|accellearning": {
@@ -8403,6 +9544,7 @@
 "AccelLearning"
 ],
 "name": "Accel Learning",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|acumatica": {
@@ -8410,6 +9552,7 @@
 "Acumatica"
 ],
 "name": "Acumatica",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|aecom2": {
@@ -8417,6 +9560,7 @@
 "AECOM2"
 ],
 "name": "AECOM",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|aerovect": {
@@ -8424,6 +9568,7 @@
 "AeroVect"
 ],
 "name": "AeroVect",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|agtechnologies1": {
@@ -8431,6 +9576,7 @@
 "AGTechnologies1"
 ],
 "name": "AG Technologies",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|ajbell1": {
@@ -8438,6 +9584,7 @@
 "AJBell1"
 ],
 "name": "AJ Bell",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|analysysmason1": {
@@ -8445,6 +9592,7 @@
 "AnalysysMason1"
 ],
 "name": "Analysys Mason",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|apexcleanenergy": {
@@ -8452,6 +9600,7 @@
 "ApexCleanEnergy"
 ],
 "name": "Apex Clean Energy",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|aristanetworks": {
@@ -8459,6 +9608,7 @@
 "AristaNetworks"
 ],
 "name": "Arista Networks",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|atriagroupllc": {
@@ -8466,6 +9616,7 @@
 "AtriaGroupLLC"
 ],
 "name": "Atria Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|augsburguniversity-minneapolismn": {
@@ -8473,6 +9624,7 @@
 "AugsburgUniversity-MinneapolisMN"
 ],
 "name": "Augsburg University",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|averydennison": {
@@ -8480,6 +9632,7 @@
 "AveryDennison"
 ],
 "name": "Avery Dennison",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|axleinformaticsllc": {
@@ -8487,6 +9640,7 @@
 "AxleInformaticsLLC"
 ],
 "name": "Axle",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|bertelsmann-jobs": {
@@ -8494,6 +9648,7 @@
 "Bertelsmann-Jobs"
 ],
 "name": "Bertelsmann",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|beumergroup1": {
@@ -8501,6 +9656,7 @@
 "BEUMERGroup1"
 ],
 "name": "BEUMER Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|boschgroup": {
@@ -8508,6 +9664,7 @@
 "BoschGroup"
 ],
 "name": "Robert Bosch Venture Capital",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|canva": {
@@ -8515,6 +9672,7 @@
 "Canva"
 ],
 "name": "Canva",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|captechconsulting": {
@@ -8522,6 +9680,7 @@
 "CapTechConsulting"
 ],
 "name": "CapTech Consulting",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|carlisle": {
@@ -8529,6 +9688,7 @@
 "Carlisle"
 ],
 "name": "Carlisle Companies",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|cityofcampbellriver": {
@@ -8536,6 +9696,7 @@
 "CityOfCampbellRiver"
 ],
 "name": "City of Campbell River",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|cityofphiladelphia": {
@@ -8543,6 +9704,7 @@
 "CityofPhiladelphia"
 ],
 "name": "City of Philadelphia",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|clinicalink": {
@@ -8550,6 +9712,7 @@
 "ClinicalInk"
 ],
 "name": "Clinical Ink",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|continental": {
@@ -8557,6 +9720,7 @@
 "Continental"
 ],
 "name": "Continental",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|crowninnovationsinc": {
@@ -8564,6 +9728,7 @@
 "CrownInnovationsInc"
 ],
 "name": "Crown Innovations",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|customshow": {
@@ -8571,6 +9736,7 @@
 "CustomShow"
 ],
 "name": "Zoomifier",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|dexterra": {
@@ -8578,6 +9744,7 @@
 "Dexterra"
 ],
 "name": "Dexterra Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|dpdgroupuk1": {
@@ -8585,6 +9752,7 @@
 "DPDGroupUK1"
 ],
 "name": "DPD UK",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|edf-uk": {
@@ -8592,6 +9760,7 @@
 "EDF-UK"
 ],
 "name": "EDF Energy",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|egisgroup": {
@@ -8599,6 +9768,7 @@
 "EgisGroup"
 ],
 "name": "Egis Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|encephaloinvestments": {
@@ -8606,6 +9776,7 @@
 "EncephaloInvestments"
 ],
 "name": "Encephalo Investments",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|eurofins": {
@@ -8613,6 +9784,7 @@
 "Eurofins"
 ],
 "name": "Eurofins",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|eversana1": {
@@ -8620,6 +9792,7 @@
 "EVERSANA1"
 ],
 "name": "EVERSANA",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|fanniemae1sb": {
@@ -8627,6 +9800,7 @@
 "FannieMae1SB"
 ],
 "name": "Fannie Mae",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|flywire1": {
@@ -8634,6 +9808,7 @@
 "Flywire1"
 ],
 "name": "Flywire",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|fortunebrands": {
@@ -8641,6 +9816,7 @@
 "FortuneBrands"
 ],
 "name": "Fortune Brands",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|freshworks": {
@@ -8648,6 +9824,7 @@
 "Freshworks"
 ],
 "name": "Freshworks",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|gdmsi": {
@@ -8655,6 +9832,7 @@
 "GDMSI"
 ],
 "name": "General Dynamics UK",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|harvarduniversity": {
@@ -8662,6 +9840,7 @@
 "HarvardUniversity"
 ],
 "name": "Harvard University",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|henryfordhealth1": {
@@ -8669,6 +9848,7 @@
 "HenryFordHealth1"
 ],
 "name": "Henry Ford Health",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|hirevue": {
@@ -8676,6 +9856,7 @@
 "HireVue"
 ],
 "name": "HireVue",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|huckadventures": {
@@ -8683,6 +9864,7 @@
 "HuckAdventures"
 ],
 "name": "Huck Adventures",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|iflip4": {
@@ -8690,6 +9872,7 @@
 "iFLIP4"
 ],
 "name": "iFLIP4",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|inbulkscorp": {
@@ -8697,6 +9880,7 @@
 "InbulksCorp"
 ],
 "name": "Inbulks",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|infinitequant": {
@@ -8704,6 +9888,7 @@
 "InfiniteQuant"
 ],
 "name": "InfiniteQuant",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|intelerad": {
@@ -8711,6 +9896,7 @@
 "Intelerad"
 ],
 "name": "Intelerad",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|interco": {
@@ -8718,6 +9904,7 @@
 "Interco"
 ],
 "name": "Interco",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|intuitive": {
@@ -8725,6 +9912,7 @@
 "Intuitive"
 ],
 "name": "Intuitive Surgical",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|kansheinfotech": {
@@ -8732,6 +9920,7 @@
 "KansheInfotech"
 ],
 "name": "Kanshe Infotech",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|keenfinity": {
@@ -8739,6 +9928,7 @@
 "Keenfinity"
 ],
 "name": "Keenfinity",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|kelvionholdinggmbh": {
@@ -8746,6 +9936,7 @@
 "KelvionHoldingGmbH"
 ],
 "name": "Kelvion",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|klick1": {
@@ -8753,6 +9944,7 @@
 "Klick1"
 ],
 "name": "Klick",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|knobelsdorffenterprises": {
@@ -8760,6 +9952,7 @@
 "KnobelsdorffEnterprises"
 ],
 "name": "Knobelsdorff Enterprises",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|kostalgroup": {
@@ -8767,6 +9960,7 @@
 "KOSTALGroup"
 ],
 "name": "KOSTAL Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|legalandgeneral": {
@@ -8774,6 +9968,7 @@
 "LegalAndGeneral"
 ],
 "name": "Legal & General",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|leger2": {
@@ -8781,6 +9976,7 @@
 "Leger2"
 ],
 "name": "Léger",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|linkedin3": {
@@ -8788,6 +9984,7 @@
 "LinkedIn3"
 ],
 "name": "LinkedIn",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|llnl": {
@@ -8795,6 +9992,7 @@
 "LLNL"
 ],
 "name": "Lawrence Livermore National Laboratory (LLNL)",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|loram1": {
@@ -8802,6 +10000,7 @@
 "Loram1"
 ],
 "name": "Loram",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|luxemediallc": {
@@ -8809,6 +10008,7 @@
 "LuxeMediaLLC"
 ],
 "name": "Felix Magazine",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|m3usa": {
@@ -8816,6 +10016,7 @@
 "M3USA"
 ],
 "name": "M3USA",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|mapjectscom": {
@@ -8823,6 +10024,7 @@
 "Mapjectscom"
 ],
 "name": "Mapjects",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|mcwaneinc": {
@@ -8830,6 +10032,7 @@
 "McWaneInc"
 ],
 "name": "McWane",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|nbcuniversal3": {
@@ -8837,6 +10040,7 @@
 "NBCUniversal3"
 ],
 "name": "NBCUniversal",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|necsws": {
@@ -8844,6 +10048,7 @@
 "NECSWS"
 ],
 "name": "NEC Software Solutions",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|netcompany1": {
@@ -8851,6 +10056,7 @@
 "Netcompany1"
 ],
 "name": "Netcompany",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|nexthink": {
@@ -8858,6 +10064,7 @@
 "Nexthink"
 ],
 "name": "Nexthink",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|nielseniq": {
@@ -8865,6 +10072,7 @@
 "NielsenIQ"
 ],
 "name": "NielsenIQ",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|ournationalconversation": {
@@ -8872,6 +10080,7 @@
 "OurNationalConversation"
 ],
 "name": "Our National Conversation",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|oxfamamerica2": {
@@ -8879,6 +10088,7 @@
 "OxfamAmerica2"
 ],
 "name": "Oxfam International",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|paconsulting": {
@@ -8886,6 +10096,7 @@
 "PAConsulting"
 ],
 "name": "PA Consulting",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|pilotcompany": {
@@ -8893,6 +10104,7 @@
 "PilotCompany"
 ],
 "name": "Pilot Company",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|pyrotek3": {
@@ -8900,6 +10112,7 @@
 "Pyrotek3"
 ],
 "name": "Pyrotek",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|qsl": {
@@ -8907,6 +10120,7 @@
 "QSL"
 ],
 "name": "QSL",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|redbull": {
@@ -8914,6 +10128,7 @@
 "RedBull"
 ],
 "name": "Red Bull",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|redwingshoecompany": {
@@ -8921,6 +10136,7 @@
 "RedWingShoeCompany"
 ],
 "name": "Red Wing Shoe Company",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|regdeskinc": {
@@ -8928,6 +10144,7 @@
 "RegDeskInc"
 ],
 "name": "RegDesk",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|renesaselectronics": {
@@ -8935,6 +10152,7 @@
 "RenesasElectronics"
 ],
 "name": "Renesas Electronics",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|resultant": {
@@ -8942,6 +10160,7 @@
 "Resultant"
 ],
 "name": "Resultant",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|rrdonnelley": {
@@ -8949,6 +10168,7 @@
 "RRDonnelley"
 ],
 "name": "RR Donnelley",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|rrsgroup": {
@@ -8956,6 +10176,7 @@
 "RRSGroup"
 ],
 "name": "RRS Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|sandisk": {
@@ -8963,6 +10184,7 @@
 "Sandisk"
 ],
 "name": "Sandisk",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|servicenow": {
@@ -8970,6 +10192,7 @@
 "ServiceNow"
 ],
 "name": "ServiceNow",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|sgs": {
@@ -8977,6 +10200,7 @@
 "SGS"
 ],
 "name": "Société Générale de Surveillance (SGS)",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|shawbrook": {
@@ -8984,6 +10208,7 @@
 "Shawbrook"
 ],
 "name": "Shawbrook",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|sightcall": {
@@ -8991,6 +10216,7 @@
 "SightCall"
 ],
 "name": "SightCall",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|sikaag": {
@@ -8998,6 +10224,7 @@
 "SikaAG"
 ],
 "name": "Sika",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|skyward1": {
@@ -9005,6 +10232,7 @@
 "Skyward1"
 ],
 "name": "Skyward",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|smithsgroup2": {
@@ -9012,6 +10240,7 @@
 "SmithsGroup2"
 ],
 "name": "Smiths Detection Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|socotecukireland": {
@@ -9019,6 +10248,7 @@
 "SOCOTECUKIreland"
 ],
 "name": "SOCOTEC UK & Ireland",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|solidigm": {
@@ -9026,6 +10256,7 @@
 "Solidigm"
 ],
 "name": "Solidigm",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|somfygroup": {
@@ -9033,6 +10264,7 @@
 "somfygroup"
 ],
 "name": "SOMFY Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|springventuregroup1": {
@@ -9040,6 +10272,7 @@
 "SpringVentureGroup1"
 ],
 "name": "Spring Venture Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|stemxpert1": {
@@ -9047,6 +10280,7 @@
 "StemXpert1"
 ],
 "name": "STEM Xpert",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|syngentagroup": {
@@ -9054,6 +10288,7 @@
 "SyngentaGroup"
 ],
 "name": "Syngenta Group",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|tbd20261012crowninnovationsinc": {
@@ -9061,6 +10296,7 @@
 "TBD20261012CrownInnovationsInc"
 ],
 "name": "Crown Innovations",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|techo-bloc": {
@@ -9068,6 +10304,7 @@
 "techo-bloc"
 ],
 "name": "Techo-Bloc",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|thewonderfulcompany": {
@@ -9075,6 +10312,7 @@
 "TheWonderfulCompany"
 ],
 "name": "The Wonderful Company",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|ttp1": {
@@ -9082,6 +10320,7 @@
 "TTP1"
 ],
 "name": "TTP",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|turnertownsend": {
@@ -9089,6 +10328,7 @@
 "TurnerTownsend"
 ],
 "name": "Turner & Townsend",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|ubisoft2": {
@@ -9096,6 +10336,7 @@
 "Ubisoft2"
 ],
 "name": "Ubisoft",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|ukatomicenergyauthority": {
@@ -9103,6 +10344,7 @@
 "UKAtomicEnergyAuthority"
 ],
 "name": "UK Atomic Energy Authority",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|universityhealthnetwork": {
@@ -9110,6 +10352,7 @@
 "UniversityHealthNetwork"
 ],
 "name": "University Health Network",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|veolia": {
@@ -9117,6 +10360,7 @@
 "Veolia"
 ],
 "name": "Veolia",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|veoliaenvironnementsa": {
@@ -9124,6 +10368,7 @@
 "VeoliaEnvironnementSA"
 ],
 "name": "Veolia",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|videotron": {
@@ -9131,6 +10376,7 @@
 "Videotron"
 ],
 "name": "Videotron",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|vusiongroupsa": {
@@ -9138,6 +10384,7 @@
 "VusionGroupSA"
 ],
 "name": "Vusion",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|vwhcapitalmanagementlp": {
@@ -9145,6 +10392,7 @@
 "VWHCapitalManagementLP"
 ],
 "name": "VWH Capital Management",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|wabashvalleypoweralliance": {
@@ -9152,6 +10400,7 @@
 "WabashValleyPowerAlliance"
 ],
 "name": "Wabash Valley Power Alliance",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|wabtec": {
@@ -9159,6 +10408,7 @@
 "Wabtec"
 ],
 "name": "Wabtec",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|wellmarkinc": {
@@ -9166,6 +10416,7 @@
 "WellmarkInc"
 ],
 "name": "Wellmark",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|westerndigital": {
@@ -9173,6 +10424,7 @@
 "WesternDigital"
 ],
 "name": "Western Digital",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|williamsracing": {
@@ -9180,6 +10432,7 @@
 "WilliamsRacing"
 ],
 "name": "Williams Racing",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|winsupply1": {
@@ -9187,6 +10440,7 @@
 "Winsupply1"
 ],
 "name": "Winsupply",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "smart|wise": {
@@ -9194,6 +10448,7 @@
 "Wise"
 ],
 "name": "Wise",
+"read": "2026-12-30",
 "sys": "smart"
 },
 "workday|3m|wd1|search": {
@@ -9203,6 +10458,7 @@
 "Search"
 ],
 "name": "3M",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aaaie|wd1|csaacareers2": {
@@ -9212,6 +10468,7 @@
 "CSAACareers2"
 ],
 "name": "CSAA Insurance Group",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aah|wd5|external": {
@@ -9230,6 +10487,7 @@
 "search"
 ],
 "name": "Piedmont Airlines",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aba|wd1|aba": {
@@ -9239,6 +10497,7 @@
 "aba"
 ],
 "name": "American Bankers Association",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|abbott|wd5|abbottcareers": {
@@ -9248,6 +10507,7 @@
 "abbottcareers"
 ],
 "name": "Abbott",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|abb|wd3|external_career_page": {
@@ -9266,6 +10526,7 @@
 "abcampuscareers"
 ],
 "name": "AllianceBernstein",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|abinbev|wd1|usa": {
@@ -9275,6 +10536,7 @@
 "USA"
 ],
 "name": "Anheuser-Busch",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|accenture|wd103|accenturecareers": {
@@ -9311,6 +10573,7 @@
 "careers"
 ],
 "name": "AAA Club Alliance",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|acxiomllc|wd5|acxiomusa": {
@@ -9320,6 +10583,7 @@
 "AcxiomUSA"
 ],
 "name": "Acxiom",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|adobe|wd5|external_experienced": {
@@ -9329,6 +10593,7 @@
 "external_experienced"
 ],
 "name": "Adobe",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|advanceauto|wd5|advanceexternalcareers": {
@@ -9338,6 +10603,7 @@
 "advanceexternalcareers"
 ],
 "name": "Advance Auto Parts",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aep|wd1|aepcareersite": {
@@ -9347,6 +10613,7 @@
 "AEPCareerSite"
 ],
 "name": "American Electric Power",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aero|wd5|external": {
@@ -9356,6 +10623,7 @@
 "external"
 ],
 "name": "The Aerospace Corporation",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aes|wd1|aes_us": {
@@ -9365,6 +10633,7 @@
 "AES_US"
 ],
 "name": "AES",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aggreko|wd3|aggreko_careers_1": {
@@ -9383,6 +10652,7 @@
 "Agilent_Student_Careers"
 ],
 "name": "Agilent Technologies",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|ag|wd3|airbus": {
@@ -9419,6 +10689,7 @@
 "AIMCoCareers"
 ],
 "name": "Alberta Investment Management Corporation",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|airliquidehr|wd3|airliquideexternalcareer": {
@@ -9428,6 +10699,7 @@
 "AirLiquideExternalCareer"
 ],
 "name": "Air Liquide",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|airproducts|wd5|ap0001": {
@@ -9437,6 +10709,7 @@
 "AP0001"
 ],
 "name": "Air Products",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aksteel|wd1|careers": {
@@ -9473,6 +10746,7 @@
 "Careers"
 ],
 "name": "Alcoa",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|alcon|wd5|careers_alcon": {
@@ -9482,6 +10756,7 @@
 "careers_alcon"
 ],
 "name": "Alcon",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|alfalaval|wd3|alfa_laval_jobs": {
@@ -9518,6 +10793,7 @@
 "careers"
 ],
 "name": "Allegion",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|allegion|wd5|earlytalent_careers": {
@@ -9527,6 +10803,7 @@
 "EarlyTalent_Careers"
 ],
 "name": "Allegion",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|allegromicro|wd5|allegrocareers": {
@@ -9563,6 +10840,7 @@
 "Allied_External"
 ],
 "name": "Allied Solutions",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|allstate|wd5|allstate_careers": {
@@ -9572,6 +10850,7 @@
 "allstate_careers"
 ],
 "name": "Allstate Insurance Company",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|allstate|wd5|sourcing_event": {
@@ -9590,6 +10869,7 @@
 "Ally"
 ],
 "name": "Ally Financial",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|alston|wd1|externalcareer": {
@@ -9599,6 +10879,7 @@
 "ExternalCareer"
 ],
 "name": "Alston & Bird Law Firm",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|altasciences|wd1|careers": {
@@ -9608,6 +10889,7 @@
 "Careers"
 ],
 "name": "Altasciences",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|altera|wd1|altera": {
@@ -9626,6 +10908,7 @@
 "AlteryxCareers"
 ],
 "name": "Alteryx",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|amainc|wd12|ama_careers": {
@@ -9635,6 +10918,7 @@
 "ama_careers"
 ],
 "name": "Analytical Mechanics Associates",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|amat|wd1|external": {
@@ -9644,6 +10928,7 @@
 "External"
 ],
 "name": "Applied Materials",
+"read": "",
 "sys": "workday"
 },
 "workday|ambarella|wd108|ambarella": {
@@ -9653,6 +10938,7 @@
 "ambarella"
 ],
 "name": "Ambarella",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|amcor|wd5|amcor_external_career_site": {
@@ -9662,6 +10948,7 @@
 "amcor_external_career_site"
 ],
 "name": "Amcor",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|ameren|wd1|external": {
@@ -9671,6 +10958,7 @@
 "External"
 ],
 "name": "Ameren",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|ameresco|wd5|ameresco": {
@@ -9680,6 +10968,7 @@
 "Ameresco"
 ],
 "name": "Ameresco",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|americancentury|wd5|americancenturyinvestments": {
@@ -9689,6 +10978,7 @@
 "AmericanCenturyInvestments"
 ],
 "name": "American Century Investments",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|americanfidelity|wd5|external": {
@@ -9698,6 +10988,7 @@
 "External"
 ],
 "name": "American Fidelity",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|american|wd1|au": {
@@ -9707,6 +10998,7 @@
 "au"
 ],
 "name": "American University",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|ameriprise|wd5|ameriprise": {
@@ -9716,6 +11008,7 @@
 "Ameriprise"
 ],
 "name": "Ameriprise Financial",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|amfam|wd1|amfamgroupinterncareers": {
@@ -9761,6 +11054,7 @@
 "External"
 ],
 "name": "Analog Devices",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|ancestry|wd501|careers": {
@@ -9770,6 +11064,7 @@
 "Careers"
 ],
 "name": "Ancestry",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|andersen|wd12|andersen_external_career_site": {
@@ -9779,6 +11074,7 @@
 "Andersen_External_Career_Site"
 ],
 "name": "Andersen Corporation",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|andersonsinc|wd1|theandersonscareers": {
@@ -9788,6 +11084,7 @@
 "TheAndersonsCareers"
 ],
 "name": "The Andersons",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|ankura|wd5|ankura": {
@@ -9797,6 +11094,7 @@
 "ankura"
 ],
 "name": "Ankura Consulting Group",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aoins|wd5|autoowners": {
@@ -9806,6 +11104,7 @@
 "AutoOwners"
 ],
 "name": "Auto-Owners Insurance",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|apacheip|wd1|apache_careers": {
@@ -9815,6 +11114,7 @@
 "apache_careers"
 ],
 "name": "Apache Industrial",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|applebank|wd5|applebankcareers": {
@@ -9824,6 +11124,7 @@
 "applebankcareers"
 ],
 "name": "Apple Bank",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|applied|wd501|applied": {
@@ -9833,6 +11134,7 @@
 "applied"
 ],
 "name": "Applied Fluid Power",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|aptiv|wd5|aptiv_careers": {
@@ -9842,6 +11144,7 @@
 "aptiv_careers"
 ],
 "name": "Aptiv",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|archgroup|wd1|careers": {
@@ -9878,6 +11181,7 @@
 "Argonne_Careers"
 ],
 "name": "Argonne National Laboratory",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|argonne|wd1|edu_pub": {
@@ -9887,6 +11191,7 @@
 "EDU_PUB"
 ],
 "name": "Argonne National Laboratory",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|arienscompany|wd5|external": {
@@ -9896,6 +11201,7 @@
 "external"
 ],
 "name": "AriensCo",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|arkbluecross|wd1|abcbs_external_careers": {
@@ -9905,6 +11211,7 @@
 "abcbs_external_careers"
 ],
 "name": "Arkansas Blue Cross",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|arlo|wd12|external_careers": {
@@ -9914,6 +11221,7 @@
 "External_Careers"
 ],
 "name": "Arlo Technologies",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|arrowstreetcapital|wd5|campus_careers": {
@@ -9923,6 +11231,7 @@
 "Campus_Careers"
 ],
 "name": "Arrowstreet Capital",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|asmglobal|wd1|careers": {
@@ -9932,6 +11241,7 @@
 "careers"
 ],
 "name": "ASM Global",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|asml|wd3|asmlext1": {
@@ -10310,6 +11620,7 @@
 "BakerHughes"
 ],
 "name": "Baker Hughes",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|bakertilly|wd5|btcareers": {
@@ -10634,6 +11945,7 @@
 "blueorigin"
 ],
 "name": "Blue Origin",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|bmo|wd3|campus": {
@@ -10678,7 +11990,8 @@
 "wd1",
 "EXTERNAL_CAREERS"
 ],
-"name": "The Boeing Company",
+"name": "Boeing",
+"read": "",
 "sys": "workday"
 },
 "workday|boeing|wd1|external_subsidiary": {
@@ -10687,7 +12000,8 @@
 "wd1",
 "external_subsidiary"
 ],
-"name": "The Boeing Company",
+"name": "Boeing",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|boeing|wd1|intern": {
@@ -10696,7 +12010,8 @@
 "wd1",
 "INTERN"
 ],
-"name": "The Boeing Company",
+"name": "Boeing",
+"read": "",
 "sys": "workday"
 },
 "workday|borgwarner|wd5|borgwarner_careers": {
@@ -11065,7 +12380,8 @@
 "wd5",
 "jobs"
 ],
-"name": "Carrier Global",
+"name": "Carrier",
+"read": "",
 "sys": "workday"
 },
 "workday|cartech|wd5|ctcexternal": {
@@ -11075,6 +12391,7 @@
 "CTCExternal"
 ],
 "name": "Carpenter Technology",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|cat|wd5|caterpillarcareers": {
@@ -11083,7 +12400,8 @@
 "wd5",
 "CaterpillarCareers"
 ],
-"name": "Caterpillar Inc.",
+"name": "Caterpillar",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|cat|wd5|solarturbines": {
@@ -11299,7 +12617,8 @@
 "wd5",
 "University"
 ],
-"name": "Chevron Corporation",
+"name": "Chevron",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|chrobinson|wd5|chrobinson": {
@@ -12163,7 +13482,8 @@
 "wd1",
 "ExternalCareers"
 ],
-"name": "Dow Chemical Company",
+"name": "Dow",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|draftkings|wd1|campus_career_portal": {
@@ -12191,6 +13511,7 @@
 "Draper_Careers"
 ],
 "name": "Draper",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|drivetime|wd1|drivetime": {
@@ -12398,6 +13719,7 @@
 "entegriscareers"
 ],
 "name": "Entegris",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|entrust|wd1|entrustcareers": {
@@ -12992,6 +14314,7 @@
 "ge_externalsite"
 ],
 "name": "GE Aerospace",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|gehc|wd5|gehc_externalsite": {
@@ -13028,6 +14351,7 @@
 "Careers_GM"
 ],
 "name": "General Motors",
+"read": "",
 "sys": "workday"
 },
 "workday|genesys|wd1|2_genesys_jobs": {
@@ -13172,6 +14496,7 @@
 "REC_RTX_Ext_Gateway"
 ],
 "name": "RTX",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|global|wd1|globalpartnerscareers": {
@@ -14189,6 +15514,7 @@
 "JCI"
 ],
 "name": "Johnson Controls",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|jci|wd5|jci_confidential": {
@@ -15053,6 +16379,7 @@
 "MedtronicCareers"
 ],
 "name": "Medtronic",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|medtronic|wd1|redeploymentmedtroniccareers": {
@@ -15143,6 +16470,7 @@
 "External"
 ],
 "name": "Micron Technology",
+"read": "",
 "sys": "workday"
 },
 "workday|midlandsb|wd1|msbcareers": {
@@ -15665,6 +16993,7 @@
 "Northrop_Grumman_External_Site"
 ],
 "name": "Northrop Grumman",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|ngc|wd1|northrop_grumman_restricted_site": {
@@ -16259,6 +17588,7 @@
 "PfizerCareers"
 ],
 "name": "Pfizer",
+"read": "",
 "sys": "workday"
 },
 "workday|pg|wd5|1000": {
@@ -16268,6 +17598,7 @@
 "1000"
 ],
 "name": "P&G",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|phigroup|wd12|phiaviationcareers": {
@@ -17726,6 +19057,7 @@
 "StrykerCareers"
 ],
 "name": "Stryker",
+"read": "2026-12-30",
 "sys": "workday"
 },
 "workday|stvinc|wd5|stv": {
