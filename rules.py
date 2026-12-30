@@ -1,7 +1,7 @@
 """Decides, from a posting's own text, which tab a job goes in and who can apply."""
 import html, re
 
-RULES_VERSION = 3
+RULES_VERSION = 4
 GRAD_YEAR = 2030          # you graduate May 2030
 
 I = re.I
@@ -39,11 +39,11 @@ FIELDS = [  # order here does not matter: position in the posting does
     ("Business", r"\bbusiness\b(?= admin| manage|,)|\baccounting\b|\bfinance\b|\bmarketing\b|\beconomics\b"),
 ]
 FIELDS = [(n, re.compile(p, I)) for n, p in FIELDS]
-DEGREE = re.compile(r"\bdegree|\bmajor|\bpursuing|bachelor|\bB\.?S\.?\b|undergraduate|\benrolled|field of study|disciplines?\b|\bstud(?:y|ying|ent)\b|coursework in|program in", I)
+DEGREE = re.compile(r"\bdegree|\bmajor|\bpursuing|bachelor|\bB\.?S\.?\b|undergraduate|\benrolled|field of study|disciplines?\b|\bstud(?:y|ying|ent)\b|coursework in|program in|standing in|4-year", I)
 ANY_ENG = re.compile(r"engineering|\bSTEM\b|technical (?:field|discipline|degree)", I)
 
 MATERIALS_WORK = re.compile(r"material|metallurg|composite|polymer|ceramic|coating|corrosion|alloy|resin|weld|failure analysis", I)
-MECH_WORK = re.compile(r"mechanic|thermal|hvac|\bcad\b|structur|machin|tooling|vehicle|turbo|piping|fluid", I)
+MECH_WORK = re.compile(r"mechanic|thermal|hvac|\bcad\b|\bstructur|machin|tooling|vehicle|turbo|piping|fluid", I)
 OTHER_WORK = re.compile(r"aero|flight|propuls|avionic|spacecraft|\bchem|systems? engineer", I)
 
 
@@ -104,32 +104,43 @@ def choose_tab(title, found, generic):
     return "other", "Several majors fit"
 
 
+FRESH = re.compile(r"\bfreshm[ae]n\b|\bfirst[- ]year (?:student|undergrad|college)|all (?:class|grade) (?:years|levels)|(?:rising|incoming) sophomores?|"
+                   r"completed (?:at least )?(?:one|1|their first|your first|first) (?:\(1\) )?(?:year|academic year|semester)|sophomore (?:standing |status )?(?:by|in) (?:the )?fall", I)
+NOT_FRESH = re.compile(r"(?:\bno|\bnot|excluding|except) (?:open to )?freshm[ae]n|completed (?:your |their )?freshman and sophomore|beyond freshman|completion of (?:your |their )?(?:sophomore|junior)", I)
+_Y = r"(?:sophomore|junior|senior)"
+UPPER = re.compile(
+    r"\bsophomores\b|\bjuniors\b|"
+    rf"\b(?:rising|current|college|undergraduate|academic|minimum of|at least) (?:a )?{_Y}\b(?! (?:engineer|leader|staff|manage|scientist))|"
+    rf"\b{_Y}(?:s|'s)?(?:[- ]level)? (?:standing|status|year|student|class|credit|in college|or above|or higher)|\b(?:sophomore|junior)[- ]level\b(?! (?:engineer|staff|employee))|"
+    rf"\b{_Y}s?(?:\s*(?:,|/|-|\bor\b|\band\b|&)\s*(?:or |and |a |rising )*)(?:sophomore|junior|senior|graduate|grad|post-grad)s?\b|"
+    r"\b(?:second|third|fourth|2nd|3rd|4th|final)(?: or (?:third|fourth|3rd|4th))?[- ]year (?:student|undergrad|of|in|engineering)|\bpenultimate year|"
+    r"completed (?:at least |a minimum of )?(?:two|three|2|3|sophomore|junior)(?: \(\d\))? ?(?:years?|full|academic|undergrad)|completion of (?:at least )?(?:your |their )?(?:two|sophomore|junior|2) ?(?:year|\b)|"
+    r"\b(?:4[5-9]|[5-9]\d)\+? (?:or more )?(?:semester |completed |college |academic )?credit", I)
+
+
 def level(title, text):
-    """fresh = freshmen can apply, any = undergrad with no year given, upper = too senior, grad = not undergrad."""
-    t = title + "\n" + text
-    fresh = re.search(r"\bfreshm[ae]n\b|first[- ]year (?:student|undergrad|college)|all (?:class|grade) (?:years|levels)|any (?:class )?year of study|(?:rising|incoming) sophomores?|completed (?:at least )?(?:one|1|their first|your first|first) (?:\(1\) )?(?:year|academic year|semester)|completion of (?:the )?freshman|sophomore (?:standing |status )?(?:by|in) (?:the )?fall", t, I)
-    not_fresh = re.search(r"(?:no|not|excluding|except) (?:open to )?freshm[ae]n|completed (?:your |their )?freshman and sophomore", t, I)
-    if fresh and not not_fresh: return "fresh"
-    for s in segments(t):
+    """Returns (level, the sentence that decided it). fresh = freshmen can apply, any = undergrad with no year given,
+    upper = asks for sophomores or above, grad = not for undergrads."""
+    if re.search(r"(?<!under)(?<!under-)\bgraduate\b", title, I) and not re.search(r"undergrad", title, I): return "grad", title
+    segs = segments(title + "\n" + text)
+    for s in segs:
+        if FRESH.search(s) and not NOT_FRESH.search(s): return "fresh", s[:220]
+    prefer = ""
+    for s in segs:
+        if not (UPPER.search(s) or NOT_FRESH.search(s)): continue
+        if re.search(r"prefer|ideal|a plus", s, I): prefer = prefer or s[:220]
+        else: return "upper", s[:220]
+    for s in segs:
         if not re.search(r"graduat", s, I): continue
         yrs = [int(y) for y in re.findall(r"\b(20[23]\d)\b", s)]
         if not yrs: continue
-        if re.search(r"or later|or after|\bafter\b|or beyond|no (?:earlier|sooner)|not (?:before|earlier)|at the earliest", s, I):
-            return "any" if max(yrs) < GRAD_YEAR else "fresh"
-        return "fresh" if max(yrs) >= GRAD_YEAR else "upper"
-    if re.search(r"\b(?:sophomores?|juniors?|seniors?)\b(?! (?:engineer|leader|manage|level engineer|scientist|staff|technic|executive|member))[^.\n]{0,80}\b(?:student|standing|status|year|level|or|and|by|in college)\b|"
-                 r"(?:current|rising|college|minimum|least|a) (?:sophomore|junior|senior)s?\b(?! (?:engineer|leader|manage|scientist|staff))|(?:second|third|fourth|2nd|3rd|4th|final)[- ]year (?:student|undergrad|of)|"
-                 r"completed (?:at least |a minimum of )?(?:two|three|2|3|sophomore|junior)\b|\b(?:4[5-9]|[5-9]\d) ?\+? (?:semester |completed )?(?:credit|hours)", t, I): return "upper"
-    ug = re.search(r"bachelor|undergrad|\bB\.?S\.?(?:\b|/)|\bBA\b|college student|four[- ]year|4-year", t, I)
-    if not ug and re.search(r"master'?s|\bPh\.?D|graduate (?:student|degree|program)", t, I): return "grad"
-    return "any"
-
-
-def level_quote(title, text):
-    """The posting's own line about class year or graduation date, so a wrong level is easy to spot."""
-    for s in segments(text):
-        if re.search(r"freshm[ae]n|sophomore|\bjuniors?\b|\bseniors?\b|graduat(?:e|ing|ion)\b[^.]{0,60}20[23]\d|(?:first|second|third|fourth|final)[- ]year|credit|completed", s, I): return s[:200]
-    return ""
+        if re.search(r"or later|or after|\bafter\b|or beyond|no (?:earlier|sooner)|not (?:before|earlier)|at the earliest", s, I): return "any", s[:220]
+        if max(yrs) >= GRAD_YEAR: return "fresh", s[:220]
+        if not re.search(r"prefer", s, I): return "upper", s[:220]
+        prefer = prefer or s[:220]
+    t = title + "\n" + text
+    if re.search(r"master'?s|\bPh\.?D|graduate (?:student|degree|program)", t, I) and not re.search(r"bachelor|undergrad|\bB\.?S\.?(?:\b|/)|\bBA\b|college student|four[- ]year|4-year", t, I): return "grad", ""
+    return "any", prefer
 
 
 LEVEL_LABEL = {"fresh": "Freshmen can apply", "any": "Undergrad, year not stated", "upper": "Sophomore or above"}
@@ -140,6 +151,7 @@ def is_summer27(title, text, posted):
     t = title
     if re.search(r"\b20(2[0-6]|2[89]|3\d)\b", t) and "2027" not in t: return False
     if re.search(r"\b(fall|spring|winter|autumn|january|year[- ]round|off[- ]?cycle)\b", t, I) and not re.search(r"summer", t, I): return False
+    if re.search(r"july?\s*-\s*dec|aug\w*\s*-\s*dec|jan\w*\s*-\s*(?:may|june?)", t, I): return False
     both = t + "\n" + text
     if re.search(r"summer[^.\n]{0,25}2027|2027[^.\n]{0,25}summer|(?:may|june)[^.\n]{0,12}2027", both, I): return True
     if re.search(r"(fall|spring|winter)[^.\n]{0,12}(2026|2027)", both, I): return False

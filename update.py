@@ -53,14 +53,14 @@ def judge(j):
     if not rules.title_ok(title): return "title"
     if not rules.in_us(j["country"], j["location"]): return "not in the US"
     if not rules.is_summer27(title, text, j["posted"]): return "not summer 2027"
-    lv = rules.level(title, text)
+    lv, lv_why = rules.level(title, text)
     if lv == "grad": return "graduate students only"
     found, quote, generic = rules.majors(text)
     tab, why = rules.choose_tab(title, found, generic)
     if not tab: return why
     locs = list(dict.fromkeys(rules.clean_loc(x) for x in j["location"].split(";") if x.strip()))
     return dict(id=j["id"], sys=j["sys"], key=j["key"], ref=j["ref"], company=j["company"], title=title, url=j["url"], location=locs, posted=j["posted"],
-                level=lv, level_why=rules.level_quote(title, text), majors=found, why=why, quote=quote, tab=tab)
+                level=lv, level_why=lv_why, majors=found, why=why, quote=quote, tab=tab)
 
 def safe(fn, *a):
     try: return fn(*a)
