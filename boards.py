@@ -22,7 +22,7 @@ def get(url, body=None):
             if r.status_code in (404, 410): raise Gone(url)
             if r.status_code == 429 or r.status_code >= 500:
                 err = f"HTTP {r.status_code}"; time.sleep(2 * (n + 1)); continue
-            if r.status_code != 200: raise Unreachable(f"HTTP {r.status_code}")
+            if r.status_code != 200: raise Unreachable(f"HTTP {r.status_code} {r.text[:80]!r}")
             return r.json()
         except (requests.RequestException, ValueError) as e:
             err = type(e).__name__; time.sleep(1 + n)

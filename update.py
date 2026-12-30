@@ -52,7 +52,7 @@ def judge(j):
     if not tab: return why
     locs = list(dict.fromkeys(rules.clean_loc(x) for x in j["location"].split(";") if x.strip()))
     return dict(id=j["id"], sys=j["sys"], key=j["key"], ref=j["ref"], company=j["company"], title=title, url=j["url"], location=locs, posted=j["posted"],
-                level=lv, majors=found, why=why, quote=quote, tab=tab)
+                level=lv, level_why=rules.level_quote(title, text), majors=found, why=why, quote=quote, tab=tab)
 
 def safe(fn, *a):
     try: return fn(*a)
@@ -66,6 +66,9 @@ def main():
     with ThreadPoolExecutor(24) as ex:
         lists = list(ex.map(lambda b: safe(boards.LIST[b["sys"]], b), bs))
         ok = {"|".join([b["sys"], *b["key"]]).lower() for b, l in zip(bs, lists) if isinstance(l, list)}
+        fails = collections.Counter((b["sys"], "not found" if l == "gone" else str(l)[:110]) for b, l in zip(bs, lists) if not isinstance(l, list))
+        for (sy, e), n in fails.most_common(25): print("  no answer:", n, sy, e)
+        print("  answered:", dict(collections.Counter(b["sys"] for b, l in zip(bs, lists) if isinstance(l, list))))
         found = {j["id"]: j for l in lists if isinstance(l, list) for j in l}
         print(len(ok), "boards answered;", len(found), "postings seen")
         cand = [j for i, j in found.items() if i in old or (i not in skipped and rules.title_ok(j["title"])

@@ -1,7 +1,7 @@
 """Decides, from a posting's own text, which tab a job goes in and who can apply."""
 import html, re
 
-RULES_VERSION = 1
+RULES_VERSION = 2
 GRAD_YEAR = 2030          # you graduate May 2030
 
 I = re.I
@@ -123,6 +123,13 @@ def level(title, text):
     ug = re.search(r"bachelor|undergrad|\bB\.?S\.?(?:\b|/)|\bBA\b|college student|four[- ]year|4-year", t, I)
     if not ug and re.search(r"master'?s|\bPh\.?D|graduate (?:student|degree|program)", t, I): return "grad"
     return "any"
+
+
+def level_quote(title, text):
+    """The posting's own line about class year or graduation date, so a wrong level is easy to spot."""
+    for s in segments(text):
+        if re.search(r"freshm[ae]n|sophomore|\bjuniors?\b|\bseniors?\b|graduat(?:e|ing|ion)\b[^.]{0,60}20[23]\d|(?:first|second|third|fourth|final)[- ]year|credit|completed", s, I): return s[:200]
+    return ""
 
 
 LEVEL_LABEL = {"fresh": "Freshmen can apply", "any": "Undergrad, year not stated", "upper": "Sophomore or above"}
