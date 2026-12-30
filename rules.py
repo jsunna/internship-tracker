@@ -1,7 +1,7 @@
 """Decides, from a posting's own text, which tab a job goes in and who can apply."""
 import html, re
 
-RULES_VERSION = 4
+RULES_VERSION = 5
 GRAD_YEAR = 2030          # you graduate May 2030
 
 I = re.I
@@ -12,7 +12,7 @@ BAD_TITLE = re.compile(
     r"\bsales\b|human resources|\bHR\b|recruit|talent|communicat|public relations|graphic|\bUX\b|\bUI\b|nurs|clinical|pharmacy|physician|patient|"
     r"journalis|editorial|policy|procure|supply chain|logistics|buyer|business|econom|quant|trading|investment|real estate|insurance|actuar|"
     r"product manage|electrical|electronic|\bRF\b|FPGA|ASIC|silicon|circuit|analog|\bVLSI\b|\bSoC\b|embedded|photonic|civil|geotech|transportation eng|"
-    r"architect(?!ural materials)|culinary|retail|hospitality|teacher", I)
+    r"architect(?!ural materials)|education program|outreach|culinary|retail|hospitality|teacher", I)
 OUR_TITLE = re.compile(r"mechanical|\bmaterials? (?:sci|eng|&|and|test|process)|metallurg|aerospace|chemical|composite|polymer", I)
 GRAD_TITLE = re.compile(
     r"\bPh\.?D\b|doctoral|master'?s|\bMBA\b|\bMS\b|graduate (intern|student|research)|post-?doc", I)

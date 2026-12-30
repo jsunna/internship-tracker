@@ -7,9 +7,9 @@ import boards, update
 WD = "https://acme.wd5.myworkdayjobs.com/Jobs/job/x"
 def world(night):
     def get(url, body=None):
-        if "listings.json" in url: return [dict(url=WD, company_name="Acme"), dict(url="https://jobs.lever.co/fuse/1", company_name="Fuse"),
-            dict(url="https://job-boards.greenhouse.io/rock/jobs/1", company_name="Rock"), dict(url="https://ora.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1", company_name="Ora"),
-            dict(url="https://jobs.smartrecruiters.com/Smart/1", company_name="Smart"), dict(url="https://jobs.ashbyhq.com/ash/1", company_name="Ash")]
+        if "listings.json" in url: return [dict(url=WD, company_name="Acme", title="Engineer Intern"), dict(url="https://jobs.lever.co/fuse/1", title="Engineer Intern", company_name="Fuse"),
+            dict(url="https://job-boards.greenhouse.io/rock/jobs/1", title="Engineer Intern", company_name="Rock"), dict(url="https://ora.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1", title="Engineer Intern", company_name="Ora"),
+            dict(url="https://jobs.smartrecruiters.com/Smart/1", title="Engineer Intern", company_name="Smart"), dict(url="https://jobs.ashbyhq.com/ash/1", title="Engineer Intern", company_name="Ash")]
         if url.endswith("/jobs") and body is not None and "acme" in url:
             ps = [dict(title="Mechanical Engineer Intern (Summer 2027)", externalPath="/job/A/m_1", locationsText="2 Locations"), dict(title="Accountant", externalPath="/job/A/a_2")]
             return dict(jobPostings=ps if night == 1 else ps[1:])

@@ -14,21 +14,22 @@ class Unreachable(Exception): "Could not tell: network problem or refusal."
 
 class Pace:
     """Workday limits how fast one visitor may ask. Stay slow, and pause for everyone when told to."""
-    def __init__(self, gap): self.gap, self.next, self.lock = gap, 0.0, threading.Lock(); self.deadline = None
+    def __init__(self, gap): self.gap, self.next, self.lock = gap, 0.0, threading.Lock(); self.deadline = None; self.asked = self.refused = 0
     def wait(self):
         with self.lock:
-            t = max(time.monotonic(), self.next); self.next = t + self.gap
-        if self.deadline and t > self.deadline: raise Unreachable("ran out of time tonight")
+            t = max(time.monotonic(), self.next)
+            if self.deadline and t > self.deadline: raise Unreachable("ran out of time tonight")
+            self.next = t + self.gap; self.asked += 1
         time.sleep(max(0, t - time.monotonic()))
     def slow_down(self, r):
-        try: secs = min(int(r.headers.get("Retry-After", 30)), 120)
-        except ValueError: secs = 30
+        try: secs = min(int(r.headers.get("Retry-After", 60)), 180)
+        except ValueError: secs = 60
         with self.lock:
-            now = time.monotonic()
-            if self.next < now + secs / 2: self.gap = min(self.gap * 1.3, 2.0)
+            now = time.monotonic(); self.refused += 1
+            if self.next < now + secs / 2: self.gap = min(self.gap * 1.3, 4.0)
             self.next = max(self.next, now + secs)
 
-WORKDAY = Pace(0.35)
+WORKDAY = Pace(1.2)
 
 
 def get(url, body=None):

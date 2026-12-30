@@ -28,7 +28,11 @@ def find_boards():
         k = "|".join([b["sys"], *b["key"]]).lower()
         if own or k not in known: known[k] = dict(b, read=known.get(k, {}).get("read", ""))
     try:
-        for x in boards.get(LISTINGS): add(boards.board_from_url(x["url"], x["company_name"]))
+        eng = collections.Counter()
+        for x in boards.get(LISTINGS):
+            b = boards.board_from_url(x["url"], x["company_name"]); add(b)
+            if b and rules.title_ok(x["title"]): eng["|".join([b["sys"], *b["key"]]).lower()] += 1
+        for k, b in known.items(): b["eng"] = eng[k]
     except (boards.Gone, boards.Unreachable) as e: print("community list unavailable, using saved boards:", e)
     with open(EXTRA) as f:
         for line in f:
@@ -37,8 +41,11 @@ def find_boards():
                 if b: add(b, True); mine.append(b)
                 else: print("companies.txt: can't use", line.strip())
     own = {"|".join([b["sys"], *b["key"]]).lower() for b in mine}
-    # your companies first, then whichever boards have gone unread the longest
-    return sorted(known.values(), key=lambda b: ("|".join([b["sys"], *b["key"]]).lower() not in own, b.get("read", "")))
+    k = lambda b: "|".join([b["sys"], *b["key"]]).lower()
+    # Workday only allows so many requests, so skip its boards that have never listed an engineering internship.
+    use = [b for b in known.values() if b["sys"] != "workday" or k(b) in own or b.get("eng", 1)]
+    # Your companies first, then boards that have gone unread the longest, then the ones with the most engineering internships.
+    return known, sorted(use, key=lambda b: (k(b) not in own, b.get("read", ""), -b.get("eng", 0)))
 
 def each(fn, items, minutes):
     """Run fn over items: Workday slowly and with a time limit, everything else quickly."""
@@ -60,7 +67,7 @@ def judge(j):
     if not tab: return why
     locs = list(dict.fromkeys(rules.clean_loc(x) for x in j["location"].split(";") if x.strip()))
     return dict(id=j["id"], sys=j["sys"], key=j["key"], ref=j["ref"], company=j["company"], title=title, url=j["url"], location=locs, posted=j["posted"],
-                level=lv, level_why=lv_why, majors=found, why=why, quote=quote, tab=tab)
+                level=lv, level_why=lv_why, majors=found, why=why, quote=quote, tab=tab, v=rules.RULES_VERSION)
 
 def safe(fn, *a):
     try: return fn(*a)
@@ -70,11 +77,11 @@ def safe(fn, *a):
 def main():
     old = {j["id"]: j for j in load(JOBS, {}).get("jobs", [])}
     skip = load(SKIP, {}); skipped = skip.get("ids", {}) if skip.get("rules") == rules.RULES_VERSION else {}
-    bs = find_boards(); print(len(bs), "company boards")
+    known, bs = find_boards(); print(len(bs), "company boards")
     lists = each(lambda b: boards.LIST[b["sys"]], bs, 60)
     for b, l in zip(bs, lists):
         if isinstance(l, list): b["read"] = TODAY
-    save(BOARDS, {"|".join([b["sys"], *b["key"]]).lower(): b for b in bs})
+    save(BOARDS, known)
     ok = {"|".join([b["sys"], *b["key"]]).lower() for b, l in zip(bs, lists) if isinstance(l, list)}
     fails = collections.Counter((b["sys"], "not found" if l == "gone" else str(l)[:110]) for b, l in zip(bs, lists) if not isinstance(l, list))
     for (sy, e), n in fails.most_common(25): print("  no answer:", n, sy, e)
@@ -85,9 +92,13 @@ def main():
             and (j["sys"] == "workday" or rules.in_us(j["country"], j["location"])))]
     # tracked jobs missing from a search still get checked directly
     cand += [dict(o, location="; ".join(o["location"]), country="", text=None) for i, o in old.items() if i not in found and o["sys"] in boards.DETAIL]
-    print(len(cand), "postings to read")
+    # already read under the current rules and still listed: open, no need to read it again
+    still = {j["id"] for j in cand if j["id"] in found and j["sys"] in boards.DETAIL and old.get(j["id"], {}).get("v") == rules.RULES_VERSION}
+    cand = [j for j in cand if j["id"] not in still]
+    print(len(cand), "postings to read;", len(still), "known and still listed")
     full = each(lambda j: boards.DETAIL.get(j["sys"], lambda x: x), cand, 60)
-    new, why, unknown = {}, collections.Counter(), 0
+    print(f"Workday: {boards.WORKDAY.asked} requests, {boards.WORKDAY.refused} refused, gap {boards.WORKDAY.gap:.1f}s")
+    new, why, unknown = {i: dict(old[i], status="open", closed=None, checked=TODAY) for i in still}, collections.Counter(), 0
     for c, f in zip(cand, full):
         i, o = c["id"], old.get(c["id"])
         if isinstance(f, Exception):
