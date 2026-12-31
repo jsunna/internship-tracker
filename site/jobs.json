@@ -1,5 +1,5 @@
 {
-"answered": 1258,
+"answered": 1300,
 "boards": 1797,
 "jobs": [
 {
@@ -297,6 +297,69 @@
 "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8189745",
 "v": 6,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Johnson & Johnson",
+"found": "2026-12-31",
+"id": "workday|jj|wd5|jj|/job/cornelia-georgia-united-states-of-america/gto-manufacturing-engineering-co-op--summer-2027_r-103371",
+"key": [
+"jj",
+"wd5",
+"JJ"
+],
+"level": "fresh",
+"level_why": "Completion of Undergraduate Freshman year at an accredited University is required.",
+"location": [
+"Cornelia, Georgia"
+],
+"majors": [
+"Mechanical",
+"Manufacturing",
+"Chemical",
+"Electrical",
+"Materials",
+"Computer science"
+],
+"posted": "2026-12-28",
+"quote": "Currently pursuing a Bachelor's, Master's or PhD degree in Mechanical, Manufacturing, Chemical, Electrical Engineering, Material Science, Computer Engineering, Mechatronics, Plastics Engineering, or related fields.",
+"ref": "/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "GTO Manufacturing Engineering Co-op, Summer 2027",
+"url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Johnson & Johnson",
+"found": "2026-12-31",
+"id": "workday|jj|wd5|jj|/job/athens-georgia-united-states-of-america/athens-manufacturing--summer-2027-co-op_r-117783",
+"key": [
+"jj",
+"wd5",
+"JJ"
+],
+"level": "fresh",
+"level_why": "Completion of Undergraduate Freshmen year at accredited University is required",
+"location": [
+"Athens, Georgia"
+],
+"majors": [],
+"posted": "2026-12-28",
+"quote": "",
+"ref": "/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Athens Manufacturing, Summer 2027 Co-Op",
+"url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783",
+"v": 6,
+"why": "Open to engineering majors in general"
 },
 {
 "checked": "2026-12-31",
@@ -857,7 +920,98 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
+"closed": null,
+"company": "General Motors",
+"found": "2026-12-31",
+"id": "workday|generalmotors|wd5|careers_gm|/job/toledo-ohio-united-states-of-america/xmlname-2027-summer-intern---manufacturing-metallurgist_jr-202619481",
+"key": [
+"generalmotors",
+"wd5",
+"Careers_GM"
+],
+"level": "upper",
+"level_why": "Must be graduating between August 2027 and June 2029",
+"location": [
+"Toledo, Ohio"
+],
+"majors": [
+"Materials"
+],
+"posted": "2026-12-22",
+"quote": "Pursuit of a Bachelor's degree in one of the following areas: Metallurgy or Materials Science Engineering",
+"ref": "/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "2027 Summer Intern – Manufacturing Metallurgist",
+"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481",
+"v": 6,
+"why": "Materials work, and lists materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "General Motors",
+"found": "2026-12-31",
+"id": "workday|generalmotors|wd5|careers_gm|/job/lake-orion-michigan-united-states-of-america/xmlname-2027-summer-intern---manufacturing-weld-engineer_jr-202619474",
+"key": [
+"generalmotors",
+"wd5",
+"Careers_GM"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Lake Orion, Michigan"
+],
+"majors": [
+"Materials",
+"Mechanical"
+],
+"posted": "2026-12-22",
+"quote": "Pursuit of a Bachelor's degree in one of the following areas: Welding Engineering Technology, Materials Engineering, or Mechanical Engineering",
+"ref": "/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "2027 Summer Intern – Manufacturing Weld Engineer",
+"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474",
+"v": 6,
+"why": "Materials work, and lists materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "General Motors",
+"found": "2026-12-31",
+"id": "workday|generalmotors|wd5|careers_gm|/job/kansas-city-kansas-united-states-of-america/xmlname-2027-summer-intern---manufacturing-tool-and-die_jr-202619470",
+"key": [
+"generalmotors",
+"wd5",
+"Careers_GM"
+],
+"level": "upper",
+"level_why": "Must be graduating between August 2027 and June 2029",
+"location": [
+"Kansas City, Kansas"
+],
+"majors": [
+"Mechanical"
+],
+"posted": "2026-12-22",
+"quote": "Pursuit of a Bachelor's degree in one of the following areas: Mechanical Engineering, Machine Technology, or related tool and die program",
+"ref": "/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "2027 Summer Intern – Manufacturing Tool and Die",
+"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -881,7 +1035,7 @@
 "tab": "other",
 "title": "EH&S Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/EH-S-Engineering-Intern_27137",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
@@ -1057,6 +1211,68 @@
 "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
 "v": 6,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Leidos",
+"found": "2026-12-31",
+"id": "workday|leidos|wd5|external|/job/huntsville-al/missile-systems-engineer-intern_r-00199701",
+"key": [
+"leidos",
+"wd5",
+"External"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Huntsville, AL"
+],
+"majors": [
+"Systems",
+"Computer science",
+"Electrical",
+"Mechanical",
+"Aerospace"
+],
+"posted": "2026-12-21",
+"quote": "The Defense Systems Sector is seeking a Missile Systems Engineering Intern to join a missile defense program in the summer 2027 contingent upon award.",
+"ref": "/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Missile Systems Engineer Intern",
+"url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701",
+"v": 6,
+"why": "Aerospace, chemical or systems role"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "General Motors",
+"found": "2026-12-31",
+"id": "workday|generalmotors|wd5|careers_gm|/job/warren-michigan-united-states-of-america/xmlname-2027-summer-intern---research-and-developement---display-optical-simulation_jr-202621740",
+"key": [
+"generalmotors",
+"wd5",
+"Careers_GM"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Warren, Michigan"
+],
+"majors": [],
+"posted": "2026-12-21",
+"quote": "",
+"ref": "/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "2027 Summer Intern – Research and Developement – Display Optical Simulation",
+"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740",
+"v": 6,
+"why": "Open to engineering majors in general"
 },
 {
 "checked": "2026-12-30",
@@ -1506,6 +1722,37 @@
 {
 "checked": "2026-12-31",
 "closed": null,
+"company": "GlobalFoundries",
+"found": "2026-12-31",
+"id": "workday|globalfoundries|wd1|external|/job/usa---vermont---essex-junction/us-advanced-manufacturing-equipment-engineering-intern--junior--summer-2027-_jr-2604656",
+"key": [
+"globalfoundries",
+"wd1",
+"External"
+],
+"level": "upper",
+"level_why": "Our Fab 9 location in Essex Junction, VT  is looking to hire Equipment Engineer Interns who are in pursuit of and have completed their second year in a 4-Year Bachelor's Degree in Mechanical Engineering, Electrical Engin",
+"location": [
+"USA - Vermont - Essex Junction"
+],
+"majors": [
+"Mechanical",
+"Electrical"
+],
+"posted": "2026-12-17",
+"quote": "Our Fab 9 location in Essex Junction, VT  is looking to hire Equipment Engineer Interns who are in pursuit of and have completed their second year in a 4-Year Bachelor's Degree in Mechanical Engineering, Electrical Engin",
+"ref": "/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)",
+"url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
 "company": "Veolia",
 "found": "2026-12-30",
 "id": "smart|veolia|744000167584470",
@@ -1704,6 +1951,39 @@
 "url": "https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483",
 "v": 6,
 "why": "No majors listed; sorted by title"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "GlobalFoundries",
+"found": "2026-12-31",
+"id": "workday|globalfoundries|wd1|external|/job/usa---new-york---malta/advanced-manufacturing-engineering-intern--process---equipment--summer-2027-_jr-2604613",
+"key": [
+"globalfoundries",
+"wd1",
+"External"
+],
+"level": "upper",
+"level_why": "Education - At least a sophomore at time of application and actively pursuing a Bachelor's in Chemical engineering , Electrical Engineering, Mechanical Engineering, Materials Science or related field through an accredite",
+"location": [
+"USA - New York - Malta"
+],
+"majors": [
+"Chemical",
+"Electrical",
+"Mechanical",
+"Materials"
+],
+"posted": "2026-12-16",
+"quote": "Education - At least a sophomore at time of application and actively pursuing a Bachelor's in Chemical engineering , Electrical Engineering, Mechanical Engineering, Materials Science or related field through an accredite",
+"ref": "/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604613",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
+"url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604613",
+"v": 6,
+"why": "Several majors fit"
 },
 {
 "checked": "2026-12-30",
@@ -1984,6 +2264,50 @@
 {
 "checked": "2026-12-31",
 "closed": null,
+"company": "Boeing",
+"found": "2026-12-31",
+"id": "workday|boeing|wd1|intern|/job/usa---everett-wa/boeing-alva-summer-2027-engineering-internship-program--paid-_jr2026531081",
+"key": [
+"boeing",
+"wd1",
+"INTERN"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"USA - Everett, WA",
+"USA - Seattle, WA",
+"USA - Kent, WA",
+"USA - Renton, WA",
+"USA - Tukwila, WA"
+],
+"majors": [
+"Aerospace",
+"Civil",
+"Chemical",
+"Computer science",
+"Electrical",
+"Industrial",
+"Materials",
+"Mechanical",
+"Manufacturing",
+"Physics",
+"Systems"
+],
+"posted": "2026-12-15",
+"quote": "Currently majoring in a core engineering/applied sciences discipline (Aeronautical/Aerospace Engineering, Civil Engineering (especially Structural emphasis or interest), Chemical Engineering, Computer Engineering/Science",
+"ref": "/job/USA---Everett-WA/Boeing-ALVA-Summer-2027-Engineering-Internship-Program--Paid-_JR2026531081",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Boeing ALVA Summer 2027 Engineering Internship Program (Paid)",
+"url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-ALVA-Summer-2027-Engineering-Internship-Program--Paid-_JR2026531081",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
 "company": "Veolia",
 "found": "2026-12-30",
 "id": "smart|veolia|744000167190254",
@@ -2151,7 +2475,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "7-Eleven",
 "found": "2026-12-30",
@@ -2179,7 +2503,7 @@
 "tab": "mechanical",
 "title": "Robotics Engineering Intern",
 "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -2517,32 +2841,66 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
-"company": "State of North Carolina",
-"found": "2026-12-30",
-"id": "workday|nc|wd108|nc_careers|/job/wake-county-nc/acc-research---compliance-intern_jr-130388-1",
+"company": "Motorola",
+"found": "2026-12-31",
+"id": "workday|motorolasolutions|wd5|careers|/job/greater-chicago-area/test-engineering-summer-internship-2027_r71140",
 "key": [
-"nc",
-"wd108",
-"NC_Careers"
+"motorolasolutions",
+"wd5",
+"Careers"
 ],
-"level": "fresh",
-"level_why": "To qualify for a law internship, applicants must have completed at least one year of law school before the beginning of the internship, unless other majors are listed.",
+"level": "any",
+"level_why": "Must have a graduation date on or after December 2027",
 "location": [
-"Wake County, NC"
+"Greater Chicago Area"
 ],
-"majors": [],
+"majors": [
+"Mechanical",
+"Electrical"
+],
 "posted": "2026-12-10",
-"quote": "",
-"ref": "/job/Wake-County-NC/ACC-Research---Compliance-Intern_JR-130388-1",
+"quote": "Currently, pursuing a Bachelor's Degree in Mechanical Engineering or Electrical Engineering",
+"ref": "/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140",
 "status": "open",
 "sys": "workday",
-"tab": "other",
-"title": "ACC Research & Compliance Intern",
-"url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/ACC-Research---Compliance-Intern_JR-130388-1",
-"v": 5,
-"why": "Open to engineering majors in general"
+"tab": "mechanical",
+"title": "Test Engineering Summer Internship 2027",
+"url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "RTX",
+"found": "2026-12-31",
+"id": "workday|globalhr|wd5|rec_rtx_ext_gateway|/job/us-ma-pittsfield-540-cust--540-merrill-rd--merrill-external-site/trident-general-engineering-intern_01893871",
+"key": [
+"globalhr",
+"wd5",
+"REC_RTX_Ext_Gateway"
+],
+"level": "fresh",
+"level_why": "Candidate shall be a college Sophomore student by Fall 2027.",
+"location": [
+"Pittsfield, MA"
+],
+"majors": [
+"Electrical",
+"Mechanical"
+],
+"posted": "2026-12-10",
+"quote": "Ability to interface with persons of multiple disciplines and job functions, including software engineers, electrical engineers, mechanical engineers, program managers, production personnel, and outside vendors.",
+"ref": "/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Trident General Engineering Intern",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871",
+"v": 6,
+"why": "Lists mechanical, not materials"
 },
 {
 "checked": "2026-12-30",
@@ -2720,7 +3078,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -2748,11 +3106,11 @@
 "tab": "mechanical",
 "title": "Intern - User Centered Design (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---User-Centered-Design--Summer-2027-_R041132",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Menasha Corporation",
 "found": "2026-12-30",
@@ -2780,11 +3138,11 @@
 "tab": "mechanical",
 "title": "Operations Management Intern",
 "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Operations-Management-Intern_R17093",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Menasha Corporation",
 "found": "2026-12-30",
@@ -2812,11 +3170,11 @@
 "tab": "mechanical",
 "title": "Operations Management Intern",
 "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Edison-New-Jersey/Operations-Management-Intern_R17133",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -2840,11 +3198,11 @@
 "tab": "other",
 "title": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
 "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893757",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -2868,11 +3226,11 @@
 "tab": "other",
 "title": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
 "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -2898,7 +3256,7 @@
 "tab": "mechanical",
 "title": "Design Engineer Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Latrobe-PA/Design-Engineer-Intern_27063",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -3133,6 +3491,38 @@
 {
 "checked": "2026-12-31",
 "closed": null,
+"company": "3M",
+"found": "2026-12-31",
+"id": "workday|3m|wd1|search|/job/us-minnesota-maplewood/reliability-engineer-intern--mechanical-engineering-intern-_r01175026",
+"key": [
+"3m",
+"wd1",
+"Search"
+],
+"level": "upper",
+"level_why": "The role of Undergraduate Manufacturing Technology Intern is intended to start in Summer 2027.",
+"location": [
+"US, Minnesota, Maplewood"
+],
+"majors": [
+"Manufacturing",
+"Mechanical",
+"Industrial"
+],
+"posted": "2026-12-07",
+"quote": "The role of Undergraduate Manufacturing Technology Intern is intended to start in Summer 2027.",
+"ref": "/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Reliability Engineer Intern (Mechanical Engineering Intern)",
+"url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026",
+"v": 6,
+"why": "Mechanical work, and lists mechanical"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
 "company": "Robert Bosch Venture Capital",
 "found": "2026-12-30",
 "id": "smart|boschgroup|744000165785707",
@@ -3274,7 +3664,41 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
+"closed": null,
+"company": "KLA",
+"found": "2026-12-31",
+"id": "workday|kla|wd1|ur|/job/milpitas-ca/materials-science---data-analytics-r-d-intern_2643463",
+"key": [
+"kla",
+"wd1",
+"UR"
+],
+"level": "upper",
+"level_why": "Currently pursuing a Bachelor's, Master's, or Ph.D. degree in Materials Science and Engineering, Mechanical Engineering, Chemical Engineering, Physics, Electrical Engineering, Data Science, or a related technical field a",
+"location": [
+"Milpitas, CA"
+],
+"majors": [
+"Materials",
+"Mechanical",
+"Chemical",
+"Physics",
+"Electrical"
+],
+"posted": "2026-12-05",
+"quote": "Currently pursuing a Bachelor's, Master's, or Ph.D. degree in Materials Science and Engineering, Mechanical Engineering, Chemical Engineering, Physics, Electrical Engineering, Data Science, or a related technical field a",
+"ref": "/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "Materials Science & Data Analytics R&D Intern",
+"url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
+"v": 6,
+"why": "Materials work, and lists materials"
+},
+{
+"checked": "2026-12-31",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -3300,8 +3724,40 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Mechanical-Engineering-Intern_27062",
-"v": 5,
+"v": 6,
 "why": "Mechanical work, and lists mechanical"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Applied Materials",
+"found": "2026-12-31",
+"id": "workday|amat|wd1|external|/job/santa-claraca/systems-engineering-intern---optics_r2634526",
+"key": [
+"amat",
+"wd1",
+"External"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Santa Clara,CA"
+],
+"majors": [
+"Physics",
+"Electrical",
+"Mechanical"
+],
+"posted": "2026-12-04",
+"quote": "· Currently pursuing a BS, MS, or PhD in Optics, Physics, Electrical Engineering, Mechanical Engineering, or a related field.",
+"ref": "/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Summer 2027 Systems Engineering Intern - Optics (Santa Clara, CA)",
+"url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
+"v": 6,
+"why": "Aerospace, chemical or systems role"
 },
 {
 "checked": "2026-12-31",
@@ -3629,7 +4085,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -3653,7 +4109,7 @@
 "tab": "other",
 "title": "Intern - Operations Leadership (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Operations-Leadership-Co-Op--Jan---Aug-2027-_R040314",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
@@ -3864,7 +4320,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -3888,7 +4344,7 @@
 "tab": "other",
 "title": "Engineering Technical Training/Writing Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Technical-Writing-Intern_26977",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
@@ -4085,7 +4541,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Draper",
 "found": "2026-12-30",
@@ -4112,8 +4568,40 @@
 "tab": "other",
 "title": "Simulation Engineering Intern (Summer 2027)",
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
-"v": 5,
+"v": 6,
 "why": "Lists aerospace or chemical"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Applied Materials",
+"found": "2026-12-31",
+"id": "workday|amat|wd1|external|/job/gloucesterma/xmlname-2027-summer-facilities---reals-estate-technical-engineer-intern---bachelors--gloucester--ma-_r2633688",
+"key": [
+"amat",
+"wd1",
+"External"
+],
+"level": "any",
+"level_why": "Preference will be given to students entering their junior or senior year, as well as students graduating shortly after completion of the internship.",
+"location": [
+"Gloucester,MA"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Civil"
+],
+"posted": "2026-11-24",
+"quote": "Mechanical Engineering is the preferred discipline, with Electrical, Civil, and Structural Engineering also considered strong backgrounds for the position.",
+"ref": "/job/GloucesterMA/XMLNAME-2027-Summer-Facilities---Reals-Estate-Technical-Engineer-Intern---Bachelors--Gloucester--MA-_R2633688",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "2027 Summer Facilities & Reals Estate Technical Engineer Intern - Bachelors (Gloucester, MA)",
+"url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Facilities---Reals-Estate-Technical-Engineer-Intern---Bachelors--Gloucester--MA-_R2633688",
+"v": 6,
+"why": "Lists mechanical, not materials"
 },
 {
 "checked": "2026-12-31",
@@ -4204,7 +4692,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -4230,11 +4718,11 @@
 "tab": "mechanical",
 "title": "Reliability Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Reliability-Engineering-Intern_27045",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -4262,11 +4750,11 @@
 "tab": "mechanical",
 "title": "Project Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Tanner-AL/Project-Engineering-Intern_27044",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -4294,7 +4782,7 @@
 "tab": "mechanical",
 "title": "Reliability Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Reliability-Engineering-Intern_26976",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4328,7 +4816,58 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
+"closed": null,
+"company": "3M",
+"found": "2026-12-31",
+"id": "workday|3m|wd1|search|/job/us-minnesota-maplewood/internship---2027-undergraduate-process-engineer-intern_r01174375",
+"key": [
+"3m",
+"wd1",
+"Search"
+],
+"level": "upper",
+"level_why": "Internship - 2027 Undergraduate Process Engineer Intern",
+"location": [
+"US, Minnesota, Maplewood",
+"US, Iowa, Ames",
+"US, Minnesota, Cottage Grove",
+"US, Wisconsin, Menomonie",
+"US, Wisconsin, Prairie Du Chien",
+"US, Indiana, Indianapolis",
+"US, Minnesota, Alexandria",
+"US, Illinois, Cordova",
+"US, South Dakota, Aberdeen",
+"US, Kentucky, Hebron",
+"US, South Carolina, Greenville",
+"US, Alabama, Guin",
+"US, Georgia, Clarkston",
+"US, Minnesota, New Ulm",
+"US, Nebraska, Valley",
+"US, Minnesota, Hutchinson",
+"US, Alabama, Decatur",
+"US, Iowa, Knoxville",
+"US, Wisconsin, Cumberland",
+"US, Minnesota, Red Wing"
+],
+"majors": [
+"Mechanical",
+"Manufacturing",
+"Industrial"
+],
+"posted": "2026-11-23",
+"quote": "Currently pursuing a bachelor's degree or higher in mechanical, manufacturing, industrial, or engineering discipline",
+"ref": "/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Internship - 2027 Undergraduate Process Engineer Intern",
+"url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
 "closed": null,
 "company": "3M",
 "found": "2026-12-30",
@@ -4339,7 +4878,7 @@
 "Search"
 ],
 "level": "upper",
-"level_why": "This position is limited to working 899 hours per service credit year. 3M provides eligible interns with a housing and transportation stipend in accordance with current policy.",
+"level_why": "Internship - 2027 Undergraduate Manufacturing Technology Intern",
 "location": [
 "US, Minnesota, Maplewood"
 ],
@@ -4356,6 +4895,39 @@
 "tab": "mechanical",
 "title": "Internship - 2027 Undergraduate Manufacturing Technology Intern",
 "url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "3M",
+"found": "2026-12-31",
+"id": "workday|3m|wd1|search|/job/us-minnesota-maplewood/internship---2027-undergraduate-industrial-engineer-intern_r01174377",
+"key": [
+"3m",
+"wd1",
+"Search"
+],
+"level": "upper",
+"level_why": "Internship - 2027 Undergraduate Industrial Engineer Intern",
+"location": [
+"US, Minnesota, Maplewood"
+],
+"majors": [
+"Industrial",
+"Mechanical",
+"Manufacturing"
+],
+"posted": "2026-11-23",
+"quote": "Internship - 2027 Undergraduate Industrial Engineer Intern",
+"ref": "/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Internship - 2027 Undergraduate Industrial Engineer Intern",
+"url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377",
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4526,7 +5098,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Rehlko",
 "found": "2026-12-30",
@@ -4555,7 +5127,7 @@
 "tab": "mechanical",
 "title": "Facilities Engineering Co-Op 2027",
 "url": "https://rehlko.wd12.myworkdayjobs.com/Reh/job/SheboyganWI/Facilities-Engineering-Co-Op-2027_R05233",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -4977,6 +5549,39 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
+"checked": "2026-12-31",
+"closed": null,
+"company": "General Motors",
+"found": "2026-12-31",
+"id": "workday|generalmotors|wd5|careers_gm|/job/lockport-new-york-united-states-of-america/xmlname-2027-manufacturing-intern---university-of-buffalo_jr-202623880-1",
+"key": [
+"generalmotors",
+"wd5",
+"Careers_GM"
+],
+"level": "upper",
+"level_why": "Must be graduating between August 2027 and June 2029",
+"location": [
+"Lockport, New York"
+],
+"majors": [
+"Mechanical",
+"Industrial",
+"Electrical",
+"Computer science"
+],
+"posted": "2026-11-16",
+"quote": "Lockport Operations is looking for these types of roles for Summer 2027 : Controls Engineering Intern, Mechanical Engineering Intern and Industrial Engineering Intern.",
+"ref": "/job/Lockport-New-York-United-States-of-America/XMLNAME-2027-Manufacturing-Intern---University-of-Buffalo_JR-202623880-1",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "2027 Manufacturing Intern - University of Buffalo",
+"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lockport-New-York-United-States-of-America/XMLNAME-2027-Manufacturing-Intern---University-of-Buffalo_JR-202623880-1",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
 "checked": "2026-12-30",
 "closed": null,
 "company": "Entegris",
@@ -5009,7 +5614,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -5039,7 +5644,7 @@
 "tab": "materials",
 "title": "Materials Solutions Engineering Intern - Summer 2027",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856",
-"v": 5,
+"v": 6,
 "why": "Materials work, and lists materials"
 },
 {
@@ -5300,7 +5905,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Lansing Board of Water & Light",
 "found": "2026-12-30",
@@ -5329,12 +5934,12 @@
 "tab": "other",
 "title": "Intern, Electric System Integrity Engineer",
 "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Electric-System-Integrity-Engineer_JR100471",
-"v": 5,
+"v": 6,
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
-"closed": null,
+"checked": "2026-12-31",
+"closed": "2026-12-31",
 "company": "GE Aerospace",
 "found": "2026-12-30",
 "id": "workday|geaerospace|wd5|ge_externalsite|/job/bohemia/digital-systems-engineering-intern---bohemia--ny---summer-2027_r5042961-1",
@@ -5357,7 +5962,7 @@
 "posted": "2026-11-13",
 "quote": "Our customers and partners include the U.S. Government and major aerospace prime weapons systems companies.",
 "ref": "/job/Bohemia/Digital-Systems-Engineering-Intern---Bohemia--NY---Summer-2027_R5042961-1",
-"status": "open",
+"status": "closed",
 "sys": "workday",
 "tab": "other",
 "title": "Digital Systems Engineering Intern - Bohemia, NY - Summer 2027",
@@ -5662,7 +6267,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -5673,7 +6278,7 @@
 "entegriscareers"
 ],
 "level": "upper",
-"level_why": "Currently pursuing a bachelor's degree in engineering, Quality, Manufacturing, Industrial Engineering, Mechanical Engineering, Chemical Engineering, or a related technical field with a graduation date",
+"level_why": "Currently pursuing a bachelor's degree in engineering, Quality, Manufacturing, Industrial Engineering, Mechanical Engineering, Chemical Engineering, or a related technical field with a graduation date of 2028/2029",
 "location": [
 "San Luis Obispo, CA"
 ],
@@ -5691,6 +6296,7 @@
 "tab": "mechanical",
 "title": "Quality Intern - Summer 2027",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/San-Luis-Obispo-CA/Quality-Intern---Summer-2027_REQ-15846",
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -5728,7 +6334,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -5758,7 +6364,7 @@
 "tab": "other",
 "title": "Quality Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Colorado-Springs-CO/Quality-Engineering-Intern_REQ-15867",
-"v": 5,
+"v": 6,
 "why": "Several majors fit"
 },
 {
@@ -5830,6 +6436,34 @@
 "why": "Several majors fit"
 },
 {
+"checked": "2026-12-31",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-31",
+"id": "workday|entegris|wd1|entegriscareers|/job/aurora-il/manufacturing-engineering-intern---summer-2027_req-15835-1",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Aurora, IL"
+],
+"majors": [],
+"posted": "2026-11-12",
+"quote": "",
+"ref": "/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Manufacturing Engineering Intern - Summer 2027",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1",
+"v": 6,
+"why": "Open to engineering majors in general"
+},
+{
 "checked": "2026-12-30",
 "closed": null,
 "company": "Entegris",
@@ -5861,7 +6495,7 @@
 "why": "Lists materials, not mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -5888,7 +6522,7 @@
 "tab": "materials",
 "title": "Summer 2027 Materials & Processes Internship - Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Materials---Processes-Internship---Undergraduate_R71431",
-"v": 5,
+"v": 6,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -6094,7 +6728,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6121,11 +6755,11 @@
 "tab": "mechanical",
 "title": "Quality Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Franklin-MA/Quality-Engineering-Intern_REQ-15850",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6155,11 +6789,11 @@
 "tab": "other",
 "title": "Solutions Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884",
-"v": 5,
+"v": 6,
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6185,11 +6819,11 @@
 "tab": "mechanical",
 "title": "Mechanical Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Mechanical-Engineering-Intern_REQ-15834",
-"v": 5,
+"v": 6,
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6218,7 +6852,39 @@
 "tab": "mechanical",
 "title": "Equipment Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Billerica-MA/Equipment-Engineering-Intern_REQ-15883",
-"v": 5,
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Entegris",
+"found": "2026-12-31",
+"id": "workday|entegris|wd1|entegriscareers|/job/bedford-ma/manufacturing-engineer-intern_req-15886-1",
+"key": [
+"entegris",
+"wd1",
+"entegriscareers"
+],
+"level": "upper",
+"level_why": "Bachelor or Master student graduating 2028 or 2029. Mechanical, Electrical, or Chemical Engineering.",
+"location": [
+"Bedford, MA"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Chemical"
+],
+"posted": "2026-11-10",
+"quote": "Bachelor or Master student graduating 2028 or 2029. Mechanical, Electrical, or Chemical Engineering.",
+"ref": "/job/Bedford-MA/Manufacturing-Engineer-Intern_REQ-15886-1",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Manufacturing Engineer Intern",
+"url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Bedford-MA/Manufacturing-Engineer-Intern_REQ-15886-1",
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -6561,7 +7227,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Baker Hughes",
 "found": "2026-12-30",
@@ -6585,11 +7251,11 @@
 "tab": "other",
 "title": "Engineering & Technology Intern- Summer 2027 Opportunities",
 "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-MIDLAND-2101-MARKET-STREET/Engineering---Technology-Intern--Summer-2027-Opportunities_R168911",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Baker Hughes",
 "found": "2026-12-30",
@@ -6613,11 +7279,11 @@
 "tab": "other",
 "title": "Field Engineering Intern- Summer 2027 Opportunities",
 "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-PA-CANONSBURG-400-TECHNOLOGY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169855",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Baker Hughes",
 "found": "2026-12-30",
@@ -6641,7 +7307,7 @@
 "tab": "other",
 "title": "Manufacturing  Intern - Summer 2027 Opportunities",
 "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-OK-CLAREMORE-2210-E-L-ANDERSON-BLVD/Intern---Manufacturing---Summer-2027-Opportunities_R168909",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
@@ -6768,8 +7434,8 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
-"closed": null,
+"checked": "2026-12-31",
+"closed": "2026-12-31",
 "company": "GE Aerospace",
 "found": "2026-12-30",
 "id": "workday|geaerospace|wd5|ge_externalsite|/job/bohemia/propulsion-performance-engineering-intern---bohemia--ny---summer-2027_r5042754-2",
@@ -6791,7 +7457,7 @@
 "posted": "2026-11-05",
 "quote": "Our customers and partners include the U.S. Government and major aerospace prime weapons systems companies.",
 "ref": "/job/Bohemia/Propulsion-Performance-Engineering-Intern---Bohemia--NY---Summer-2027_R5042754-2",
-"status": "open",
+"status": "closed",
 "sys": "workday",
 "tab": "other",
 "title": "Propulsion Performance Engineering Intern - Bohemia, NY - Summer 2027",
@@ -6860,7 +7526,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Draper",
 "found": "2026-12-30",
@@ -6888,11 +7554,11 @@
 "tab": "materials",
 "title": "Optics-Physics Sensor Engineering Intern (Summer 2027)",
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094",
-"v": 5,
+"v": 6,
 "why": "Lists materials, not mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Draper",
 "found": "2026-12-30",
@@ -6920,7 +7586,7 @@
 "tab": "mechanical",
 "title": "Electro-Mechanical Instrument Intern (Summer 2027)",
 "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Intern--Summer-2027-_JR003093",
-"v": 5,
+"v": 6,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -7138,6 +7804,39 @@
 "url": "https://job-boards.greenhouse.io/nex/jobs/5421056008",
 "v": 6,
 "why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Pennsylvania State University",
+"found": "2026-12-31",
+"id": "workday|psu|wd1|psu_staff|/job/penn-state-university-park/r-d-engineering-intern_req_0000082183-1",
+"key": [
+"psu",
+"wd1",
+"PSU_Staff"
+],
+"level": "upper",
+"level_why": "You must be a rising senior.",
+"location": [
+"Penn State University Park"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Aerospace",
+"Chemical"
+],
+"posted": "2026-11-02",
+"quote": "Students studying the following disciplines are encouraged to apply: Mechanical Engineering with interest in robotics programming, Electrical Engineer with an interest in signal processing",
+"ref": "/job/Penn-State-University-Park/R-D-Engineering-Intern_REQ_0000082183-1",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "R&D Engineering Intern",
+"url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineering-Intern_REQ_0000082183-1",
+"v": 6,
+"why": "Lists mechanical, not materials"
 },
 {
 "checked": "2026-12-31",
@@ -7614,7 +8313,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Nordson",
 "found": "2026-12-30",
@@ -7638,7 +8337,7 @@
 "tab": "other",
 "title": "Manufacturing Engineering Intern",
 "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---New-Hampshire---Salem/Manufacturing-Engineering-Intern_REQ53029",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
@@ -7859,6 +8558,37 @@
 {
 "checked": "2026-12-31",
 "closed": null,
+"company": "Applied Materials",
+"found": "2026-12-31",
+"id": "workday|amat|wd1|external|/job/gloucesterma/xmlname-2027-summer-ion-source-development-intern--gloucester--ma-_r2630795",
+"key": [
+"amat",
+"wd1",
+"External"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Gloucester,MA"
+],
+"majors": [
+"Materials",
+"Physics"
+],
+"posted": "2026-10-26",
+"quote": "Student must be pursuing a Bachelor's degree program or higher in Materials Science & Engineering, Physics, or a related field",
+"ref": "/job/GloucesterMA/XMLNAME-2027-Summer-Ion-Source-Development-Intern--Gloucester--MA-_R2630795",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "2027 Summer Ion Source Development Intern (Gloucester, MA)",
+"url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Ion-Source-Development-Intern--Gloucester--MA-_R2630795",
+"v": 6,
+"why": "Lists materials, not mechanical"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
 "company": "AbbVie",
 "found": "2026-12-30",
 "id": "smart|abbvie|3743990016414967",
@@ -7999,7 +8729,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Symbotic",
 "found": "2026-12-30",
@@ -8027,8 +8757,36 @@
 "tab": "mechanical",
 "title": "Intern - Hardware Engineer",
 "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Pennsylvania State University",
+"found": "2026-12-31",
+"id": "workday|psu|wd1|psu_staff|/job/penn-state-university-park/mechanical-engineering-internship_req_0000083725-1",
+"key": [
+"psu",
+"wd1",
+"PSU_Staff"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Penn State University Park"
+],
+"majors": [],
+"posted": "2026-10-23",
+"quote": "",
+"ref": "/job/Penn-State-University-Park/Mechanical-Engineering-Internship_REQ_0000083725-1",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Mechanical Engineering Internship",
+"url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Mechanical-Engineering-Internship_REQ_0000083725-1",
+"v": 6,
+"why": "No majors listed; sorted by title"
 },
 {
 "checked": "2026-12-31",
@@ -8177,7 +8935,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -8204,7 +8962,7 @@
 "tab": "mechanical",
 "title": "Intern, Automation Engineer",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Cambridge-OH/Intern--Automation-Engineer_JR002792",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -8487,6 +9245,36 @@
 {
 "checked": "2026-12-31",
 "closed": null,
+"company": "Pennsylvania State University",
+"found": "2026-12-31",
+"id": "workday|psu|wd1|psu_staff|/job/key-west-fl/r-d-engineer-intern_req_0000083331",
+"key": [
+"psu",
+"wd1",
+"PSU_Staff"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Key West, FL"
+],
+"majors": [
+"Computer science"
+],
+"posted": "2026-10-15",
+"quote": "B.S. in Computer Science, Data Science, Information Science, or a related technical discipline",
+"ref": "/job/Key-West-FL/R-D-Engineer-Intern_REQ_0000083331",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "R&D Engineer Intern",
+"url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Key-West-FL/R-D-Engineer-Intern_REQ_0000083331",
+"v": 6,
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
 "company": "Inversion Space",
 "found": "2026-12-30",
 "id": "greenhouse|inversionspace|4744390005",
@@ -8516,7 +9304,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -8540,10 +9328,11 @@
 "tab": "mechanical",
 "title": "Summer 2027 Marine Mechanical & Test Engineering Internship - Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Space-Coast-FL/Summer-2027-Marine-Mechanical---Test-Engineering-Internship---Undergraduate_R72238",
+"v": 6,
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -8569,7 +9358,7 @@
 "tab": "other",
 "title": "Summer 2027 Aerospace Systems Engineering Internship -  Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Internship----Undergraduate_R71436",
-"v": 5,
+"v": 6,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -8774,7 +9563,71 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
+"closed": null,
+"company": "Blue Origin",
+"found": "2026-12-31",
+"id": "workday|blueorigin|wd5|blueorigin|/job/space-coast-fl/summer-2027-manufacturing-engineering-internship---undergraduate_r71428",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "fresh",
+"level_why": "Completed at least one year of full-time coursework post high school graduation at the time of application (obtained sophomore standing).",
+"location": [
+"Space Coast, FL",
+"Van Horn, TX",
+"Huntsville, AL",
+"Greater Seattle Area"
+],
+"majors": [],
+"posted": "2026-10-13",
+"quote": "",
+"ref": "/job/Space-Coast-FL/Summer-2027-Manufacturing-Engineering-Internship---Undergraduate_R71428",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Summer 2027 Manufacturing Engineering Internship - Undergraduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Space-Coast-FL/Summer-2027-Manufacturing-Engineering-Internship---Undergraduate_R71428",
+"v": 6,
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "Blue Origin",
+"found": "2026-12-31",
+"id": "workday|blueorigin|wd5|blueorigin|/job/greater-seattle-area/summer-2027-test-engineering-internship---undergraduate_r71433",
+"key": [
+"blueorigin",
+"wd5",
+"blueorigin"
+],
+"level": "fresh",
+"level_why": "Completed at least one year of full-time coursework post high school graduation at the time of application (obtained sophomore standing).",
+"location": [
+"Greater Seattle Area",
+"Van Horn, TX",
+"Space Coast, FL",
+"Huntsville, AL",
+"Denver, CO",
+"Longmont, CO"
+],
+"majors": [],
+"posted": "2026-10-13",
+"quote": "",
+"ref": "/job/Greater-Seattle-Area/Summer-2027-Test-Engineering-Internship---Undergraduate_R71433",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Summer 2027 Test Engineering Internship - Undergraduate",
+"url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Test-Engineering-Internship---Undergraduate_R71433",
+"v": 6,
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2026-12-31",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -8803,11 +9656,11 @@
 "tab": "mechanical",
 "title": "Summer 2027 Structural & Mechanical Engineering Internship - Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Engineering-Internship---Undergraduate_R71444",
-"v": 5,
+"v": 6,
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -8834,6 +9687,7 @@
 "tab": "other",
 "title": "Summer 2027 Fluid Systems & Propulsion Engineering Internship - Undergraduate",
 "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Fluid-Systems---Propulsion-Engineering-Internship---Undergraduate_R71441",
+"v": 6,
 "why": "No majors listed; sorted by title"
 },
 {
@@ -9171,7 +10025,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -9195,11 +10049,47 @@
 "tab": "other",
 "title": "Intern - Digital Manufacturing Operations Engineer (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Manufacuring-Opetiations-Engineer--Summer-2027-_R041222",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
+"closed": null,
+"company": "P&G",
+"found": "2026-12-31",
+"id": "workday|pg|wd5|1000|/job/mason/research---development-scientist-engineer-intern-summer-2027---freshmen--sophomores--and-juniors_r000157846",
+"key": [
+"pg",
+"wd5",
+"1000"
+],
+"level": "fresh",
+"level_why": "Research & Development Scientist/Engineer Intern Summer 2027 - Freshmen, Sophomores, and Juniors",
+"location": [
+"Mason",
+"Cincinnati",
+"Westchester",
+"Saint Bernard"
+],
+"majors": [
+"Chemistry",
+"Chemical",
+"Mechanical",
+"Biomedical"
+],
+"posted": "2026-10-06",
+"quote": "​Working toward a BS or MS in engineering, life or physical science field such as Chemistry, Biology, Biochemistry, Analytical and Measurement Science, Microbiology, Packaging Science, Psychology, or a related field.",
+"ref": "/job/Mason/Research---Development-Scientist-Engineer-Intern-Summer-2027---Freshmen--Sophomores--and-Juniors_R000157846",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Research & Development Scientist/Engineer Intern Summer 2027 - Freshmen, Sophomores, and Juniors",
+"url": "https://pg.wd5.myworkdayjobs.com/1000/job/Mason/Research---Development-Scientist-Engineer-Intern-Summer-2027---Freshmen--Sophomores--and-Juniors_R000157846",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-31",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -9226,7 +10116,7 @@
 "tab": "mechanical",
 "title": "Maintenance Intern - Mechanical",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Mechanical_26885",
-"v": 5,
+"v": 6,
 "why": "Mechanical work, and lists mechanical"
 },
 {
@@ -9471,6 +10361,75 @@
 {
 "checked": "2026-12-31",
 "closed": null,
+"company": "Micron Technology",
+"found": "2026-12-31",
+"id": "workday|micron|wd1|external|/job/albany-ny/intern---semiconductor-research---technology-development_jr110876",
+"key": [
+"micron",
+"wd1",
+"External"
+],
+"level": "any",
+"level_why": "Expected graduation date of December 2027 or later.",
+"location": [
+"Albany, NY"
+],
+"majors": [
+"Chemical",
+"Materials",
+"Electrical",
+"Mechanical",
+"Physics",
+"Chemistry",
+"Computer science"
+],
+"posted": "2026-10-01",
+"quote": "Currently pursuing a Master's or PhD degree in Chemical Engineering, Materials Science & Engineering, Electrical Engineering, Mechanical Engineering, Physics, Chemistry, Computer Engineering, Data Science, or a related S",
+"ref": "/job/Albany-NY/Intern---Semiconductor-Research---Technology-Development_JR110876",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Intern - Semiconductor Research & Technology Development",
+"url": "https://micron.wd1.myworkdayjobs.com/External/job/Albany-NY/Intern---Semiconductor-Research---Technology-Development_JR110876",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
+"company": "GlobalFoundries",
+"found": "2026-12-31",
+"id": "workday|globalfoundries|wd1|external|/job/usa---california---santa-clara/field-application-engineering-intern--summer-2027-_jr-2604222",
+"key": [
+"globalfoundries",
+"wd1",
+"External"
+],
+"level": "upper",
+"level_why": "Education - At least a sophomore at time of application and actively pursuing a Bachelor's degree in Science, Electrical Engineering or related field through an accredited degree program during the time of internship.",
+"location": [
+"USA - California - Santa Clara",
+"USA - Texas - Austin"
+],
+"majors": [
+"Electrical",
+"Physics",
+"Materials"
+],
+"posted": "2026-10-01",
+"quote": "Education - At least a sophomore at time of application and actively pursuing a Bachelor's degree in Science, Electrical Engineering or related field through an accredited degree program during the time of internship.",
+"ref": "/job/USA---California---Santa-Clara/Field-Application-Engineering-Intern--Summer-2027-_JR-2604222",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "Field Application Engineering Intern (Summer 2027)",
+"url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Field-Application-Engineering-Intern--Summer-2027-_JR-2604222",
+"v": 6,
+"why": "Lists materials, not mechanical"
+},
+{
+"checked": "2026-12-31",
+"closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
 "id": "oracle|hdhl.fa.us6.oraclecloud.com|cx_1|1008122",
@@ -9701,7 +10660,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -9729,11 +10688,11 @@
 "tab": "other",
 "title": "Intern, Quality Engineer",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Warren-OH/Intern--Quality-Engineer_JR002821",
-"v": 5,
+"v": 6,
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -9757,7 +10716,7 @@
 "tab": "other",
 "title": "MEP Designer Intern",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/MEP-Designer-Intern_JR002819",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
@@ -10156,7 +11115,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -10185,7 +11144,7 @@
 "tab": "other",
 "title": "Industrial Engineer - Intern",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Killeen-TX/Industrial-Engineer---Intern_JR002772",
-"v": 5,
+"v": 6,
 "why": "Several majors fit"
 },
 {
@@ -10246,7 +11205,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Symbotic",
 "found": "2026-12-30",
@@ -10274,7 +11233,7 @@
 "tab": "mechanical",
 "title": "Co-op- Hardware Engineer",
 "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -10335,7 +11294,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -10364,7 +11323,7 @@
 "tab": "other",
 "title": "Intern, Industrial Engineer",
 "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Blytheville-AR---Atlas/Intern--Industrial-Engineer_JR002764",
-"v": 5,
+"v": 6,
 "why": "Several majors fit"
 },
 {
@@ -11287,6 +12246,38 @@
 },
 {
 "checked": "2026-12-31",
+"closed": null,
+"company": "Motorola",
+"found": "2026-12-31",
+"id": "workday|motorolasolutions|wd5|careers|/job/elgin-il/quality---process-engineer-summer-internship-2027_r68673",
+"key": [
+"motorolasolutions",
+"wd5",
+"Careers"
+],
+"level": "upper",
+"level_why": "Currently pursuing a B.S. in Engineering (Industrial, Mechanical, Electrical or Manufacturing) with a graduation date no later than Dec. 2029",
+"location": [
+"Elgin, IL"
+],
+"majors": [
+"Industrial",
+"Mechanical",
+"Electrical"
+],
+"posted": "2026-09-09",
+"quote": "Currently pursuing a B.S. in Engineering (Industrial, Mechanical, Electrical or Manufacturing) with a graduation date no later than Dec. 2029",
+"ref": "/job/Elgin-IL/Quality---Process-Engineer-Summer-Internship-2027_R68673",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "Quality & Process Engineer Summer Internship 2027",
+"url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Elgin-IL/Quality---Process-Engineer-Summer-Internship-2027_R68673",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2026-12-31",
 "closed": "2026-12-31",
 "company": "Navy Federal",
 "found": "2026-12-30",
@@ -12096,7 +13087,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -12120,11 +13111,11 @@
 "tab": "other",
 "title": "Intern - Digital Manufacturing Operations Engineer (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Manufacturing-Operations-Engineer--Summer-2027-_R040062",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -12151,7 +13142,7 @@
 "tab": "mechanical",
 "title": "Intern - Product Engineer (Summer 2027)",
 "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Nampa-ID/Intern---Product-Engineer--Summer-2027-_R041356",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
@@ -12686,7 +13677,38 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
+"closed": null,
+"company": "GlobalFoundries",
+"found": "2026-12-31",
+"id": "workday|globalfoundries|wd1|external|/job/usa---vermont---essex-junction/advanced-manufacturing-process-engineering-intern--junior--summer-2027-_jr-2604661",
+"key": [
+"globalfoundries",
+"wd1",
+"External"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"USA - Vermont - Essex Junction"
+],
+"majors": [
+"Chemical",
+"Materials"
+],
+"posted": "2026-08-27",
+"quote": "Education - A junior at time of application and actively pursuing a Bachelor's Degree in Chemical Engineering, Material Science Engineering, or related field through an accredited degree program during the time of intern",
+"ref": "/job/USA---Vermont---Essex-Junction/Advanced-Manufacturing-Process-Engineering-Intern--Junior--Summer-2027-_JR-2604661",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Advanced Manufacturing Process Engineering Intern, Junior (Summer 2027)",
+"url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Advanced-Manufacturing-Process-Engineering-Intern--Junior--Summer-2027-_JR-2604661",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2026-12-31",
 "closed": null,
 "company": "Air Products",
 "found": "2026-12-30",
@@ -12712,11 +13734,11 @@
 "tab": "mechanical",
 "title": "Summer Intern/Co-op-Mechanical Engineering (2027)",
 "url": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern-Co-op-Mechanical-Engineering--2027-_JR-2026-21956",
-"v": 5,
+"v": 6,
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2026-12-31",
 "closed": null,
 "company": "Air Products",
 "found": "2026-12-30",
@@ -12742,7 +13764,7 @@
 "tab": "other",
 "title": "SUMMER CO-OP/INTERN – Chemical Engineering (FY 2027)",
 "url": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955",
-"v": 5,
+"v": 6,
 "why": "Aerospace, chemical or systems role"
 },
 {
@@ -13585,5 +14607,5 @@
 "why": "Open to engineering majors in general"
 }
 ],
-"updated": "2026-12-31T07:52-05:00"
+"updated": "2026-12-31T09:07-05:00"
 }

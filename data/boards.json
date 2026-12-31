@@ -13091,7 +13091,7 @@
 ],
 "name": "3M",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|aaaie|wd1|csaacareers2": {
@@ -13393,7 +13393,7 @@
 ],
 "name": "Air Products",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|aksteel|wd1|careers": {
@@ -13437,7 +13437,7 @@
 ],
 "name": "Alcoa",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|alcon|wd5|careers_alcon": {
@@ -13656,7 +13656,7 @@
 ],
 "name": "Applied Materials",
 "own": true,
-"read": "",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|ambarella|wd108|ambarella": {
@@ -14463,6 +14463,7 @@
 ],
 "name": "Booz Allen",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|bah|wd1|confidential": {
@@ -14495,7 +14496,7 @@
 ],
 "name": "Baker Hughes",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|bakertilly|wd5|btcareers": {
@@ -14891,7 +14892,7 @@
 ],
 "name": "Blue Origin",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|bmo|wd3|campus": {
@@ -14946,7 +14947,7 @@
 ],
 "name": "Boeing",
 "own": true,
-"read": "",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|boeing|wd1|external_subsidiary": {
@@ -14957,7 +14958,7 @@
 ],
 "name": "Boeing",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|boeing|wd1|intern": {
@@ -14968,7 +14969,7 @@
 ],
 "name": "Boeing",
 "own": true,
-"read": "",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|borgwarner|wd5|borgwarner_careers": {
@@ -15419,7 +15420,7 @@
 ],
 "name": "Carrier",
 "own": true,
-"read": "",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|cartech|wd5|ctcexternal": {
@@ -15430,7 +15431,7 @@
 ],
 "name": "Carpenter Technology",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|cat|wd5|caterpillarcareers": {
@@ -15441,7 +15442,7 @@
 ],
 "name": "Caterpillar",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|cat|wd5|solarturbines": {
@@ -15585,6 +15586,7 @@
 ],
 "name": "Centific",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|centrica|wd3|centrica": {
@@ -15705,7 +15707,7 @@
 ],
 "name": "Chevron",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|chrobinson|wd5|chrobinson": {
@@ -15761,6 +15763,7 @@
 ],
 "name": "Ciena",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|cigna|wd5|cignacareers": {
@@ -16761,7 +16764,7 @@
 ],
 "name": "Dow",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|draftkings|wd1|campus_career_portal": {
@@ -16794,7 +16797,7 @@
 ],
 "name": "Draper",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|drivetime|wd1|drivetime": {
@@ -17047,7 +17050,7 @@
 ],
 "name": "Entegris",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|entrust|wd1|entrustcareers": {
@@ -17773,7 +17776,7 @@
 ],
 "name": "GE Aerospace",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|gehc|wd5|gehc_externalsite": {
@@ -17817,7 +17820,7 @@
 ],
 "name": "General Motors",
 "own": true,
-"read": "",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|genesys|wd1|2_genesys_jobs": {
@@ -17972,6 +17975,7 @@
 ],
 "name": "GlobalFoundries",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|globalhr|wd5|private_posting_no_tmp": {
@@ -17993,7 +17997,7 @@
 ],
 "name": "RTX",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|global|wd1|globalpartnerscareers": {
@@ -18567,6 +18571,7 @@
 ],
 "name": "Hewlett Packard Enterprise",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|hp|wd5|externalcareersite": {
@@ -19248,7 +19253,7 @@
 ],
 "name": "Johnson Controls",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|jci|wd5|jci_confidential": {
@@ -19304,6 +19309,7 @@
 ],
 "name": "Johnson & Johnson",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|jll|wd1|jllcareers": {
@@ -19491,6 +19497,7 @@
 ],
 "name": "KLA",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|kla|wd1|ur": {
@@ -19502,6 +19509,7 @@
 ],
 "name": "KLA",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|kokosing|wd5|kokosing_external_career_site": {
@@ -19645,6 +19653,7 @@
 ],
 "name": "Leidos",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|lennar|wd1|early_careers": {
@@ -20129,6 +20138,7 @@
 ],
 "name": "Marvell",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|marvell|wd1|marvellcareers2": {
@@ -20140,6 +20150,7 @@
 ],
 "name": "Marvell",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|maryfreebed|wd12|mfb": {
@@ -20304,7 +20315,7 @@
 ],
 "name": "Medtronic",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|medtronic|wd1|redeploymentmedtroniccareers": {
@@ -20414,7 +20425,7 @@
 ],
 "name": "Micron Technology",
 "own": true,
-"read": "",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|midlandsb|wd1|msbcareers": {
@@ -20580,6 +20591,7 @@
 ],
 "name": "Motorola",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|mpc|wd1|mpccareers": {
@@ -21052,7 +21064,7 @@
 ],
 "name": "Northrop Grumman",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|ngc|wd1|northrop_grumman_restricted_site": {
@@ -21273,6 +21285,7 @@
 ],
 "name": "NVIDIA",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|nwis|wd12|nw": {
@@ -21778,7 +21791,7 @@
 ],
 "name": "Pfizer",
 "own": true,
-"read": "",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|pg|wd5|1000": {
@@ -21789,7 +21802,7 @@
 ],
 "name": "P&G",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|phigroup|wd12|phiaviationcareers": {
@@ -22076,6 +22089,7 @@
 ],
 "name": "Pennsylvania State University",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|ptc|wd1|ptc": {
@@ -23000,6 +23014,7 @@
 ],
 "name": "Semtech",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|semtech|wd1|semtechjobs": {
@@ -23571,7 +23586,7 @@
 ],
 "name": "Stryker",
 "own": true,
-"read": "2026-12-30",
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|stvinc|wd5|stv": {
@@ -23946,6 +23961,7 @@
 ],
 "name": "Tencent",
 "own": false,
+"read": "2026-12-31",
 "sys": "workday"
 },
 "workday|tep|wd1|tep": {
