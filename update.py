@@ -22,7 +22,7 @@ def save(p, d):
 
 def find_boards():
     """Company boards seen in the community list, plus any you add to companies.txt. Remembered between runs."""
-    known, mine = load(BOARDS, {}), []
+    known, mine, pins = load(BOARDS, {}), [], []
     def add(b, own=False):
         if not b: return
         k = "|".join([b["sys"], *b["key"]]).lower()
@@ -38,7 +38,7 @@ def find_boards():
         for line in f:
             if line.strip() and not line.startswith("#"):
                 name, url = (x.strip() for x in line.split("|", 1)); b = boards.board_from_url(url, name)
-                if b: add(b, True); mine.append(b)
+                if b: add(b, True); mine.append(b); pins.append(boards.job_from_url(url, name))
                 else: print("companies.txt: can't use", line.strip())
     own = {"|".join([b["sys"], *b["key"]]).lower() for b in mine}
     k = lambda b: "|".join([b["sys"], *b["key"]]).lower()
@@ -46,11 +46,11 @@ def find_boards():
     # Workday only allows so many requests, so skip its boards that have never listed an engineering internship.
     use = [b for b in known.values() if b["sys"] != "workday" or k(b) in own or b.get("eng", 1)]
     # Your companies first, then boards that have gone unread the longest, then the ones with the most engineering internships.
-    return known, sorted(use, key=lambda b: (k(b) not in own, b.get("read", ""), -b.get("eng", 0)))
+    return known, [p for p in pins if p], sorted(use, key=lambda b: (k(b) not in own, b.get("read", ""), -b.get("eng", 0)))
 
-def each(fn, items, minutes, cap=None):
+def each(fn, items, minutes):
     """Run fn over items: Workday slowly and with a time limit, everything else quickly."""
-    boards.WORKDAY.deadline, boards.WORKDAY.cap, boards.WORKDAY.streak = time.monotonic() + minutes * 60, cap, 0
+    boards.WORKDAY.deadline = time.monotonic() + minutes * 60
     with ThreadPoolExecutor(3) as slow, ThreadPoolExecutor(24) as fast:
         fs = [(slow if x["sys"] == "workday" else fast).submit(safe, fn(x), x) for x in items]
         return [f.result() for f in fs]
@@ -58,7 +58,7 @@ def each(fn, items, minutes, cap=None):
 def judge(j):
     """Turn a full posting into a tracker row, or return the reason it was skipped."""
     title, text = j["title"], j["text"] or ""
-    if not rules.title_ok(title): return "title"
+    if not title or not rules.title_ok(title): return "title"
     if not rules.in_us(j["country"], j["location"]): return "not in the US"
     if not rules.is_summer27(title, text, j["posted"]): return "not summer 2027"
     if "law school" in text: return "law internship"
@@ -77,29 +77,46 @@ def safe(fn, *a):
     except Exception as e: return e if isinstance(e, boards.Unreachable) else boards.Unreachable(repr(e))
 
 def main():
+    if "--if-needed" in sys.argv and load(JOBS, {}).get("updated", "")[:10] == TODAY: return print("already updated today")
     old = {j["id"]: j for j in load(JOBS, {}).get("jobs", [])}
     skip = load(SKIP, {}); skipped = skip.get("ids", {}) if skip.get("rules") == rules.RULES_VERSION else {}
-    known, bs = find_boards(); print(len(bs), "company boards")
-    lists = each(lambda b: boards.LIST[b["sys"]], bs, 45, cap=150)
-    for b, l in zip(bs, lists):
-        if isinstance(l, list): b["read"] = TODAY
+    known, pins, bs = find_boards(); print(len(bs), "company boards")
+    name = lambda b: "|".join([b["sys"], *b["key"]]).lower()
+    ok, found, cand, full, still, fails, answered = set(), {}, [], [], set(), collections.Counter(), collections.Counter()
+
+    def read(jobs, minutes):
+        jobs = [j for j in jobs if j["id"] not in done]; done.update(j["id"] for j in jobs)
+        cand.extend(jobs); full.extend(each(lambda j: boards.DETAIL.get(j["sys"], lambda x: x), jobs, minutes))
+
+    def scan(some, minutes):
+        """Read these boards' job lists, then the descriptions of anything new on them."""
+        lists = each(lambda b: boards.LIST[b["sys"]], some, minutes); fresh = []
+        for b, l in zip(some, lists):
+            if not isinstance(l, list): fails[b["sys"], "not found" if l == "gone" else str(l)[:110]] += 1; continue
+            b["read"] = TODAY; ok.add(name(b)); answered[b["sys"]] += 1
+            for j in l:
+                i = j["id"]; found[i] = j
+                # already read under the current rules and still listed: open, no need to read it again
+                if j["sys"] in boards.DETAIL and old.get(i, {}).get("v") == rules.RULES_VERSION: still.add(i)
+                elif i in old or (i not in skipped and rules.title_ok(j["title"]) and (j["sys"] == "workday" or rules.in_us(j["country"], j["location"]))): fresh.append(j)
+        read(fresh, minutes)
+
+    # Workday allows few requests, so spend them in this order: jobs you named, your companies,
+    # jobs already on the page, then other companies a few at a time.
+    done = set()
+    read(pins, 20)
+    scan([b for b in bs if b["sys"] != "workday" or b["own"]], 35)
+    read(sorted((dict(o, location="; ".join(o["location"]), country="", text=None) for i, o in old.items()
+                 if i not in found and o["sys"] in boards.DETAIL), key=lambda o: o.get("checked", "")), 25)
+    rest = [b for b in bs if b["sys"] == "workday" and not b["own"]]
+    end = time.monotonic() + 40 * 60
+    while rest and time.monotonic() < end and boards.WORKDAY.streak < 25:
+        scan(rest[:10], max(1, (end - time.monotonic()) / 60)); rest = rest[10:]
     save(BOARDS, known)
-    ok = {"|".join([b["sys"], *b["key"]]).lower() for b, l in zip(bs, lists) if isinstance(l, list)}
-    fails = collections.Counter((b["sys"], "not found" if l == "gone" else str(l)[:110]) for b, l in zip(bs, lists) if not isinstance(l, list))
+    still -= done
     for (sy, e), n in fails.most_common(25): print("  no answer:", n, sy, e)
-    print("  answered:", dict(collections.Counter(b["sys"] for b, l in zip(bs, lists) if isinstance(l, list))))
-    found = {j["id"]: j for l in lists if isinstance(l, list) for j in l}
-    print(len(ok), "boards answered;", len(found), "postings seen")
-    cand = [j for i, j in found.items() if i in old or (i not in skipped and rules.title_ok(j["title"])
-            and (j["sys"] == "workday" or rules.in_us(j["country"], j["location"])))]
-    # tracked jobs missing from a search still get checked directly
-    cand += [dict(o, location="; ".join(o["location"]), country="", text=None) for i, o in old.items() if i not in found and o["sys"] in boards.DETAIL]
-    # already read under the current rules and still listed: open, no need to read it again
-    still = {j["id"] for j in cand if j["id"] in found and j["sys"] in boards.DETAIL and old.get(j["id"], {}).get("v") == rules.RULES_VERSION}
-    cand = [j for j in cand if j["id"] not in still]
-    print(len(cand), "postings to read;", len(still), "known and still listed")
-    full = each(lambda j: boards.DETAIL.get(j["sys"], lambda x: x), cand, 60)
-    print(f"Workday: {boards.WORKDAY.asked} requests, {boards.WORKDAY.refused} refused, gap {boards.WORKDAY.gap:.1f}s")
+    print("  answered:", dict(answered)); print(len(ok), "boards answered;", len(found), "postings seen;", len(cand), "read;", len(still), "known and still listed")
+    print(f"Workday: {boards.WORKDAY.asked} requests, {boards.WORKDAY.refused} refused, gap {boards.WORKDAY.gap:.1f}s, told to wait: {dict(boards.WORKDAY.waits)}")
     new, why, unknown = {i: dict(old[i], status="open", closed=None, checked=TODAY) for i in still}, collections.Counter(), 0
     for c, f in zip(cand, full):
         i, o = c["id"], old.get(c["id"])

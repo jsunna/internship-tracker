@@ -1,5 +1,5 @@
 """Readers for the public job board systems most employers use. Each returns the same simple shape."""
-import json, re, threading, time
+import collections, json, re, threading, time
 from urllib.parse import quote
 import requests
 from rules import INTERN, to_text, title_ok
@@ -14,17 +14,18 @@ class Unreachable(Exception): "Could not tell: network problem or refusal."
 
 class Pace:
     """Workday limits how fast one visitor may ask. Stay slow, and pause for everyone when told to."""
-    def __init__(self, gap): self.gap, self.next, self.lock = gap, 0.0, threading.Lock(); self.deadline = None; self.asked = self.refused = self.streak = 0; self.cap = None
+    def __init__(self, gap): self.gap, self.next, self.lock = gap, 0.0, threading.Lock(); self.deadline = None; self.asked = self.refused = self.streak = 0; self.waits = collections.Counter()
     def wait(self):
         with self.lock:
             t = max(time.monotonic(), self.next)
             if self.deadline and t > self.deadline: raise Unreachable("ran out of time tonight")
             # Once it starts refusing, take the hint: stop for the night rather than keep knocking.
-            if self.streak >= 6 or (self.cap and self.refused and self.asked >= self.cap): raise Unreachable("left for another night")
+            if self.streak >= 25: raise Unreachable("left for another night")
             self.next = t + self.gap; self.asked += 1
         time.sleep(max(0, t - time.monotonic()))
     def slow_down(self, r):
-        try: secs = min(int(r.headers.get("Retry-After", 60)), 180)
+        self.waits[r.headers.get("Retry-After", "none given")] += 1
+        try: secs = min(int(r.headers.get("Retry-After", 60)), 300)
         except ValueError: secs = 60
         with self.lock:
             now = time.monotonic(); self.refused += 1; self.streak += 1
@@ -91,8 +92,8 @@ def ashby(b):
 # ---- systems that need one request per posting for the description
 def workday(b):
     t, wd, site = b["key"]; base = f"https://{t}.{wd}.myworkdayjobs.com"; seen = {}
-    for q in ("engineering intern summer 2027", "materials mechanical intern")[:2 if b.get("own") else 1]:
-        for off in (0, 20, 40)[:3 if b.get("own") else 2]:
+    for q in ("engineering intern summer 2027",):
+        for off in (0, 20):
             ps = get(f"{base}/wday/cxs/{t}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}).get("jobPostings") or []
             for p in ps:
                 if p.get("title") and p.get("externalPath"):
@@ -156,3 +157,9 @@ def board_from_url(url, name):
     for sys, p in PATTERNS.items():
         m = re.search(p, url or "")
         if m: return dict(sys=sys, key=list(m.groups()), name=name)
+
+
+def job_from_url(url, name):
+    """A link to one particular Workday posting, so it can be checked directly every night."""
+    b = board_from_url(url, name); m = re.search(r"(/job/.+_[\w-]+)$", url or "")
+    if b and b["sys"] == "workday" and m: return job(b, m[1], name, url, "", "")

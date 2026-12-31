@@ -22,7 +22,7 @@ td a{color:var(--acc);font-weight:600}td small{display:block;color:var(--mut)}.d
 <div class="w" role="tabpanel"><table><thead><tr><th>Company</th><th>Job</th><th>Level</th><th>Location</th><th>Majors it asks for</th><th>Posted</th><th>Status</th></tr></thead><tbody id="b"></tbody></table><p class="none" id="n" hidden></p></div>
 <script>
 const L={fresh:"Freshmen can apply",any:"Undergrad, year not stated",upper:"Sophomore or above"},$=i=>document.getElementById(i),tabs=[...document.querySelectorAll("[role=tab]")];
-let J=[],T=["materials","mechanical","other"].includes(location.hash.slice(1))?location.hash.slice(1):"materials";
+let U="",J=[],T=["materials","mechanical","other"].includes(location.hash.slice(1))?location.hash.slice(1):"materials";
 const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const day=s=>s?new Date(s+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}):"Not given";
 function match(j){const q=$("q").value.toLowerCase().trim(),s=$("st").value,l=$("lv").value;
@@ -31,11 +31,11 @@ function draw(){const m=J.filter(match);tabs.forEach(b=>{const on=b.dataset.t===
  const r=m.filter(j=>j.tab===T).sort((a,b)=>(a.status<b.status)-(a.status>b.status)||(a.posted<b.posted)-(a.posted>b.posted));
  $("b").replaceChildren(...r.map(j=>{const tr=el("tr"),t=el("td"),a=el("a",j.title);if(/^https:\/\//.test(j.url))a.href=j.url;a.target="_blank";a.rel="noopener";t.append(a);
   const loc=j.location.slice(0,3).join("; ")+(j.location.length>3?` +${j.location.length-3} more`:""),mj=el("td",j.majors.join(", ")||"Not listed");mj.append(el("small",j.why));if(j.quote)mj.title=j.quote;
-  const st=el("td");st.append(el("span",j.status==="open"?"Open":"Closed","s "+j.status));if(j.closed)st.append(el("small",day(j.closed)));
+  const st=el("td");st.append(el("span",j.status==="open"?"Open":"Closed","s "+j.status));if(j.closed)st.append(el("small",day(j.closed)));else if(j.checked<U)st.append(el("small","as of "+day(j.checked)));
   const lv=el("td",L[j.level]);if(j.level_why)lv.title=j.level_why;if(/prefer|ideal|a plus/i.test(j.level_why||"")&&j.level==="any")lv.append(el("small","Has a class year preference"));
   tr.append(el("td",j.company),t,lv,el("td",loc),mj,el("td",day(j.posted),"d"),st);return tr}));
  $("n").hidden=!!r.length;$("n").textContent=J.length?"No jobs match these filters.":"No jobs yet. They appear after the first update finishes."}
 tabs.forEach((b,i)=>{b.onclick=()=>{T=b.dataset.t;history.replaceState(null,"","#"+T);draw()};b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=tabs[(i+d+3)%3];n.focus();n.click()}}});
 ["q","st","lv"].forEach(i=>$(i).oninput=draw);
-fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{J=d.jobs;$("u").textContent=d.updated?`Last checked ${new Date(d.updated).toLocaleString("en-US",{dateStyle:"medium",timeStyle:"short"})}. ${d.answered} company job boards read.`:"Waiting for the first update.";draw()}).catch(()=>{$("u").textContent="Couldn't load the job list. Try refreshing."});
+fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{J=d.jobs;U=(d.updated||"").slice(0,10);$("u").textContent=d.updated?`Last checked ${new Date(d.updated).toLocaleString("en-US",{dateStyle:"medium",timeStyle:"short"})}. ${d.answered} company job boards read.`:"Waiting for the first update.";draw()}).catch(()=>{$("u").textContent="Couldn't load the job list. Try refreshing."});
 </script></main></body></html>

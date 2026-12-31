@@ -1,4 +1,5 @@
 # Companies to always check. Format:  Name | link to any of their job postings
+# A link to one exact Workday posting also gets that job checked first every night.
 # Works for Workday, Greenhouse, Lever, Ashby, SmartRecruiters and Oracle job pages.
 Commonwealth Fusion Systems | https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08
 Formlabs | https://boards.greenhouse.io/formlabs
@@ -28,3 +29,7 @@ Alcoa | https://alcoa.wd5.myworkdayjobs.com/Careers/job/x
 Medtronic | https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/x
 Boeing | https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/x
 Carpenter Technology | https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/x
+RTX | https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871
+RTX | https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893757
+RTX | https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750
+P&G | https://pg.wd5.myworkdayjobs.com/1000/job/Mason/Research---Development-Scientist-Engineer-Intern-Summer-2027---Freshmen--Sophomores--and-Juniors_R000157846
