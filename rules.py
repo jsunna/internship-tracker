@@ -66,7 +66,7 @@ def majors(text):
     """Fields named where the posting talks about degrees, in the order it names them."""
     seg, found, quote, generic = segments(text), [], "", False
     for i, s in enumerate(seg):
-        if not DEGREE.search(s) or re.search(r"equal opportunity|protected veteran|tuition|company|leader in|our (?:world-class )?teams?\b|leading universit", s, I):
+        if not DEGREE.search(s) or re.search(r"equal opportunity|protected veteran|tuition|company|interface with|work(?:ing)? with|leader in|our (?:world-class )?teams?\b|leading universit", s, I):
             continue
         block = s
         if s.endswith(":"):                       # a list of majors follows
