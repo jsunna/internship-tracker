@@ -1,9 +1,104 @@
 {
-"answered": 1268,
-"boards": 1795,
+"answered": 1278,
+"boards": 1793,
 "jobs": [
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
+"closed": null,
+"company": "Northrop Grumman",
+"found": "2027-01-02",
+"id": "workday|ngc|wd1|northrop_grumman_external_site|/job/united-states-california-sunnyvale/xmlname-2027-quality-engineering-intern---sunnyvale-ca_r10264071",
+"key": [
+"ngc",
+"wd1",
+"Northrop_Grumman_External_Site"
+],
+"level": "upper",
+"level_why": "Be a student who is enrolled full-time and pursuing an undergraduate or graduate degree from an accredited college/university and will be enrolled full time in Fall 2027",
+"location": [
+"United States-California-Sunnyvale"
+],
+"majors": [],
+"posted": "2027-01-01",
+"quote": "",
+"ref": "/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "2027 Quality Engineering Intern - Sunnyvale CA",
+"url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071",
+"v": 6,
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2027-01-02",
+"closed": null,
+"company": "Northrop Grumman",
+"found": "2027-01-02",
+"id": "workday|ngc|wd1|northrop_grumman_external_site|/job/united-states-california-manhattan-beach/xmlname-2027-process---product-engineer-intern---redondo-beach-ca_r10264623",
+"key": [
+"ngc",
+"wd1",
+"Northrop_Grumman_External_Site"
+],
+"level": "upper",
+"level_why": "Be a student who is enrolled full-time and pursuing an undergraduate or graduate degree from an accredited college/university and will be enrolled full time in Fall 2027",
+"location": [
+"United States-California-Manhattan Beach"
+],
+"majors": [
+"Electrical",
+"Chemical",
+"Materials",
+"Mechanical"
+],
+"posted": "2027-01-01",
+"quote": "Be majoring in STEM disciplines aligned with the semiconductor industry; electrical engineering, chemical engineering, materials science and engineering, and mechanical engineering.",
+"ref": "/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "2027 Process & Product Engineer Intern - Redondo Beach CA",
+"url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|only_confidential_executive_recruiting|/job/richmond-usa/ge-vernova-steam-service-engineering-internship---summer-2027_r5063058-1",
+"key": [
+"gevernova",
+"wd5",
+"only_confidential_executive_recruiting"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Richmond"
+],
+"majors": [
+"Manufacturing",
+"Mechanical",
+"Nuclear",
+"Materials",
+"Industrial"
+],
+"posted": "2026-12-30",
+"quote": "• Gain understanding in areas like steam turbine design, manufacturing , operations, inspection, repairs and re-assembly",
+"ref": "/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Internship---Summer-2027_R5063058-1",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "GE Vernova Steam Service Engineering Internship - Summer 2027",
+"url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Internship---Summer-2027_R5063058-1",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "DC Water",
 "found": "2026-12-30",
@@ -34,7 +129,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "DC Water",
 "found": "2026-12-30",
@@ -66,7 +161,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "DC Water",
 "found": "2026-12-30",
@@ -96,7 +191,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "DC Water",
 "found": "2026-12-30",
@@ -126,7 +221,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -156,7 +251,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-31",
@@ -186,7 +281,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Dalio Family Office",
 "found": "2026-12-31",
@@ -212,7 +307,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Symbotic",
 "found": "2026-12-30",
@@ -242,7 +337,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Veolia",
 "found": "2026-12-30",
@@ -271,7 +366,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Syska Hennessy Group",
 "found": "2026-12-30",
@@ -299,7 +394,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Johnson & Johnson",
 "found": "2026-12-31",
@@ -334,7 +429,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Johnson & Johnson",
 "found": "2026-12-31",
@@ -362,7 +457,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -391,7 +486,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -420,7 +515,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -449,7 +544,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -478,7 +573,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -507,7 +602,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cologix",
 "found": "2026-12-30",
@@ -535,7 +630,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -562,7 +657,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -589,7 +684,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -616,7 +711,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -643,7 +738,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -670,7 +765,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -697,7 +792,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -724,7 +819,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -751,7 +846,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -778,7 +873,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -806,7 +901,39 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|only_confidential_executive_recruiting|/job/schenectady/ge-vernova--gas-power-field-engineering-intern-summer-2027_r5062024-1",
+"key": [
+"gevernova",
+"wd5",
+"only_confidential_executive_recruiting"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Schenectady"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Computer science"
+],
+"posted": "2026-12-23",
+"quote": "Currently pursuing a Bachelor's or Master's degree in Mechanical, Electrical, or Controls/Computer Engineering.",
+"ref": "/job/Schenectady/GE-Vernova--Gas-Power-Field-Engineering-Intern-Summer-2027_R5062024-1",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "GE Vernova, Gas Power Field Engineering Intern Summer 2027",
+"url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/GE-Vernova--Gas-Power-Field-Engineering-Intern-Summer-2027_R5062024-1",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "AECOM",
 "found": "2026-12-30",
@@ -832,7 +959,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -861,7 +988,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Overview Energy",
 "found": "2026-12-30",
@@ -890,7 +1017,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Overview Energy",
 "found": "2026-12-30",
@@ -920,7 +1047,73 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|vernova_externalsite|/job/chamblee/ge-vernova-lean-manufacturing-engineering-intern---summer-2027_r5062180-2",
+"key": [
+"gevernova",
+"wd5",
+"vernova_externalsite"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Chamblee"
+],
+"majors": [
+"Mechanical",
+"Industrial",
+"Aerospace",
+"Materials"
+],
+"posted": "2026-12-22",
+"quote": "Currently pursuing a Bachelors or Masters in Mechanical, Industrial, Aerospace, or Materials Science Engineering.",
+"ref": "/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "GE Vernova Lean Manufacturing Engineering Intern - Summer 2027",
+"url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|only_confidential_executive_recruiting|/job/chamblee/ge-vernova-lean-manufacturing-engineering-intern---summer-2027_r5062180-1",
+"key": [
+"gevernova",
+"wd5",
+"only_confidential_executive_recruiting"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Chamblee"
+],
+"majors": [
+"Mechanical",
+"Industrial",
+"Aerospace",
+"Materials"
+],
+"posted": "2026-12-22",
+"quote": "Currently pursuing a Bachelors or Masters in Mechanical, Industrial, Aerospace, or Materials Science Engineering.",
+"ref": "/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-1",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "GE Vernova Lean Manufacturing Engineering Intern - Summer 2027",
+"url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-1",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "General Motors",
 "found": "2026-12-31",
@@ -950,7 +1143,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "General Motors",
 "found": "2026-12-31",
@@ -981,7 +1174,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "General Motors",
 "found": "2026-12-31",
@@ -1011,7 +1204,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -1039,7 +1232,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -1066,7 +1259,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Idaho National Laboratory",
 "found": "2026-12-31",
@@ -1098,7 +1291,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Phoenix Contact",
 "found": "2026-12-30",
@@ -1124,7 +1317,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hadrian",
 "found": "2026-12-30",
@@ -1150,7 +1343,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cowboy Space",
 "found": "2026-12-30",
@@ -1184,7 +1377,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Collaborative Robotics",
 "found": "2026-12-30",
@@ -1213,7 +1406,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Leidos",
 "found": "2026-12-31",
@@ -1247,7 +1440,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "General Motors",
 "found": "2026-12-31",
@@ -1307,7 +1500,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -1337,7 +1530,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -1367,7 +1560,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Howmet Aerospace",
 "found": "2026-12-30",
@@ -1397,7 +1590,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2026-12-30",
 "company": "Howmet Aerospace",
 "found": "2026-12-30",
@@ -1424,7 +1617,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2026-12-30",
 "company": "Howmet Aerospace",
 "found": "2026-12-30",
@@ -1451,7 +1644,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Idaho National Laboratory",
 "found": "2026-12-31",
@@ -1482,7 +1675,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "AirCapture",
 "found": "2026-12-30",
@@ -1511,7 +1704,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Montenson",
 "found": "2026-12-30",
@@ -1538,7 +1731,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Montenson",
 "found": "2026-12-30",
@@ -1565,7 +1758,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -1598,7 +1791,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Corsair",
 "found": "2026-12-30",
@@ -1629,7 +1822,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Arcadis",
 "found": "2026-12-30",
@@ -1662,7 +1855,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Verkada",
 "found": "2026-12-30",
@@ -1690,7 +1883,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Shield AI",
 "found": "2026-12-30",
@@ -1720,7 +1913,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "GlobalFoundries",
 "found": "2026-12-31",
@@ -1751,7 +1944,40 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|only_confidential_executive_recruiting|/job/schenectady/ge-vernova---schenectady-manufacturing-engineering-summer-fall-co-op--6-12-months-_r5062511-1",
+"key": [
+"gevernova",
+"wd5",
+"only_confidential_executive_recruiting"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Schenectady"
+],
+"majors": [
+"Mechanical",
+"Industrial",
+"Electrical",
+"Chemical"
+],
+"posted": "2026-12-17",
+"quote": "Must be enrolled in a full-time undergraduate or graduate program from an accredited college or university in Mechanical Engineering, Industrial Engineering, Electrical Engineering, Chemical Engineering or a related engi",
+"ref": "/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-1",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)",
+"url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-1",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "Veolia",
 "found": "2026-12-30",
@@ -1783,7 +2009,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Veolia",
 "found": "2026-12-30",
@@ -1812,7 +2038,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Veolia",
 "found": "2026-12-30",
@@ -1840,7 +2066,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2026-12-31",
 "company": "Sherwin-Williams",
 "found": "2026-12-30",
@@ -1872,7 +2098,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Standard Aero",
 "found": "2026-12-30",
@@ -1899,7 +2125,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Endeavour",
 "found": "2026-12-30",
@@ -1927,7 +2153,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Antares Nuclear",
 "found": "2026-12-30",
@@ -1953,7 +2179,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "GlobalFoundries",
 "found": "2026-12-31",
@@ -1986,7 +2212,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "GE Aerospace",
 "found": "2026-12-30",
@@ -2016,11 +2242,11 @@
 "tab": "other",
 "title": "GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship",
 "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1",
-"v": 5,
+"v": 6,
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Idaho National Laboratory",
 "found": "2026-12-31",
@@ -2053,7 +2279,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2026-12-31",
 "company": "Sherwin-Williams",
 "found": "2026-12-30",
@@ -2085,7 +2311,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2026-12-31",
 "company": "Sherwin-Williams",
 "found": "2026-12-30",
@@ -2117,7 +2343,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Endeavour",
 "found": "2026-12-30",
@@ -2147,7 +2373,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -2174,7 +2400,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Collaborative Robotics",
 "found": "2026-12-30",
@@ -2203,7 +2429,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Collaborative Robotics",
 "found": "2026-12-30",
@@ -2232,7 +2458,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Collaborative Robotics",
 "found": "2026-12-30",
@@ -2262,7 +2488,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Boeing",
 "found": "2026-12-31",
@@ -2306,7 +2532,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Veolia",
 "found": "2026-12-30",
@@ -2338,7 +2564,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -2365,7 +2591,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Clarity Innovations",
 "found": "2026-12-30",
@@ -2391,7 +2617,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Western Magnetics",
 "found": "2026-12-30",
@@ -2417,7 +2643,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Skydio",
 "found": "2026-12-30",
@@ -2447,7 +2673,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Collaborative Robotics",
 "found": "2026-12-30",
@@ -2475,7 +2701,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "7-Eleven",
 "found": "2026-12-30",
@@ -2507,7 +2733,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -2534,11 +2760,11 @@
 "tab": "other",
 "title": "Chemical Analysis Intern (Summer 2027) (On-Site)",
 "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Chemical-Analysis-Intern--Summer-2027---On-Site-_01893966",
-"v": 5,
+"v": 6,
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Xcimer Energy",
 "found": "2026-12-30",
@@ -2569,7 +2795,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Xcimer Energy",
 "found": "2026-12-30",
@@ -2600,7 +2826,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Terranova",
 "found": "2026-12-30",
@@ -2630,7 +2856,37 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|only_confidential_executive_recruiting|/job/remote/ge-vernova-technical-field-advisor-intern---2027_r5058143-2",
+"key": [
+"gevernova",
+"wd5",
+"only_confidential_executive_recruiting"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Remote"
+],
+"majors": [
+"Mechanical"
+],
+"posted": "2026-12-11",
+"quote": "Currently pursing a bachelor's degree from an accredited university in Mechanical Engineering or a related field",
+"ref": "/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-2",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "GE Vernova Technical Field Advisor Intern - 2027",
+"url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-2",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "Nokia",
 "found": "2026-12-30",
@@ -2661,7 +2917,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "MetOx International",
 "found": "2026-12-30",
@@ -2690,7 +2946,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Atoms",
 "found": "2026-12-30",
@@ -2721,7 +2977,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Atoms",
 "found": "2026-12-30",
@@ -2752,7 +3008,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vital Lyfe",
 "found": "2026-12-30",
@@ -2781,7 +3037,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vital Lyfe",
 "found": "2026-12-30",
@@ -2811,7 +3067,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "The American Housing Corporation",
 "found": "2026-12-30",
@@ -2841,7 +3097,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Motorola",
 "found": "2026-12-31",
@@ -2872,7 +3128,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-31",
@@ -2887,23 +3143,20 @@
 "location": [
 "Pittsfield, MA"
 ],
-"majors": [
-"Electrical",
-"Mechanical"
-],
+"majors": [],
 "posted": "2026-12-10",
-"quote": "Ability to interface with persons of multiple disciplines and job functions, including software engineers, electrical engineers, mechanical engineers, program managers, production personnel, and outside vendors.",
+"quote": "",
 "ref": "/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871",
 "status": "open",
 "sys": "workday",
-"tab": "mechanical",
+"tab": "other",
 "title": "Trident General Engineering Intern",
 "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871",
 "v": 6,
-"why": "Lists mechanical, not materials"
+"why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -2932,11 +3185,11 @@
 "tab": "mechanical",
 "title": "Intern: Quality Engineering (Summer 2027)",
 "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -2963,7 +3216,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "UntilLabs",
 "found": "2026-12-30",
@@ -2993,7 +3246,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hermeus",
 "found": "2026-12-30",
@@ -3019,7 +3272,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Lucid Motors",
 "found": "2026-12-30",
@@ -3049,7 +3302,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Lexington Medical",
 "found": "2026-12-30",
@@ -3078,7 +3331,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -3110,7 +3363,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Menasha Corporation",
 "found": "2026-12-30",
@@ -3142,7 +3395,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Menasha Corporation",
 "found": "2026-12-30",
@@ -3174,7 +3427,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -3202,7 +3455,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -3230,7 +3483,42 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|only_confidential_executive_recruiting|/job/greenville/ge-vernova-gas-power-greenville-manufacturing-summer-2027-internship_r5061397-1",
+"key": [
+"gevernova",
+"wd5",
+"only_confidential_executive_recruiting"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Greenville"
+],
+"majors": [
+"Industrial",
+"Aerospace",
+"Chemical",
+"Electrical",
+"Materials",
+"Mechanical"
+],
+"posted": "2026-12-09",
+"quote": "Following majors accepted: Industrial Engineering, Aeronautical Engineering, Aerospace Engineering, Chemical Engineering, Electrical Engineering, Material Science Engineering, Mechanical Engineering.",
+"ref": "/job/Greenville/GE-Vernova-Gas-Power-Greenville-Manufacturing-Summer-2027-Internship_R5061397-1",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "GE Vernova Gas Power Greenville Manufacturing Summer 2027 Internship",
+"url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Greenville/GE-Vernova-Gas-Power-Greenville-Manufacturing-Summer-2027-Internship_R5061397-1",
+"v": 6,
+"why": "Several majors fit"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -3260,7 +3548,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "AbbVie",
 "found": "2026-12-30",
@@ -3290,7 +3578,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "P&G",
 "found": "2026-12-30",
@@ -3314,11 +3602,11 @@
 "tab": "other",
 "title": "University of Cincinnati Associate Researcher Co-Op",
 "url": "https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/University-of-Cincinnati-Associate-Researcher-Co-Op_R000164170",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "P&G",
 "found": "2026-12-30",
@@ -3342,11 +3630,11 @@
 "tab": "other",
 "title": "Cincinnati State Associate Researcher Co-Op",
 "url": "https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/Cincinnati-State-Associate-Researcher-Co-Op_R000164168",
-"v": 5,
+"v": 6,
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -3373,7 +3661,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Samsung Research America",
 "found": "2026-12-30",
@@ -3401,7 +3689,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Samsung Research America",
 "found": "2026-12-30",
@@ -3429,7 +3717,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Planet Labs",
 "found": "2026-12-30",
@@ -3459,7 +3747,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Lucid Motors",
 "found": "2026-12-30",
@@ -3489,7 +3777,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "3M",
 "found": "2026-12-31",
@@ -3521,7 +3809,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Robert Bosch Venture Capital",
 "found": "2026-12-30",
@@ -3547,7 +3835,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Nokia",
 "found": "2026-12-30",
@@ -3577,7 +3865,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -3606,7 +3894,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "iCapital Network",
 "found": "2026-12-30",
@@ -3632,7 +3920,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Echodyne",
 "found": "2026-12-30",
@@ -3698,7 +3986,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -3728,7 +4016,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Applied Materials",
 "found": "2026-12-31",
@@ -3760,7 +4048,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "First Solar",
 "found": "2026-12-30",
@@ -3791,7 +4079,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Neptune Medical",
 "found": "2026-12-30",
@@ -3821,7 +4109,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -3850,7 +4138,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Howmet Aerospace",
 "found": "2026-12-30",
@@ -3880,7 +4168,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Howmet Aerospace",
 "found": "2026-12-30",
@@ -3910,7 +4198,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Howmet Aerospace",
 "found": "2026-12-30",
@@ -3940,7 +4228,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Howmet Aerospace",
 "found": "2026-12-30",
@@ -3970,7 +4258,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Oceaneering",
 "found": "2026-12-30",
@@ -4000,7 +4288,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Starfish Space",
 "found": "2026-12-30",
@@ -4028,7 +4316,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Starfish Space",
 "found": "2026-12-30",
@@ -4057,7 +4345,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Starfish Space",
 "found": "2026-12-30",
@@ -4085,7 +4373,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -4113,7 +4401,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Oceaneering",
 "found": "2026-12-30",
@@ -4146,7 +4434,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Formlabs",
 "found": "2026-12-30",
@@ -4172,7 +4460,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rivet Industries",
 "found": "2026-12-30",
@@ -4202,7 +4490,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -4233,7 +4521,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -4262,7 +4550,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fortive",
 "found": "2026-12-30",
@@ -4294,7 +4582,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Skydio",
 "found": "2026-12-30",
@@ -4320,7 +4608,40 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|vernova_externalsite|/job/niskayuna/ge-vernova-advanced-research-fellow-intern---materials-coating---modeling---summer-2027_r5059861-2",
+"key": [
+"gevernova",
+"wd5",
+"vernova_externalsite"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Niskayuna"
+],
+"majors": [
+"Materials",
+"Mechanical",
+"Chemical",
+"Physics"
+],
+"posted": "2026-11-30",
+"quote": "Currently enrolled in a PhD program in Materials Science & Engineering, Mechanical Engineering, Chemical Engineering, Applied Physics or a closely related field at an ABET accredited university.",
+"ref": "/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-2",
+"status": "open",
+"sys": "workday",
+"tab": "materials",
+"title": "GE Vernova Advanced Research Fellow Intern - Materials Coating & Modeling - Summer 2027",
+"url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-2",
+"v": 6,
+"why": "Materials work, and lists materials"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -4348,7 +4669,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Ralliant",
 "found": "2026-12-30",
@@ -4375,7 +4696,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pella",
 "found": "2026-12-30",
@@ -4402,7 +4723,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Toyota Research Institute",
 "found": "2026-12-30",
@@ -4432,7 +4753,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -4461,7 +4782,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Berkshire Hathaway Energy",
 "found": "2026-12-30",
@@ -4488,7 +4809,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Berkshire Hathaway Energy",
 "found": "2026-12-30",
@@ -4515,7 +4836,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Shield AI",
 "found": "2026-12-30",
@@ -4541,7 +4862,75 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|vernova_externalsite|/job/charleroi-usa/ge-vernova-engineering-automation-internship---summer-2027_r5059697-2",
+"key": [
+"gevernova",
+"wd5",
+"vernova_externalsite"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Charleroi"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Computer science",
+"Industrial",
+"Systems"
+],
+"posted": "2026-11-24",
+"quote": "Current enrollment in an undergraduate or graduate degree program in mechanical, electrical, computer science, industrial or systems engineering, or a related technical discipline.",
+"ref": "/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "GE Vernova Engineering Automation Internship - Summer 2027",
+"url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2027-01-02",
+"closed": null,
+"company": "GE Vernova",
+"found": "2027-01-02",
+"id": "workday|gevernova|wd5|only_confidential_executive_recruiting|/job/charleroi-usa/ge-vernova-engineering-automation-internship---summer-2027_r5059697-1",
+"key": [
+"gevernova",
+"wd5",
+"only_confidential_executive_recruiting"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Charleroi"
+],
+"majors": [
+"Mechanical",
+"Electrical",
+"Computer science",
+"Industrial",
+"Systems"
+],
+"posted": "2026-11-24",
+"quote": "Current enrollment in an undergraduate or graduate degree program in mechanical, electrical, computer science, industrial or systems engineering, or a related technical discipline.",
+"ref": "/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-1",
+"status": "open",
+"sys": "workday",
+"tab": "mechanical",
+"title": "GE Vernova Engineering Automation Internship - Summer 2027",
+"url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-1",
+"v": 6,
+"why": "Lists mechanical, not materials"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "Draper",
 "found": "2026-12-30",
@@ -4572,7 +4961,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Applied Materials",
 "found": "2026-12-31",
@@ -4604,7 +4993,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Legrand",
 "found": "2026-12-30",
@@ -4637,7 +5026,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "QuEra Computing",
 "found": "2026-12-30",
@@ -4663,7 +5052,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Apex",
 "found": "2026-12-30",
@@ -4692,7 +5081,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -4722,7 +5111,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -4754,7 +5143,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -4786,7 +5175,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -4812,11 +5201,11 @@
 "tab": "materials",
 "title": "Metallurgy Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Metallurgy-Intern_27046",
-"v": 5,
+"v": 6,
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "3M",
 "found": "2026-12-31",
@@ -4867,7 +5256,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "3M",
 "found": "2026-12-30",
@@ -4899,7 +5288,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "3M",
 "found": "2026-12-31",
@@ -4931,7 +5320,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -4958,7 +5347,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Oceaneering",
 "found": "2026-12-30",
@@ -4985,7 +5374,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "First Resonance",
 "found": "2026-12-30",
@@ -5015,7 +5404,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "The Allen Institute for AI",
 "found": "2026-12-30",
@@ -5041,7 +5430,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pacific Fusion",
 "found": "2026-12-30",
@@ -5069,7 +5458,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Lucid Motors",
 "found": "2026-12-30",
@@ -5098,7 +5487,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rehlko",
 "found": "2026-12-30",
@@ -5131,7 +5520,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "UL Solutions",
 "found": "2026-12-30",
@@ -5161,7 +5550,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pivotal Aero",
 "found": "2026-12-30",
@@ -5191,7 +5580,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Lucid Motors",
 "found": "2026-12-30",
@@ -5222,7 +5611,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -5252,7 +5641,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -5276,11 +5665,11 @@
 "tab": "other",
 "title": "Systems Engineering Intern (Summer 2027) - Onsite",
 "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Systems-Engineering-Intern--Summer-2027----Onsite_01869961",
-"v": 5,
+"v": 6,
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Cummins",
 "found": "2026-12-30",
@@ -5307,7 +5696,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -5337,7 +5726,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Idaho National Laboratory",
 "found": "2026-12-31",
@@ -5370,7 +5759,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Flagship Pioneering",
 "found": "2026-12-30",
@@ -5399,7 +5788,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Castelion",
 "found": "2026-12-30",
@@ -5432,7 +5821,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "REGENT",
 "found": "2026-12-30",
@@ -5458,7 +5847,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -5485,11 +5874,11 @@
 "tab": "other",
 "title": "Systems Engineering Intern - Open Systems Solutions - Summer 2027 - Onsite",
 "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Intern---Open-Systems-Solutions---Summer-2027---Onsite_01887898",
-"v": 5,
+"v": 6,
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "RTX",
 "found": "2026-12-30",
@@ -5517,11 +5906,11 @@
 "tab": "other",
 "title": "Systems Engineering Intern - Open Systems Solutions - Summer 2027 - Onsite",
 "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-104--400-Collins-Rd-NE--BLDG-104/Systems-Engineering-Intern---Open-Systems-Solutions---Summer-2027---Onsite_01887900",
-"v": 5,
+"v": 6,
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "The American Housing Corporation",
 "found": "2026-12-30",
@@ -5549,7 +5938,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "General Motors",
 "found": "2026-12-31",
@@ -5582,7 +5971,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -5611,10 +6000,11 @@
 "tab": "other",
 "title": "Product Development Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875",
+"v": 6,
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -5648,7 +6038,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Nokia",
 "found": "2026-12-30",
@@ -5680,7 +6070,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pacific Fusion",
 "found": "2026-12-30",
@@ -5710,7 +6100,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pacific Fusion",
 "found": "2026-12-30",
@@ -5738,7 +6128,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pacific Fusion",
 "found": "2026-12-30",
@@ -5767,7 +6157,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Astronics",
 "found": "2026-12-30",
@@ -5793,7 +6183,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -5820,7 +6210,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fanatics",
 "found": "2026-12-30",
@@ -5846,7 +6236,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fanatics",
 "found": "2026-12-30",
@@ -5875,7 +6265,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fanatics",
 "found": "2026-12-30",
@@ -5905,7 +6295,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Lansing Board of Water & Light",
 "found": "2026-12-30",
@@ -5938,7 +6328,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": "2026-12-31",
 "company": "GE Aerospace",
 "found": "2026-12-30",
@@ -5971,7 +6361,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -5999,11 +6389,11 @@
 "tab": "mechanical",
 "title": "Product Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Product-Engineering-Intern_REQ-15848",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "SharkNinja",
 "found": "2026-12-30",
@@ -6029,7 +6419,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Reliable Robotics",
 "found": "2026-12-30",
@@ -6058,7 +6448,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Reliable Robotics",
 "found": "2026-12-30",
@@ -6089,7 +6479,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Reliable Robotics",
 "found": "2026-12-30",
@@ -6118,7 +6508,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Reliable Robotics",
 "found": "2026-12-30",
@@ -6146,7 +6536,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Reliable Robotics",
 "found": "2026-12-30",
@@ -6175,7 +6565,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Reliable Robotics",
 "found": "2026-12-30",
@@ -6206,7 +6596,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Reliable Robotics",
 "found": "2026-12-30",
@@ -6237,7 +6627,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Reliable Robotics",
 "found": "2026-12-30",
@@ -6267,7 +6657,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6300,7 +6690,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6330,11 +6720,11 @@
 "tab": "mechanical",
 "title": "Equipment Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Equipment-Engineering-Intern_REQ-15882",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6368,7 +6758,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6400,7 +6790,7 @@
 "tab": "other",
 "title": "Quality Engineering Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Quality-Engineering-Intern_REQ-15878",
-"v": 5,
+"v": 6,
 "why": "Several majors fit"
 },
 {
@@ -6436,7 +6826,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-31",
@@ -6495,7 +6885,7 @@
 "why": "Lists materials, not mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -6526,7 +6916,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hoffman Construction",
 "found": "2026-12-30",
@@ -6553,7 +6943,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zoox",
 "found": "2026-12-30",
@@ -6584,7 +6974,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Lightmatter",
 "found": "2026-12-30",
@@ -6613,7 +7003,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Castelion",
 "found": "2026-12-30",
@@ -6642,7 +7032,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "REGENT",
 "found": "2026-12-30",
@@ -6671,7 +7061,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "REGENT",
 "found": "2026-12-30",
@@ -6697,7 +7087,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6724,11 +7114,11 @@
 "tab": "other",
 "title": "R&D Intern",
 "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Franklin-MA/R-D-Intern_REQ-15857-1",
-"v": 5,
+"v": 6,
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6759,7 +7149,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6793,7 +7183,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6823,7 +7213,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-30",
@@ -6856,7 +7246,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Entegris",
 "found": "2026-12-31",
@@ -6888,7 +7278,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Western Digital",
 "found": "2026-12-30",
@@ -6922,7 +7312,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Clean Harbors",
 "found": "2026-12-30",
@@ -6952,7 +7342,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -6983,7 +7373,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2027-01-01",
 "company": "REGENT",
 "found": "2026-12-30",
@@ -7009,7 +7399,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -7036,7 +7426,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Standard Aero",
 "found": "2026-12-30",
@@ -7063,7 +7453,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pivotal Aero",
 "found": "2026-12-30",
@@ -7089,7 +7479,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pivotal Aero",
 "found": "2026-12-30",
@@ -7118,7 +7508,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Shield AI",
 "found": "2026-12-30",
@@ -7146,7 +7536,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Illumio",
 "found": "2026-12-30",
@@ -7172,7 +7562,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zoox",
 "found": "2026-12-30",
@@ -7201,7 +7591,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Moss",
 "found": "2026-12-30",
@@ -7227,7 +7617,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Baker Hughes",
 "found": "2026-12-30",
@@ -7255,7 +7645,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Baker Hughes",
 "found": "2026-12-30",
@@ -7283,7 +7673,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Baker Hughes",
 "found": "2026-12-30",
@@ -7311,7 +7701,35 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
+"closed": null,
+"company": "Baker Hughes",
+"found": "2027-01-02",
+"id": "workday|bakerhughes|wd5|bakerhughes|/job/us-ca-shafter-3901-fanucchi-way/field-engineer-intern---summer-2027-opportunities_r168901",
+"key": [
+"bakerhughes",
+"wd5",
+"BakerHughes"
+],
+"level": "any",
+"level_why": "",
+"location": [
+"Shafter, CA"
+],
+"majors": [],
+"posted": "2026-11-06",
+"quote": "",
+"ref": "/job/US-CA-SHAFTER-3901-FANUCCHI-WAY/Field-Engineer-Intern---Summer-2027-Opportunities_R168901",
+"status": "open",
+"sys": "workday",
+"tab": "other",
+"title": "Field Engineer Intern - Summer 2027 Opportunities",
+"url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-CA-SHAFTER-3901-FANUCCHI-WAY/Field-Engineer-Intern---Summer-2027-Opportunities_R168901",
+"v": 6,
+"why": "Open to engineering majors in general"
+},
+{
+"checked": "2027-01-02",
 "closed": null,
 "company": "Clean Harbors",
 "found": "2026-12-30",
@@ -7342,7 +7760,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Standard Aero",
 "found": "2026-12-30",
@@ -7373,7 +7791,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2027-01-01",
 "company": "REGENT",
 "found": "2026-12-30",
@@ -7403,7 +7821,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2027-01-01",
 "company": "REGENT",
 "found": "2026-12-30",
@@ -7434,7 +7852,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": "2026-12-31",
 "company": "GE Aerospace",
 "found": "2026-12-30",
@@ -7466,7 +7884,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Oceaneering",
 "found": "2026-12-30",
@@ -7496,7 +7914,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "General Matter",
 "found": "2026-12-30",
@@ -7526,7 +7944,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Draper",
 "found": "2026-12-30",
@@ -7558,7 +7976,7 @@
 "why": "Lists materials, not mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Draper",
 "found": "2026-12-30",
@@ -7590,7 +8008,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -7618,11 +8036,11 @@
 "tab": "mechanical",
 "title": "Process Engineering Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Process-Engineering-Intern_26978",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Berkshire Hathaway Energy",
 "found": "2026-12-30",
@@ -7654,7 +8072,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Berkshire Hathaway Energy",
 "found": "2026-12-30",
@@ -7686,7 +8104,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Berkshire Hathaway Energy",
 "found": "2026-12-30",
@@ -7718,7 +8136,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Berkshire Hathaway Energy",
 "found": "2026-12-30",
@@ -7750,7 +8168,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Commonwealth Fusion Systems",
 "found": "2026-12-30",
@@ -7780,7 +8198,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Nex",
 "found": "2026-12-30",
@@ -7806,7 +8224,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pennsylvania State University",
 "found": "2026-12-31",
@@ -7839,7 +8257,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zoox",
 "found": "2026-12-30",
@@ -7871,7 +8289,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zoox",
 "found": "2026-12-30",
@@ -7901,7 +8319,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zoox",
 "found": "2026-12-30",
@@ -7932,7 +8350,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -7962,7 +8380,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Astro Mechanica",
 "found": "2026-12-30",
@@ -7991,7 +8409,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Astro Mechanica",
 "found": "2026-12-30",
@@ -8020,7 +8438,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Astro Mechanica",
 "found": "2026-12-30",
@@ -8050,7 +8468,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8079,7 +8497,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8108,7 +8526,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8137,7 +8555,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8166,7 +8584,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8193,7 +8611,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8223,7 +8641,7 @@
 "why": "Lists materials, not mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8253,7 +8671,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8283,7 +8701,7 @@
 "why": "Lists materials, not mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stratolaunch",
 "found": "2026-12-30",
@@ -8313,7 +8731,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Nordson",
 "found": "2026-12-30",
@@ -8341,7 +8759,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -8371,11 +8789,11 @@
 "tab": "materials",
 "title": "R&D Materials Characterization Intern",
 "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/R-D-Materials-Characterization-Intern_26966",
-"v": 5,
+"v": 6,
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Oceaneering",
 "found": "2026-12-30",
@@ -8410,7 +8828,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Standard Aero",
 "found": "2026-12-30",
@@ -8437,7 +8855,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Allen Control Systems",
 "found": "2026-12-30",
@@ -8468,7 +8886,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mayo Clinic",
 "found": "2026-12-30",
@@ -8495,7 +8913,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Castelion",
 "found": "2026-12-30",
@@ -8524,7 +8942,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Shield AI",
 "found": "2026-12-30",
@@ -8556,7 +8974,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Applied Materials",
 "found": "2026-12-31",
@@ -8587,7 +9005,7 @@
 "why": "Lists materials, not mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "AbbVie",
 "found": "2026-12-30",
@@ -8617,7 +9035,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -8644,7 +9062,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -8674,7 +9092,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Skydio",
 "found": "2026-12-30",
@@ -8703,7 +9121,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Skydio",
 "found": "2026-12-30",
@@ -8729,7 +9147,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Symbotic",
 "found": "2026-12-30",
@@ -8761,7 +9179,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pennsylvania State University",
 "found": "2026-12-31",
@@ -8789,7 +9207,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8816,7 +9234,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "DoorDash",
 "found": "2026-12-30",
@@ -8846,7 +9264,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rivian and Volkswagen Group Technologies",
 "found": "2026-12-30",
@@ -8875,7 +9293,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8907,7 +9325,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -8935,7 +9353,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -8966,7 +9384,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -8995,7 +9413,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -9024,7 +9442,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -9054,7 +9472,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Berkshire Hathaway Energy",
 "found": "2026-12-30",
@@ -9086,7 +9504,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Clean Harbors",
 "found": "2026-12-30",
@@ -9117,7 +9535,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -9146,7 +9564,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -9181,7 +9599,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -9212,7 +9630,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -9243,7 +9661,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pennsylvania State University",
 "found": "2026-12-31",
@@ -9273,7 +9691,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Inversion Space",
 "found": "2026-12-30",
@@ -9304,7 +9722,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -9332,7 +9750,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -9362,7 +9780,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Howmet Aerospace",
 "found": "2026-12-30",
@@ -9393,7 +9811,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Simbe Robotics",
 "found": "2026-12-30",
@@ -9422,7 +9840,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Inversion Space",
 "found": "2026-12-30",
@@ -9448,7 +9866,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Inversion Space",
 "found": "2026-12-30",
@@ -9477,7 +9895,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "EQT Corporation",
 "found": "2026-12-30",
@@ -9503,7 +9921,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -9533,7 +9951,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Skydio",
 "found": "2026-12-30",
@@ -9563,7 +9981,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-31",
@@ -9594,7 +10012,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-31",
@@ -9627,7 +10045,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -9660,7 +10078,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Blue Origin",
 "found": "2026-12-30",
@@ -9691,7 +10109,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carlisle Companies",
 "found": "2026-12-30",
@@ -9722,7 +10140,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Syska Hennessy Group",
 "found": "2026-12-30",
@@ -9750,7 +10168,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Shield AI",
 "found": "2026-12-30",
@@ -9781,7 +10199,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -9808,7 +10226,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Advanced Space",
 "found": "2026-12-30",
@@ -9834,7 +10252,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -9861,7 +10279,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -9888,7 +10306,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -9915,7 +10333,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -9945,7 +10363,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Syska Hennessy Group",
 "found": "2026-12-30",
@@ -9973,7 +10391,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "SharkNinja",
 "found": "2026-12-30",
@@ -9999,7 +10417,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rugged Robotics",
 "found": "2026-12-30",
@@ -10025,7 +10443,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -10053,7 +10471,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "P&G",
 "found": "2026-12-31",
@@ -10089,7 +10507,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Carpenter Technology",
 "found": "2026-12-30",
@@ -10105,11 +10523,10 @@
 "Reading, PA"
 ],
 "majors": [
-"Industrial",
 "Mechanical"
 ],
 "posted": "2026-10-06",
-"quote": "The selected candidate will be onboarded as a maintenance trainee intern and will work with our current maintenance team and supervisors in an industrial maintenance discipline.",
+"quote": "Must be enrolled at an accredited university/college/trade school and be pursuing at least a two-year technical degree in Mechanical Maintenance or equivalent area and have completed the first year of core technical cour",
 "ref": "/job/Reading-PA/Maintenance-Intern---Mechanical_26885",
 "status": "open",
 "sys": "workday",
@@ -10120,7 +10537,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -10147,7 +10564,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Relay",
 "found": "2026-12-30",
@@ -10177,7 +10594,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -10204,7 +10621,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -10237,7 +10654,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -10268,7 +10685,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -10298,7 +10715,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Bedrock Robotics",
 "found": "2026-12-30",
@@ -10328,7 +10745,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Muon Space",
 "found": "2026-12-30",
@@ -10359,7 +10776,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Micron Technology",
 "found": "2026-12-31",
@@ -10395,7 +10812,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "GlobalFoundries",
 "found": "2026-12-31",
@@ -10428,7 +10845,7 @@
 "why": "Lists materials, not mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -10457,7 +10874,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -10486,7 +10903,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "UL Solutions",
 "found": "2026-12-30",
@@ -10518,7 +10935,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -10548,7 +10965,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Oceaneering",
 "found": "2026-12-30",
@@ -10577,7 +10994,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Varda Space",
 "found": "2026-12-30",
@@ -10603,7 +11020,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Varda Space",
 "found": "2026-12-30",
@@ -10629,7 +11046,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Varda Space",
 "found": "2026-12-30",
@@ -10660,7 +11077,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -10692,7 +11109,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -10720,7 +11137,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hermeus",
 "found": "2026-12-30",
@@ -10746,7 +11163,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Beta Technologies",
 "found": "2026-12-30",
@@ -10780,7 +11197,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Muon Space",
 "found": "2026-12-30",
@@ -10806,7 +11223,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Ralliant",
 "found": "2026-12-30",
@@ -10833,7 +11250,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Ralliant",
 "found": "2026-12-30",
@@ -10860,7 +11277,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Freeform",
 "found": "2026-12-30",
@@ -10889,7 +11306,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "UL Solutions",
 "found": "2026-12-30",
@@ -10922,7 +11339,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Flagship Pioneering",
 "found": "2026-12-30",
@@ -10948,7 +11365,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -10975,7 +11392,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "CesiumAstro",
 "found": "2026-12-30",
@@ -11006,7 +11423,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Bedrock Robotics",
 "found": "2026-12-30",
@@ -11032,7 +11449,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Continental",
 "found": "2026-12-30",
@@ -11060,7 +11477,7 @@
 "why": "Lists aerospace or chemical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -11087,7 +11504,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mill",
 "found": "2026-12-30",
@@ -11115,7 +11532,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -11148,7 +11565,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Continental",
 "found": "2026-12-30",
@@ -11179,7 +11596,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hermeus",
 "found": "2026-12-30",
@@ -11205,7 +11622,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Symbotic",
 "found": "2026-12-30",
@@ -11237,7 +11654,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Stantec",
 "found": "2026-12-30",
@@ -11268,7 +11685,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Tanium",
 "found": "2026-12-30",
@@ -11294,7 +11711,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Zekelman Industries",
 "found": "2026-12-30",
@@ -11327,7 +11744,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Clean Harbors",
 "found": "2026-12-30",
@@ -11358,7 +11775,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Formlabs",
 "found": "2026-12-30",
@@ -11384,7 +11801,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "SharkNinja",
 "found": "2026-12-30",
@@ -11414,7 +11831,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "SharkNinja",
 "found": "2026-12-30",
@@ -11444,7 +11861,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "SharkNinja",
 "found": "2026-12-30",
@@ -11470,7 +11887,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "SharkNinja",
 "found": "2026-12-30",
@@ -11496,7 +11913,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -11524,7 +11941,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -11552,7 +11969,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -11580,7 +11997,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Formlabs",
 "found": "2026-12-30",
@@ -11606,7 +12023,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Avery Dennison",
 "found": "2026-12-30",
@@ -11637,7 +12054,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "CesiumAstro",
 "found": "2026-12-30",
@@ -11666,7 +12083,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "CesiumAstro",
 "found": "2026-12-30",
@@ -11697,7 +12114,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "CesiumAstro",
 "found": "2026-12-30",
@@ -11726,7 +12143,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -11754,7 +12171,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -11782,7 +12199,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -11810,7 +12227,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -11838,7 +12255,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rendezvous Robotics",
 "found": "2026-12-30",
@@ -11867,7 +12284,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Gecko Robotics",
 "found": "2026-12-30",
@@ -11895,7 +12312,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Pace",
 "found": "2026-12-30",
@@ -11921,7 +12338,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Bedrock Robotics",
 "found": "2026-12-30",
@@ -11950,7 +12367,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Formlabs",
 "found": "2026-12-30",
@@ -11976,7 +12393,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2026-12-31",
 "company": "Arconic",
 "found": "2026-12-30",
@@ -12005,7 +12422,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Emerson Electric",
 "found": "2026-12-30",
@@ -12032,7 +12449,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -12059,7 +12476,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Xcimer Energy",
 "found": "2026-12-30",
@@ -12090,7 +12507,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Xcimer Energy",
 "found": "2026-12-30",
@@ -12121,7 +12538,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Xcimer Energy",
 "found": "2026-12-30",
@@ -12152,7 +12569,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "E-Space",
 "found": "2026-12-30",
@@ -12184,7 +12601,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Bedrock Robotics",
 "found": "2026-12-30",
@@ -12215,7 +12632,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Bedrock Robotics",
 "found": "2026-12-30",
@@ -12245,7 +12662,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Motorola",
 "found": "2026-12-31",
@@ -12277,7 +12694,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2026-12-31",
 "company": "Navy Federal",
 "found": "2026-12-30",
@@ -12304,7 +12721,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Michael Baker International",
 "found": "2026-12-30",
@@ -12333,7 +12750,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Immuta",
 "found": "2026-12-30",
@@ -12359,7 +12776,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -12388,7 +12805,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Rocket Lab USA",
 "found": "2026-12-30",
@@ -12416,7 +12833,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Saronic",
 "found": "2026-12-30",
@@ -12446,7 +12863,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Saronic",
 "found": "2026-12-30",
@@ -12477,7 +12894,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -12509,7 +12926,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -12538,7 +12955,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -12567,7 +12984,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -12598,7 +13015,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hermeus",
 "found": "2026-12-30",
@@ -12625,7 +13042,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Syska Hennessy Group",
 "found": "2026-12-30",
@@ -12651,7 +13068,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Syska Hennessy Group",
 "found": "2026-12-30",
@@ -12679,7 +13096,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Syska Hennessy Group",
 "found": "2026-12-30",
@@ -12707,7 +13124,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Syska Hennessy Group",
 "found": "2026-12-30",
@@ -12735,7 +13152,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Divergent Technologies",
 "found": "2026-12-30",
@@ -12766,7 +13183,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Castelion",
 "found": "2026-12-30",
@@ -12795,7 +13212,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fab2",
 "found": "2026-12-30",
@@ -12821,7 +13238,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fab2",
 "found": "2026-12-30",
@@ -12847,7 +13264,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fab2",
 "found": "2026-12-30",
@@ -12873,7 +13290,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hunt Oil Company",
 "found": "2026-12-30",
@@ -12900,7 +13317,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fairlife",
 "found": "2026-12-30",
@@ -12926,7 +13343,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Fairlife",
 "found": "2026-12-30",
@@ -12952,7 +13369,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hermeus",
 "found": "2026-12-30",
@@ -12983,7 +13400,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "The Exploration Company",
 "found": "2026-12-30",
@@ -13009,7 +13426,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Skydio",
 "found": "2026-12-30",
@@ -13035,7 +13452,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hermeus",
 "found": "2026-12-30",
@@ -13061,7 +13478,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hermeus",
 "found": "2026-12-30",
@@ -13087,7 +13504,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -13115,7 +13532,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Plexus",
 "found": "2026-12-30",
@@ -13146,7 +13563,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
@@ -13180,7 +13597,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
@@ -13214,7 +13631,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -13245,7 +13662,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -13276,7 +13693,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -13307,7 +13724,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -13338,7 +13755,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -13367,7 +13784,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -13396,7 +13813,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Mapei",
 "found": "2026-12-30",
@@ -13425,7 +13842,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "WSP",
 "found": "2026-12-30",
@@ -13455,7 +13872,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hermeus",
 "found": "2026-12-30",
@@ -13482,7 +13899,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
@@ -13509,7 +13926,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
@@ -13536,7 +13953,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "GHD",
 "found": "2026-12-30",
@@ -13563,7 +13980,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
@@ -13590,7 +14007,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
@@ -13617,7 +14034,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
@@ -13647,7 +14064,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell Aerospace",
 "found": "2026-12-30",
@@ -13677,7 +14094,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2026-12-31",
+"checked": "2027-01-02",
 "closed": null,
 "company": "GlobalFoundries",
 "found": "2026-12-31",
@@ -13708,7 +14125,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Air Products",
 "found": "2026-12-30",
@@ -13738,7 +14155,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Air Products",
 "found": "2026-12-30",
@@ -13768,7 +14185,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hoffman Construction",
 "found": "2026-12-30",
@@ -13795,7 +14212,7 @@
 "why": "No majors listed; sorted by title"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Hoffman Construction",
 "found": "2026-12-30",
@@ -13826,7 +14243,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Axon",
 "found": "2026-12-30",
@@ -13854,7 +14271,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell",
 "found": "2026-12-30",
@@ -13885,7 +14302,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell",
 "found": "2026-12-30",
@@ -13916,7 +14333,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell",
 "found": "2026-12-30",
@@ -13945,7 +14362,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell",
 "found": "2026-12-30",
@@ -13974,7 +14391,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell",
 "found": "2026-12-30",
@@ -14003,7 +14420,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell",
 "found": "2026-12-30",
@@ -14032,7 +14449,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell",
 "found": "2026-12-30",
@@ -14061,7 +14478,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Honeywell",
 "found": "2026-12-30",
@@ -14090,7 +14507,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Esri",
 "found": "2026-12-30",
@@ -14116,7 +14533,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Esri",
 "found": "2026-12-30",
@@ -14142,7 +14559,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Freeform",
 "found": "2026-12-30",
@@ -14171,7 +14588,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "General Matter",
 "found": "2026-12-30",
@@ -14202,7 +14619,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "General Matter",
 "found": "2026-12-30",
@@ -14231,7 +14648,7 @@
 "why": "Aerospace, chemical or systems role"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -14260,7 +14677,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Freeform",
 "found": "2026-12-30",
@@ -14289,7 +14706,7 @@
 "why": "Materials work, and lists materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Freeform",
 "found": "2026-12-30",
@@ -14319,7 +14736,7 @@
 "why": "Several majors fit"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Freeform",
 "found": "2026-12-30",
@@ -14349,7 +14766,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": "2027-01-01",
 "company": "Freeform",
 "found": "2026-12-30",
@@ -14378,7 +14795,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -14407,7 +14824,7 @@
 "why": "Open to engineering majors in general"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Vertiv",
 "found": "2026-12-30",
@@ -14437,7 +14854,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2026-12-30",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Caterpillar",
 "found": "2026-12-30",
@@ -14474,11 +14891,11 @@
 "tab": "mechanical",
 "title": "2027 Summer Corporate Intern- Manufacturing",
 "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454",
-"v": 5,
+"v": 6,
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -14514,7 +14931,7 @@
 "why": "Lists mechanical, not materials"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Anduril",
 "found": "2026-12-30",
@@ -14551,7 +14968,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Heron Power",
 "found": "2026-12-30",
@@ -14581,7 +14998,7 @@
 "why": "Mechanical work, and lists mechanical"
 },
 {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "closed": null,
 "company": "Virtu Financial",
 "found": "2026-12-30",
@@ -14607,5 +15024,5 @@
 "why": "Open to engineering majors in general"
 }
 ],
-"updated": "2027-01-01T08:32-05:00"
+"updated": "2027-01-02T07:04-05:00"
 }
